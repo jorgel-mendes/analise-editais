@@ -12667,5 +12667,44 @@
     "descricao": "Consultoria especializada para realizar estudo sociológico e socioeducacional sobre o Cursinho Popular Fanadeiro – CPOP Minas Novas",
     "local": "",
     "data_fim": "2026-12-03"
+  },
+  {
+    "torid": "unesco:3c15c139-432a-49d8-0262-08df456fcfca",
+    "graduacao": [
+      "administração",
+      "estatística",
+      "direito",
+      "ciências sociais",
+      "sociologia",
+      "antropologia",
+      "gestão pública",
+      "comunicação"
+    ],
+    "pos_graduacao": [
+      "pós-graduação",
+      "mba"
+    ],
+    "mestrado": true,
+    "doutorado": true,
+    "anos_experiencia": null,
+    "ferramentas": [
+      "r",
+      "excel",
+      "word",
+      "sei",
+      "sic",
+      "stata",
+      "sas"
+    ],
+    "idiomas": [],
+    "certificacoes": [],
+    "valor": null,
+    "area_principal": "",
+    "requisitos_obrigatorios": [],
+    "requisitos_desejaveis": [],
+    "titulo": "Projeto 914BRZ3051 - EDITAL 28/2026 ",
+    "descricao": "Especialista em realizar estudo e avaliação dos resultados e impactos do Serviço de Convivência e Fortalecimento de Vínculos (SCFV).",
+    "local": "",
+    "data_fim": "2026-12-03"
   }
 ]
