@@ -12706,5 +12706,98 @@
     "descricao": "Especialista em realizar estudo e avaliação dos resultados e impactos do Serviço de Convivência e Fortalecimento de Vínculos (SCFV).",
     "local": "",
     "data_fim": "2026-12-03"
+  },
+  {
+    "torid": "146510",
+    "graduacao": [
+      "engenharia de software",
+      "sistemas de informação",
+      "tecnologia da informação",
+      "engenharia",
+      "administração",
+      "física",
+      "ciências contábeis",
+      "gestão pública"
+    ],
+    "pos_graduacao": [],
+    "mestrado": false,
+    "doutorado": false,
+    "anos_experiencia": 5,
+    "ferramentas": [
+      "power bi",
+      "power query",
+      "dax",
+      "python",
+      "r",
+      "sql",
+      "excel",
+      "access",
+      "sic",
+      "sas",
+      "git"
+    ],
+    "idiomas": [],
+    "certificacoes": [],
+    "valor": "19.800,00",
+    "area_principal": "",
+    "requisitos_obrigatorios": [
+      "educação: • graduação em tecnologia da informação, ciência da",
+      "computação, sistemas de informação, engenharia de software, administração, administração pública,",
+      "ciências contábeis, gestão pública ou áreas correlatas. experiência: comprovação mínima de 5 (cinco)",
+      "anos de experiência profissional nos seguintes itens: 1. operacionalização de dados cadastrais e financeiros",
+      "de entes públicos ativos, aposentados, instituidores de pensão e pensionistas, em sistemas de grande porte",
+      "voltados à gestão de pessoal. 2. extrações de dados em plataformas de grande porte, com capacidade de",
+      "manipulação de grandes volumes de informações e integração entre diferentes módulos. 3. conversão e",
+      "modelagem de dados oriundos de espelhos de folha de pagamento e cadastros de pessoal, garantindo",
+      "consistência e integridade das informações. 4. modelagem conceitual e física de dados em ambientes",
+      "complexos, assegurando a correta estruturação e disponibilidade para análises e auditorias. 5. auditoria e"
+    ],
+    "requisitos_desejaveis": [],
+    "titulo": "Edital nº 32/2026 - Contratação de Consultoria Individual para identificar riscos e desenvolver orientação de conformidade de processos de pagamento de gestão de pessoas ",
+    "descricao": "Edital nº 32/2026 - Contratação de Consultoria Individual para identificar riscos e desenvolver orientação de conformidade de processos de pagamento de gestão de pessoas ",
+    "local": "Remoto",
+    "data_fim": "2026-12-15"
+  },
+  {
+    "torid": "unesco:6c71fbe5-1487-4fe0-663e-08df4a26c960",
+    "graduacao": [
+      "ciência da computação",
+      "engenharia de software",
+      "tecnologia da informação",
+      "engenharia",
+      "administração",
+      "arquitetura",
+      "ciência de dados",
+      "física",
+      "políticas públicas",
+      "comunicação"
+    ],
+    "pos_graduacao": [
+      "pós-graduação",
+      "especialização",
+      "lato sensu",
+      "mba"
+    ],
+    "mestrado": true,
+    "doutorado": true,
+    "anos_experiencia": 9,
+    "ferramentas": [
+      "r",
+      "sql",
+      "excel",
+      "sic",
+      "sas",
+      "git"
+    ],
+    "idiomas": [],
+    "certificacoes": [],
+    "valor": null,
+    "area_principal": "",
+    "requisitos_obrigatorios": [],
+    "requisitos_desejaveis": [],
+    "titulo": "914BRZ1159 - Publicação Edital 44/2026 - 2 vagas - Consultor Individual",
+    "descricao": "Consultoria especializada em Educação para fornecer insumos técnicos de apoio à implementação e modernização da plataforma do Novo Plano de Ações Articuladas (Novo PAR) da SEB/MEC",
+    "local": "",
+    "data_fim": "2026-12-06"
   }
 ]
