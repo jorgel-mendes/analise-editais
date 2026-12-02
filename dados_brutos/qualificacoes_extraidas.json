@@ -12799,5 +12799,74 @@
     "descricao": "Consultoria especializada em Educação para fornecer insumos técnicos de apoio à implementação e modernização da plataforma do Novo Plano de Ações Articuladas (Novo PAR) da SEB/MEC",
     "local": "",
     "data_fim": "2026-12-06"
+  },
+  {
+    "torid": "146513",
+    "graduacao": [
+      "administração",
+      "direito",
+      "física"
+    ],
+    "pos_graduacao": [
+      "mba"
+    ],
+    "mestrado": false,
+    "doutorado": false,
+    "anos_experiencia": null,
+    "ferramentas": [
+      "r",
+      "word",
+      "access",
+      "sei",
+      "sic",
+      "sas",
+      "git"
+    ],
+    "idiomas": [
+      "Inglês",
+      "Espanhol"
+    ],
+    "certificacoes": [],
+    "valor": null,
+    "area_principal": "",
+    "requisitos_obrigatorios": [],
+    "requisitos_desejaveis": [],
+    "titulo": "IC - UNDP-BRA-01299 - Consultoria para Avaliação Final do Projeto BRA/21/010 (Formação Judicial Qualitativa)",
+    "descricao": null,
+    "local": "Remoto. Obs: na data de término, a negociação se encerra às 17h de Brasília.",
+    "data_fim": "2026-12-15"
+  },
+  {
+    "torid": "unesco:72aa3e5a-7bd1-40f4-935c-08df4aedfa7f",
+    "graduacao": [
+      "administração",
+      "direito",
+      "gestão pública",
+      "políticas públicas",
+      "comunicação"
+    ],
+    "pos_graduacao": [
+      "mba"
+    ],
+    "mestrado": true,
+    "doutorado": true,
+    "anos_experiencia": 3,
+    "ferramentas": [
+      "r",
+      "excel",
+      "stata",
+      "sas",
+      "git"
+    ],
+    "idiomas": [],
+    "certificacoes": [],
+    "valor": "218,00",
+    "area_principal": "",
+    "requisitos_obrigatorios": [],
+    "requisitos_desejaveis": [],
+    "titulo": "914BRZ3061 - EDITAL Nº 20/2026 - 01 VAGA - CONSULTOR INDIVIDUAL",
+    "descricao": "Graduação de nível superior completa em qualquer área do conhecimento, desde que o curso seja devidamente reconhecido pelo MEC",
+    "local": "",
+    "data_fim": "2026-12-06"
   }
 ]
