@@ -12868,5 +12868,308 @@
     "descricao": "Graduação de nível superior completa em qualquer área do conhecimento, desde que o curso seja devidamente reconhecido pelo MEC",
     "local": "",
     "data_fim": "2026-12-06"
+  },
+  {
+    "torid": "unesco:7535d35b-24d7-47ab-8dcd-08df4a4db7db",
+    "graduacao": [
+      "administração",
+      "direito",
+      "políticas públicas",
+      "comunicação"
+    ],
+    "pos_graduacao": [
+      "pós-graduação",
+      "lato sensu"
+    ],
+    "mestrado": true,
+    "doutorado": true,
+    "anos_experiencia": 3,
+    "ferramentas": [
+      "r",
+      "excel",
+      "sas",
+      "git"
+    ],
+    "idiomas": [],
+    "certificacoes": [],
+    "valor": null,
+    "area_principal": "",
+    "requisitos_obrigatorios": [],
+    "requisitos_desejaveis": [],
+    "titulo": "914BRZ1166 - Edital nº 03/2026 - 01 vaga - Consultor Individual",
+    "descricao": "Consultoria especializada em ESG para elaboração de subsídios técnicos destinados à estruturação de incubadora de novos negócios voltada ao empreendedorismo sustentável na EJA e EPT da FUMEC.",
+    "local": "",
+    "data_fim": "2026-12-11"
+  },
+  {
+    "torid": "unesco:d7d96db2-ba46-4e56-8dce-08df4a4db7db",
+    "graduacao": [
+      "administração",
+      "direito",
+      "políticas públicas",
+      "comunicação"
+    ],
+    "pos_graduacao": [
+      "pós-graduação",
+      "lato sensu"
+    ],
+    "mestrado": true,
+    "doutorado": true,
+    "anos_experiencia": 6,
+    "ferramentas": [
+      "r",
+      "excel",
+      "sas",
+      "git"
+    ],
+    "idiomas": [],
+    "certificacoes": [],
+    "valor": null,
+    "area_principal": "",
+    "requisitos_obrigatorios": [],
+    "requisitos_desejaveis": [],
+    "titulo": "914BRZ1166 - Edital nº 04/2026 - 01 vaga - Consultor Individual",
+    "descricao": "Consultoria especializada em ADM de negócios/inovação/empreendedorismo sustentável para elaborar estratégias para a implementar iniciativa piloto de incubadora de novos negócios em EJA e EPT",
+    "local": "",
+    "data_fim": "2026-12-11"
+  },
+  {
+    "torid": "unesco:49955b42-92c4-4d36-8dcf-08df4a4db7db",
+    "graduacao": [
+      "engenharia",
+      "economia",
+      "administração",
+      "direito",
+      "políticas públicas",
+      "comunicação"
+    ],
+    "pos_graduacao": [
+      "pós-graduação",
+      "lato sensu"
+    ],
+    "mestrado": true,
+    "doutorado": true,
+    "anos_experiencia": 6,
+    "ferramentas": [
+      "r",
+      "excel",
+      "sei",
+      "sas",
+      "git"
+    ],
+    "idiomas": [],
+    "certificacoes": [],
+    "valor": null,
+    "area_principal": "",
+    "requisitos_obrigatorios": [],
+    "requisitos_desejaveis": [],
+    "titulo": "914BRZ1166 - Edital nº 05.2026 - 01 vaga - Consultor Individual",
+    "descricao": "Consultoria especializada em Administração ou áreas correlatas para integração e consolidação de contribuições técnicas relacionadas à estruturação de iniciativa piloto de incubadora de novos negócios",
+    "local": "",
+    "data_fim": "2026-12-11"
+  },
+  {
+    "torid": "unesco:8ea58f19-a4d1-46f7-8dd0-08df4a4db7db",
+    "graduacao": [
+      "administração",
+      "direito",
+      "políticas públicas",
+      "comunicação"
+    ],
+    "pos_graduacao": [],
+    "mestrado": false,
+    "doutorado": false,
+    "anos_experiencia": 3,
+    "ferramentas": [
+      "r",
+      "excel",
+      "sei",
+      "sas",
+      "git"
+    ],
+    "idiomas": [],
+    "certificacoes": [],
+    "valor": null,
+    "area_principal": "",
+    "requisitos_obrigatorios": [],
+    "requisitos_desejaveis": [],
+    "titulo": "914BRZ1166 - Edital nº 06.2026 - 01 vaga - Consultor Individual",
+    "descricao": "Consultoria especializada em Direito Comercial/Empresarial para elaborar subsídios técnicos que auxiliem a estruturação de iniciativa piloto de incubadora de novos negócios em EJA e EPT",
+    "local": "",
+    "data_fim": "2026-12-11"
+  },
+  {
+    "torid": "unesco:b6718ca0-7913-4891-935d-08df4aedfa7f",
+    "graduacao": [
+      "administração",
+      "direito",
+      "políticas públicas",
+      "comunicação"
+    ],
+    "pos_graduacao": [
+      "pós-graduação",
+      "lato sensu"
+    ],
+    "mestrado": true,
+    "doutorado": true,
+    "anos_experiencia": 7,
+    "ferramentas": [
+      "r",
+      "excel",
+      "sas",
+      "git"
+    ],
+    "idiomas": [],
+    "certificacoes": [],
+    "valor": null,
+    "area_principal": "",
+    "requisitos_obrigatorios": [],
+    "requisitos_desejaveis": [],
+    "titulo": "914BRZ1166 - Edital nº 07/2026 - 01 vaga - Consultor Individual",
+    "descricao": "Consultoria Especializada em Educação e Pesquisa em Educação para elaborar subsídios técnicos voltados ao aprimoramento da atuação da FUMEC na oferta educacional para imigrantes em EJA e em EPT.",
+    "local": "",
+    "data_fim": "2026-12-11"
+  },
+  {
+    "torid": "unesco:4563ab63-7d6d-462c-935e-08df4aedfa7f",
+    "graduacao": [
+      "administração",
+      "direito",
+      "história",
+      "políticas públicas",
+      "comunicação"
+    ],
+    "pos_graduacao": [
+      "pós-graduação",
+      "lato sensu"
+    ],
+    "mestrado": false,
+    "doutorado": true,
+    "anos_experiencia": 3,
+    "ferramentas": [
+      "r",
+      "excel",
+      "sas",
+      "git"
+    ],
+    "idiomas": [],
+    "certificacoes": [],
+    "valor": null,
+    "area_principal": "",
+    "requisitos_obrigatorios": [],
+    "requisitos_desejaveis": [],
+    "titulo": "914BRZ1166 - Edital nº 08/2026 - 01 vaga - Consultor Individual",
+    "descricao": "Consultoria especializada em Educação para elaborar proposta de ações pedagógicas de acolhimento aos imigrantes à aprendizagem da língua portuguesa para aprimorar a atuação da FUMEC na oferta para EJA",
+    "local": "",
+    "data_fim": "2026-12-11"
+  },
+  {
+    "torid": "oei:contratacao-de-consultor-projeto-abdi-tr-13440",
+    "graduacao": [
+      "engenharia",
+      "economia",
+      "administração",
+      "direito",
+      "física",
+      "gestão pública",
+      "políticas públicas",
+      "comunicação"
+    ],
+    "pos_graduacao": [
+      "pós-graduação",
+      "lato sensu",
+      "mba"
+    ],
+    "mestrado": true,
+    "doutorado": true,
+    "anos_experiencia": null,
+    "ferramentas": [
+      "r",
+      "excel",
+      "sei",
+      "sic",
+      "sas",
+      "git"
+    ],
+    "idiomas": [
+      "Espanhol"
+    ],
+    "certificacoes": [
+      "pmp"
+    ],
+    "valor": "120.000,00",
+    "area_principal": "",
+    "requisitos_obrigatorios": [
+      "6.1formação acadêmica",
+      "a)graduação em administração de empresas ou gestão pública, com diploma reconhecido pelo",
+      "mec. pós-graduação lato sensu em administração, gestão pública ou áreas correlatas.",
+      "b)certificação válida emitida pelo project management institute (pmi) pmp, capm, pgmp, pfmp ou",
+      "pmi-acp , com comprovação de situação ativa na data de submissão da candidatura.",
+      "6.2experiência profissional",
+      "a)mínimo de 5 (cinco) anos de trajetória profissional relacionada à gestão de políticas públicas,",
+      "compras públicas, governança e inovação.",
+      "b)experiência na execução, avaliação ou assessoramento de instrumentos de compras públicas para",
+      "inovação, em especial encomenda tecnológica, contrato público de solução inovadora, diálogo"
+    ],
+    "requisitos_desejaveis": [
+      "a)leitura em espanhol, para o benchmark com países ibero-americanos.",
+      "b)experiência com plataformas de conhecimento ou trilhas de capacitação para gestores públicos.",
+      "a comprovação documental deverá observar as regras do"
+    ],
+    "titulo": "Contratação de consultor PROJETO ABDI – TR 13440",
+    "descricao": "Contratar consultoria técnica especializada, na modalidade individual por produto, para consolidar, a partir de estudo e benchmark comparativo com países ibero-americanos, a metodologia, os fluxos de trabalho, a governança e a gestão documental do apoio técnico prestado pelo HUBTEC a órgãos e entidades do governo federal em compras públicas para inovação e intervenções públicas complexas. A contratação tem como finalidades: Identificar e analisar experiências de unidades congêneres em países ibero-americanos. Diagnosticar a atuação do HUBTEC: iniciativas assessoradas, fluxos, instrumentos e capacidades. Propor melhorias na organização dos conteúdos e trilhas da plataforma InovaCPIn. Codificar e padronizar a tecnologia administrativa oferecida aos parceiros: rotinas, governança e artefatos. Consolidar resultados e lições aprendidas e propor a estruturação do PMO do HUBTEC. Elaborar plano de escalonamento e institucionalização do escritório.",
+    "local": "Híbrido com atividades presenciais na sede ABDI em Brasília",
+    "data_fim": "2026-12-06"
+  },
+  {
+    "torid": "oei:contratacao-de-consultor-projeto-abdi-tr-13438",
+    "graduacao": [
+      "tecnologia da informação",
+      "engenharia",
+      "economia",
+      "administração",
+      "direito",
+      "física",
+      "comunicação"
+    ],
+    "pos_graduacao": [
+      "pós-graduação",
+      "lato sensu",
+      "mba"
+    ],
+    "mestrado": true,
+    "doutorado": false,
+    "anos_experiencia": null,
+    "ferramentas": [
+      "r",
+      "excel",
+      "sei",
+      "sic",
+      "sas",
+      "git"
+    ],
+    "idiomas": [
+      "Espanhol"
+    ],
+    "certificacoes": [],
+    "valor": "120.000,00",
+    "area_principal": "",
+    "requisitos_obrigatorios": [
+      "de qualificação/habilitação, de caráter",
+      "eliminatório (item 6)",
+      "ii análise curricular, de caráter classificatório, exclusivamente dos candidatos habilitados na etapa",
+      "anterior, com pontuação de até 100 (cem) pontos e",
+      "iii entrevista dos candidatos convocados, de caráter classificatório, com pontuação de até 50",
+      "12.1.1. a classificação final será estabelecida com base na soma das pontuações obtidas na análise",
+      "curricular e na entrevista, observado o limite máximo de 150 (cento e cinquenta) pontos.",
+      "12.1.2. os requisitos de qualificação/habilitação não geram pontuação. a análise curricular",
+      "considera evidências adicionais de experiência e de aderência ao objeto.",
+      "regra de pontuação da análise curricular:"
+    ],
+    "requisitos_desejaveis": [],
+    "titulo": "Contratação de consultor PROJETO ABDI – TR 13438",
+    "descricao": "Contratar consultoria técnica especializada em gestão de projetos, na modalidade individual por produto, para apoiar a implementação dos Projetos Inovação Aberta e Agro 4.0 da UDT, por meio de suporte ao planejamento, à gestão, ao acompanhamento e ao monitoramento das ações e iniciativas. A contratação tem como finalidades:- Estruturar e manter os instrumentos de acompanhamento dos projetos: cronograma, controle de entregas, matriz de riscos, indicadores, pendências e planos de ação.- Consolidar mensalmente a execução das frentes, incluindo editais, hackathons, chamadas públicas, eventos e processos de aceleração e validação.- Identificar desvios, riscos e pendências e propor medidas corretivas à gerência responsável.- Consolidar os resultados de gestão, as lições aprendidas e as recomendações para a continuidade dos projetos.",
+    "local": "Híbrido com atividades presenciais na sede ABDI em Brasília",
+    "data_fim": "2026-12-06"
   }
 ]
