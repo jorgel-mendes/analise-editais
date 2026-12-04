@@ -13171,5 +13171,77 @@
     "descricao": "Contratar consultoria técnica especializada em gestão de projetos, na modalidade individual por produto, para apoiar a implementação dos Projetos Inovação Aberta e Agro 4.0 da UDT, por meio de suporte ao planejamento, à gestão, ao acompanhamento e ao monitoramento das ações e iniciativas. A contratação tem como finalidades:- Estruturar e manter os instrumentos de acompanhamento dos projetos: cronograma, controle de entregas, matriz de riscos, indicadores, pendências e planos de ação.- Consolidar mensalmente a execução das frentes, incluindo editais, hackathons, chamadas públicas, eventos e processos de aceleração e validação.- Identificar desvios, riscos e pendências e propor medidas corretivas à gerência responsável.- Consolidar os resultados de gestão, as lições aprendidas e as recomendações para a continuidade dos projetos.",
     "local": "Híbrido com atividades presenciais na sede ABDI em Brasília",
     "data_fim": "2026-12-06"
+  },
+  {
+    "torid": "146516",
+    "graduacao": [
+      "economia",
+      "direito",
+      "arquitetura",
+      "inteligência artificial",
+      "física"
+    ],
+    "pos_graduacao": [
+      "lato sensu"
+    ],
+    "mestrado": true,
+    "doutorado": true,
+    "anos_experiencia": null,
+    "ferramentas": [
+      "r",
+      "sic",
+      "sas",
+      "git"
+    ],
+    "idiomas": [
+      "Inglês"
+    ],
+    "certificacoes": [],
+    "valor": "18.000,00",
+    "area_principal": "",
+    "requisitos_obrigatorios": [],
+    "requisitos_desejaveis": [],
+    "titulo": "Contratação de consultoria técnica especializada em matéria de defesa da concorrência para a elaboração de estudo prospectivo destinado a subsidiar a preparação do novo Guia de Atos de Concentração Horizontais.",
+    "descricao": "O candidato que não enviar proposta de projeto ou enviar o currículo com informações incompletas será eliminado.\r\n\r\nOs interessados em participar do certame devem encaminhar curriculum vitae para prodoc@cade.gov.br até 15 dias após a divulgação da oportunidade no portal de parceiros do PNUD, conforme orientações estabelecidas neste Termo de Referência. Favor indicar no campo “assunto” o código: Guia de Atos de Concentração Horizontais – [nome do candidato].\r\n\r\nAs entrevistas serão agendadas pela equipe do CADE. Somente candidatos pré-selecionados serão convocados. Os custos para a entrevista serão arcados pelo candidato. Caso o candidato não resida no Distrito Federal, a entrevista poderá ser realizada por videoconferência. Para os candidatos residentes no Distrito Federal, a entrevista poderá ser realizada na sede do Cade ou por videoconferência.\r\n\r\nSerão automaticamente desclassificados os candidatos que não possuam a qualificação profissional mínima prevista no Termo de Referência, bem como os candidatos que não comparecerem à entrevista.\r\n\r\nOs comprovantes da qualificação profissional e fluência em inglês do candidato deverão ser entregues após a entrevista, em data a ser definida, sob pena de desclassificação.",
+    "local": "Brasília - DF ou remoto.",
+    "data_fim": "2026-12-20"
+  },
+  {
+    "torid": "unesco:75ec5138-c0bd-4737-0467-08df4f0517e2",
+    "graduacao": [
+      "ciência da computação",
+      "engenharia de software",
+      "engenharia",
+      "administração",
+      "estatística",
+      "arquitetura",
+      "ciência de dados",
+      "inteligência artificial",
+      "matemática",
+      "comunicação"
+    ],
+    "pos_graduacao": [
+      "pós-graduação",
+      "lato sensu"
+    ],
+    "mestrado": true,
+    "doutorado": true,
+    "anos_experiencia": 3,
+    "ferramentas": [
+      "r",
+      "excel",
+      "sic",
+      "sas"
+    ],
+    "idiomas": [],
+    "certificacoes": [],
+    "valor": null,
+    "area_principal": "",
+    "requisitos_obrigatorios": [],
+    "requisitos_desejaveis": [],
+    "titulo": "914BRZ1154 - Edital 07/2026 - 01 perfil - Consultoria Individual",
+    "descricao": "Consultoria especializada em inteligência artificial aplicada para a realização de estudos exploratórios relacionados à avaliação educacional, com ênfase no ENEM. ",
+    "local": "",
+    "data_fim": "2026-12-13"
   }
 ]
