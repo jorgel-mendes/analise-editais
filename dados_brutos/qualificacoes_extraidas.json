@@ -13243,5 +13243,58 @@
     "descricao": "Consultoria especializada em inteligência artificial aplicada para a realização de estudos exploratórios relacionados à avaliação educacional, com ênfase no ENEM. ",
     "local": "",
     "data_fim": "2026-12-13"
+  },
+  {
+    "torid": "oei:contratacao-de-consultor-projeto-memp-sebrae-2024-tr-13476",
+    "graduacao": [
+      "engenharia",
+      "administração",
+      "direito",
+      "inteligência artificial",
+      "física",
+      "comunicação",
+      "relações internacionais"
+    ],
+    "pos_graduacao": [
+      "pós-graduação",
+      "especialização",
+      "lato sensu",
+      "mba"
+    ],
+    "mestrado": true,
+    "doutorado": true,
+    "anos_experiencia": 8,
+    "ferramentas": [
+      "r",
+      "excel",
+      "sei",
+      "sic",
+      "sas",
+      "git"
+    ],
+    "idiomas": [
+      "Inglês",
+      "Espanhol"
+    ],
+    "certificacoes": [],
+    "valor": "120.000,00",
+    "area_principal": "",
+    "requisitos_obrigatorios": [
+      "(eliminatório) e não pontuável.",
+      "curso superior completo em relações internacionais, direito, relações públicas, comunicação ou",
+      "áreas correlatas, com diploma reconhecido pelo mec.",
+      "b. exigências específicas - requisito obrigatório (eliminatório e classificatório) - máximo de 50",
+      "b.1 pós-graduação concluída em meio ambiente, esg, sustentabilidade ou áreas correlatas - máximo",
+      "- 10 pontos: mestrado ou doutorado (stricto sensu)",
+      "- 06 pontos: pós-graduação lato sensu (especialização ou mba).",
+      "b.2 experiência comprovada de no mínimo 3 (três) anos de atuação no ecossistema do",
+      "cooperativismo brasileiro (cooperativas, federações e confederações, fundações, institutos e demais",
+      "entidades do sistema cooperativista) - máximo de 30 pontos:"
+    ],
+    "requisitos_desejaveis": [],
+    "titulo": "Contratação de consultor PROJETO MEMP/SEBRAE/2024 – TR 13476",
+    "descricao": "Contratar um consultor individual especialista em relacionamento com instituições financeiras, com foco em cooperativas de crédito. Ao longo de 12 meses, ele vai estruturar e conduzir a estratégia de relacionamento e de adesão dessas instituições à Plataforma Empreender Clima, com as seguintes atribuições: a) ampliar a interlocução com cooperativas de crédito e entidades representativas do cooperativismo b) estruturar os instrumentos de adesão (Termo de Adesão, Guia de Adesão Institucional e Manual Técnico de Adesão) e conduzir o piloto de adesão c) propor melhorias à plataforma, junto à equipe de tecnologia, a partir dos retornos das instituições d) planejar eventos e webinars e conduzir a estratégia de comunicação voltada às cooperativas e aos empreendedores.",
+    "local": "Remoto",
+    "data_fim": "2026-12-08"
   }
 ]
