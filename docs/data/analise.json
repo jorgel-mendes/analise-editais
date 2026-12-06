@@ -1,21 +1,21 @@
 {
-  "gerado_em": "2026-12-05T20:00:21.130388",
+  "gerado_em": "2026-12-06T19:54:19.153277",
   "resumo": {
-    "total_editais": 48,
-    "novos_hoje": 1,
+    "total_editais": 47,
+    "novos_hoje": 0,
     "encerrados_hoje": 1,
     "por_tipo": {
-      "Consultoria Pessoa Física (PF)": 43,
+      "Consultoria Pessoa Física (PF)": 42,
       "Consultoria Pessoa Jurídica (PJ)": 5
     },
     "por_area": {
       "Educação": 12,
       "Gestão de Projetos": 7,
       "Cultura": 4,
-      "Inteligência Artificial": 3,
       "Empreendedorismo Sustentável": 3,
       "Agricultura Familiar": 3,
       "Gestão de Processos": 3,
+      "Inteligência Artificial": 2,
       "Governança": 2,
       "Povos Indígenas": 2,
       "Formação": 2
@@ -25,13 +25,13 @@
       "UNESCO / FUMEC": 6,
       "OEI / SEDUC-SP": 5,
       "MUSEDUCA RS": 4,
-      "SEBRAE": 2,
       "FUNAI": 2,
       "Open Society Foundation": 2,
       "Cais das Artes": 2,
       "SECULT-SA": 2,
       "CADE": 1,
       "UNESCO / INEP": 1,
+      "SEBRAE": 1,
       "PNUD": 1,
       "UNESCO": 1,
       "MGI": 1,
@@ -47,9 +47,9 @@
     "valores": {
       "minimo": 18000.0,
       "maximo": 2778901.38,
-      "medio": 455615.43,
+      "medio": 466240.17,
       "mediano": 600000.0,
-      "quantidade_com_valor": 38
+      "quantidade_com_valor": 37
     }
   },
   "perfis": [
@@ -8709,186 +8709,6 @@
       },
       "fonte": "oei",
       "url_externo": "https://oei.int/oficinas/brasil/contrataciones/contratacao-de-consultor-na-modalidade-produto-projeto-fp-26-05-brasil-em-rede-tr13321/",
-      "url_pdf": ""
-    },
-    {
-      "id": "oei:contratacao-de-consultor-na-modalidade-produto-projeto-memp-sebrae-2024-tr13303",
-      "torid": "oei:contratacao-de-consultor-na-modalidade-produto-projeto-memp-sebrae-2024-tr13303",
-      "titulo": "Contratação de consultor na Modalidade PRODUTO PROJETO MEMP/SEBRAE/2024 – TR13303",
-      "descricao": "Contratação de consultor individual especialista em Comunicação para planejar, produzir e acompanhar as ações de comunicação da Plataforma Empreender Clima e das soluções de inteligência artificial do projeto, destinadas a microempreendedores individuais, microempresas e empresas de pequeno porte, com o objetivo de: traduzir em linguagem acessível os benefícios econômicos e ambientais de soluções sustentáveis e as possibilidades de financiamento orientar o uso da Plataforma e de suas ferramentas elaborar o plano de comunicação, as peças e os criativos do projeto e planejar e acompanhar campanhas de mobilização e adesão de empreendedores nas fases de piloto e lançamento ao público, com monitoramento de resultados por métricas",
-      "tipo": "Consultoria Pessoa Física (PF)",
-      "areas_tematicas": [
-        "Comunicação",
-        "Inteligência Artificial"
-      ],
-      "data_inicio": "2026-10-06",
-      "data_fim": "2026-10-10",
-      "local": "Remoto, com deslocamentos pontuais para reuniões e eventos",
-      "orgao_parceiro": "SEBRAE",
-      "email_submissao": "selecao.bra@oei.int",
-      "valor_estimado": "R$ 62.500,00",
-      "valor_estimado_num": 62500.0,
-      "status": "En evaluación",
-      "data_criacao": "2026-10-06",
-      "perfil_classificado": "economista",
-      "requisitos": {
-        "graduacao": [
-          "comunicação",
-          "marketing"
-        ],
-        "ferramentas": [],
-        "idiomas": [
-          "português"
-        ],
-        "anos_experiencia": 3,
-        "mestrado": false,
-        "doutorado": false,
-        "pos_graduacao": [],
-        "certificacoes": [],
-        "valor_tor": 62500.0,
-        "obrigatorios": [],
-        "desejaveis": []
-      },
-      "matches": {
-        "engenheiro_dados": {
-          "score": 0.05,
-          "detalhes": {
-            "areas": {
-              "match": false,
-              "encontradas": []
-            },
-            "ferramentas": {
-              "match": [],
-              "faltando": [],
-              "exigidas": []
-            },
-            "graduacao": {
-              "match": [],
-              "exigidas": [
-                "comunicação",
-                "marketing"
-              ]
-            },
-            "idiomas": {
-              "match": [
-                "português"
-              ],
-              "exigidos": [
-                "português"
-              ]
-            },
-            "valor": {
-              "edital": 62500.0,
-              "minimo_perfil": 50000,
-              "acima_minimo": true
-            }
-          }
-        },
-        "economista": {
-          "score": 0.1,
-          "detalhes": {
-            "areas": {
-              "match": false,
-              "encontradas": []
-            },
-            "ferramentas": {
-              "match": [],
-              "faltando": [],
-              "exigidas": []
-            },
-            "graduacao": {
-              "match": [],
-              "exigidas": [
-                "comunicação",
-                "marketing"
-              ]
-            },
-            "idiomas": {
-              "match": [
-                "português"
-              ],
-              "exigidos": [
-                "português"
-              ]
-            },
-            "valor": {
-              "edital": 62500.0,
-              "minimo_perfil": 30000,
-              "acima_minimo": true
-            }
-          }
-        },
-        "pesquisador_computacao": {
-          "score": 0.1,
-          "detalhes": {
-            "areas": {
-              "match": false,
-              "encontradas": []
-            },
-            "ferramentas": {
-              "match": [],
-              "faltando": [],
-              "exigidas": []
-            },
-            "graduacao": {
-              "match": [],
-              "exigidas": [
-                "comunicação",
-                "marketing"
-              ]
-            },
-            "idiomas": {
-              "match": [
-                "português"
-              ],
-              "exigidos": [
-                "português"
-              ]
-            },
-            "valor": {
-              "edital": 62500.0,
-              "minimo_perfil": 40000,
-              "acima_minimo": true
-            }
-          }
-        },
-        "analista_powerbi": {
-          "score": 0.05,
-          "detalhes": {
-            "areas": {
-              "match": false,
-              "encontradas": []
-            },
-            "ferramentas": {
-              "match": [],
-              "faltando": [],
-              "exigidas": []
-            },
-            "graduacao": {
-              "match": [],
-              "exigidas": [
-                "comunicação",
-                "marketing"
-              ]
-            },
-            "idiomas": {
-              "match": [
-                "português"
-              ],
-              "exigidos": [
-                "português"
-              ]
-            },
-            "valor": {
-              "edital": 62500.0,
-              "minimo_perfil": 35000,
-              "acima_minimo": true
-            }
-          }
-        }
-      },
-      "fonte": "oei",
-      "url_externo": "https://oei.int/oficinas/brasil/contrataciones/contratacao-de-consultor-na-modalidade-produto-projeto-memp-sebrae-2024-tr13303/",
       "url_pdf": ""
     },
     {
@@ -48297,7 +48117,7 @@
           }
         }
       },
-      "ativo": true,
+      "ativo": false,
       "perfil_classificado": "pesquisador_computacao"
     },
     {
@@ -88110,7 +87930,7 @@
           }
         }
       },
-      "ativo": false,
+      "ativo": true,
       "perfil_classificado": "economista"
     },
     {
@@ -88423,7 +88243,7 @@
           }
         }
       },
-      "ativo": false,
+      "ativo": true,
       "perfil_classificado": "pesquisador_computacao"
     },
     {
