@@ -13545,5 +13545,73 @@
     "descricao": "Consultoria técnica especializada para o desenvolvimento de diagnósticos, metodologias e estratégias voltadas ao fortalecimento da comunicação institucional do FNDE, com foco no mapeamento de fluxos.",
     "local": "",
     "data_fim": "2026-12-11"
+  },
+  {
+    "torid": "146518",
+    "graduacao": [
+      "economia",
+      "direito"
+    ],
+    "pos_graduacao": [
+      "pós-graduação",
+      "mba"
+    ],
+    "mestrado": true,
+    "doutorado": true,
+    "anos_experiencia": null,
+    "ferramentas": [
+      "r",
+      "excel",
+      "sei",
+      "sas",
+      "git"
+    ],
+    "idiomas": [
+      "Inglês"
+    ],
+    "certificacoes": [],
+    "valor": "16.000,00",
+    "area_principal": "",
+    "requisitos_obrigatorios": [],
+    "requisitos_desejaveis": [],
+    "titulo": "Contratação de consultoria técnica especializada em matéria de defesa da concorrência para fornecer insumos para atualização do Guia de Termo de Compromisso de Cessação (TCC) do Cade.",
+    "descricao": "O processo seletivo está aberto para participação de candidatos estrangeiros e brasileiros, residentes tanto no Brasil quanto no exterior. É de responsabilidade do candidato a adequação às normas de permanência e autorização para trabalho no país, incluindo o visto para estrangeiros. O candidato deve estar disponível para a realização das atividades propostas conforme previsto este termo de referência.\r\n\r\nOs interessados em participar do certame devem encaminhar curriculum vitae para prodoc@cade.gov.br até 15 dias após a divulgação da oportunidade no portal de parceiros do PNUD, conforme orientações estabelecidas neste Termo de Referência. Favor indicar no campo “assunto” o código: Termo de Compromisso de Cessação (TCC) do Cade – [nome completo do candidato].\r\n\r\nAs entrevistas serão agendadas pela equipe do Cade. Somente candidatos pré-selecionados serão convocados. Os custos para a entrevista serão arcados pelo candidato. Caso o candidato não resida no Distrito Federal, a entrevista poderá ser realizada por videoconferência. Para os candidatos residentes no Distrito Federal, a entrevista poderá ser realizada na sede do Cade ou por videoconferência.\r\n\r\nSerão automaticamente desclassificados os candidatos que não possuam a qualificação profissional mínima prevista no Termo de Referência, bem como os candidatos que não comparecerem à entrevista.\r\n\r\nOs candidatos que já atuaram como servidores junto ao Cade e que se enquadrem no artigo 2º da Lei 12.813, de 16 de maio de 2013, deverão respeitar o prazo de interstício de 6 meses, conforme estabelece o artigo 6º da referida lei, a contar da data da dispensa, exoneração, destituição, demissão ou aposentadoria do servidor até a data de assinatura do contrato.",
+    "local": "Remoto",
+    "data_fim": "2027-01-08"
+  },
+  {
+    "torid": "unesco:4c7ca75c-08ac-4298-e0c3-08df5072fc1d",
+    "graduacao": [
+      "administração",
+      "direito",
+      "políticas públicas",
+      "comunicação"
+    ],
+    "pos_graduacao": [
+      "pós-graduação",
+      "especialização",
+      "lato sensu",
+      "mba"
+    ],
+    "mestrado": true,
+    "doutorado": true,
+    "anos_experiencia": 9,
+    "ferramentas": [
+      "r",
+      "excel",
+      "sic",
+      "sas",
+      "git"
+    ],
+    "idiomas": [],
+    "certificacoes": [],
+    "valor": null,
+    "area_principal": "",
+    "requisitos_obrigatorios": [],
+    "requisitos_desejaveis": [],
+    "titulo": "914BRZ1155 - EDITAL Nº 65/2026 - 1 vaga - Consultor Individual",
+    "descricao": "Consultoria especializada para subsidiar tecnicamente a SECADI na elaboração de documentos técnicos sobre trauma, luto, primeiros cuidados psicológicos, impactos psicossociais das emergências",
+    "local": "",
+    "data_fim": "2026-12-14"
   }
 ]

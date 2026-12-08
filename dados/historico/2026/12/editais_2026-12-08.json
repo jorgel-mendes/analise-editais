@@ -171,6 +171,44 @@
     "url_externo": "https://parceiros.undp.org.br/opportunities"
   },
   {
+    "id": 1622,
+    "torid": 146518,
+    "createdBy": "ana.correia",
+    "title": "Contratação de consultoria técnica especializada em matéria de defesa da concorrência para fornecer insumos para atualização do Guia de Termo de Compromisso de Cessação (TCC) do Cade.",
+    "startDate": "2026-12-08T03:00:00",
+    "endDate": "2027-01-08T03:00:00",
+    "local": "Remoto",
+    "receivingEmail": "prodoc@cade.gov.br",
+    "enabled": true,
+    "description": "O processo seletivo está aberto para participação de candidatos estrangeiros e brasileiros, residentes tanto no Brasil quanto no exterior. É de responsabilidade do candidato a adequação às normas de permanência e autorização para trabalho no país, incluindo o visto para estrangeiros. O candidato deve estar disponível para a realização das atividades propostas conforme previsto este termo de referência.\r\n\r\nOs interessados em participar do certame devem encaminhar curriculum vitae para prodoc@cade.gov.br até 15 dias após a divulgação da oportunidade no portal de parceiros do PNUD, conforme orientações estabelecidas neste Termo de Referência. Favor indicar no campo “assunto” o código: Termo de Compromisso de Cessação (TCC) do Cade – [nome completo do candidato].\r\n\r\nAs entrevistas serão agendadas pela equipe do Cade. Somente candidatos pré-selecionados serão convocados. Os custos para a entrevista serão arcados pelo candidato. Caso o candidato não resida no Distrito Federal, a entrevista poderá ser realizada por videoconferência. Para os candidatos residentes no Distrito Federal, a entrevista poderá ser realizada na sede do Cade ou por videoconferência.\r\n\r\nSerão automaticamente desclassificados os candidatos que não possuam a qualificação profissional mínima prevista no Termo de Referência, bem como os candidatos que não comparecerem à entrevista.\r\n\r\nOs candidatos que já atuaram como servidores junto ao Cade e que se enquadrem no artigo 2º da Lei 12.813, de 16 de maio de 2013, deverão respeitar o prazo de interstício de 6 meses, conforme estabelece o artigo 6º da referida lei, a contar da data da dispensa, exoneração, destituição, demissão ou aposentadoria do servidor até a data de assinatura do contrato.",
+    "approver": "aline.santana,andrea.bolzon,brenda.felix,carolina.parisotto,kalyandra.leite,livia.nogueira,livia.silva,michelle.santos,rosana.tomazini",
+    "comments": "TR revisado e validado pelo PNUD",
+    "created": "2026-12-08T10:31:09.7655219",
+    "canApprove": false,
+    "statusDescription": "Aprovada",
+    "fonte": "pnud",
+    "url_externo": "https://parceiros.undp.org.br/opportunities"
+  },
+  {
+    "id": "unesco:4c7ca75c-08ac-4298-e0c3-08df5072fc1d",
+    "title": "914BRZ1155 - EDITAL Nº 65/2026 - 1 vaga - Consultor Individual",
+    "description": "Consultoria especializada para subsidiar tecnicamente a SECADI na elaboração de documentos técnicos sobre trauma, luto, primeiros cuidados psicológicos, impactos psicossociais das emergências",
+    "comments": "",
+    "startDate": "2026-12-08T00:00:00",
+    "endDate": "2026-12-14T00:00:00",
+    "local": "",
+    "receivingEmail": "",
+    "statusDescription": "Ongoing",
+    "created": "2026-12-08T00:00:00",
+    "torid": "unesco:4c7ca75c-08ac-4298-e0c3-08df5072fc1d",
+    "fonte": "unesco",
+    "orgao_parceiro": "UNESCO",
+    "url_externo": "https://roster.brasilia.unesco.org/",
+    "tor_urls": [
+      "https://apiroster.brasilia.unesco.org/api/public/download/29f8ee95-46d8-4712-7140-08df51259097"
+    ]
+  },
+  {
     "id": "unesco:9e5909d1-e86d-4200-6232-08df5166623b",
     "title": "914BRZ1164 - EDITAL 04/2026 - 3 VAGAS - Consultor Individual",
     "description": "Consultoria técnica especializada para o desenvolvimento de diagnósticos, metodologias e estratégias voltadas ao fortalecimento da comunicação institucional do FNDE, com foco no mapeamento de fluxos.",
@@ -323,24 +361,22 @@
     ]
   },
   {
-    "id": "oei:contratacao-de-consultor-projeto-abdi-tr-13260",
-    "title": "Contratação de consultor PROJETO ABDI – TR 13260 REPUBLICADO",
-    "description": "Contratação de consultoria técnica individual, especializada em engenharia de plataformas e infraestrutura de nuvem, para prestação de serviços técnicos de apoio à ABDI no âmbito do Projeto Nuvem Brasileira, compreendendo a sistematização da Escuta de Mercado, o diagnóstico da capacidade de oferta do ecossistema nacional, o aprimoramento metodológico do Gradiente de Soberania e a produção de subsídios técnicos para a modelagem da solução e do futuro instrumento convocatório.",
-    "comments": "R$ 96.840,00",
-    "startDate": "2026-09-29",
-    "endDate": "2026-10-16",
-    "local": "Remota e/ou presencial em Brasília - DF",
+    "id": "oei:contratacao-de-consultor-na-modalidade-produto-projeto-cais-das-artes-es-tr13363",
+    "title": "Contratação de consultor na Modalidade PRODUTO PROJETO CAIS DAS ARTES/ES – TR13363",
+    "description": "Contratação de pessoa assistente de projeto para apoio em demandas diárias relacionadas ao cumprimento das metas e objetivos pactuados na gestão do Cais das Artes.",
+    "comments": "R$ 18.000,00",
+    "startDate": "2026-10-20",
+    "endDate": "2026-10-25",
+    "local": "Vitória - ES",
     "receivingEmail": "selecao.bra@oei.int",
-    "statusDescription": "En fase de apresentação",
-    "created": "2026-09-29",
-    "torid": "oei:contratacao-de-consultor-projeto-abdi-tr-13260",
+    "statusDescription": "En evaluación",
+    "created": "2026-10-20",
+    "torid": "oei:contratacao-de-consultor-na-modalidade-produto-projeto-cais-das-artes-es-tr13363",
     "fonte": "oei",
     "orgao_parceiro": "OEI",
-    "url_externo": "https://oei.int/oficinas/brasil/contrataciones/contratacao-de-consultor-projeto-abdi-tr-13260/",
+    "url_externo": "https://oei.int/oficinas/brasil/contrataciones/contratacao-de-consultor-na-modalidade-produto-projeto-cais-das-artes-es-tr13363/",
     "tor_urls": [
-      "https://oei.int/wp-content/uploads/2024/09/procedimento-de-contratacao-v7-publico.pdf",
-      "https://oei.int/wp-content/uploads/2026/09/termo-de-referencia-13260-republicado.pdf",
-      "https://oei.int/wp-content/uploads/2026/09/errata-13260.pdf"
+      "https://oei.int/wp-content/uploads/2026/10/termo-de-referencia-tr13363.pdf"
     ]
   },
   {
@@ -361,6 +397,45 @@
     "tor_urls": [
       "https://oei.int/wp-content/uploads/2024/09/procedimento-de-contratacao-v7-publico.pdf",
       "https://oei.int/wp-content/uploads/2026/10/termo-de-referencia-13327.pdf"
+    ]
+  },
+  {
+    "id": "oei:contratacao-de-consultor-na-modalidade-produto-projeto-oei-bra-24-004-tr13375",
+    "title": "Contratação de consultor na Modalidade PRODUTO PROJETO OEI/BRA/24/004 – TR13375",
+    "description": "Consultoria técnica para o mapeamento analítico, diagnóstico institucional, definição de processos operacionais e elaboração dos Manuais Operacionais Padronizados da Diretoria de Contratos, Convênios e Sanções DICON e suas coordenadorias: Coordenadoria de Contratos (CONTR), Coordenadoria de Convênios (CONVE) e Coordenadoria de Processos Sancionatórios (COPSA), visando ao fortalecimento da governança para monitoramento das iniciativas estratégicas da Diretoria, à mitigação de riscos operacionais, à padronização das rotinas administrativas e à implementação de estratégia de transferência de conhecimento para as equipes da Secretaria da Educação do Estado de São Paulo (SEDUC-SP).",
+    "comments": "R$ 70.000,00",
+    "startDate": "2026-10-23",
+    "endDate": "2026-10-23",
+    "local": "São Paulo - SP",
+    "receivingEmail": "selecao.bra@oei.int",
+    "statusDescription": "En evaluación",
+    "created": "2026-10-23",
+    "torid": "oei:contratacao-de-consultor-na-modalidade-produto-projeto-oei-bra-24-004-tr13375",
+    "fonte": "oei",
+    "orgao_parceiro": "OEI/BRA",
+    "url_externo": "https://oei.int/oficinas/brasil/contrataciones/contratacao-de-consultor-na-modalidade-produto-projeto-oei-bra-24-004-tr13375/",
+    "tor_urls": [
+      "https://oei.int/wp-content/uploads/2026/10/termo-de-referencia-tr13375.pdf"
+    ]
+  },
+  {
+    "id": "oei:contratacao-de-consultor-na-modalidade-produto-projeto-acordo-exec-secult-sa-tr-13326",
+    "title": "Contratação de consultor na Modalidade PRODUTO PROJETO ACORDO EXEC SECULT SA – TR 13326",
+    "description": "Contratação de Consultoria Técnica em Gestão Operacional nos equipamentos do Complexo Cultural de Salvador sob gestão da OEI.",
+    "comments": "R$ 28.000,00",
+    "startDate": "2026-10-16",
+    "endDate": "2026-10-20",
+    "local": "Salvador - BA",
+    "receivingEmail": "selecao.bra@oei.int",
+    "statusDescription": "En fase de apresentação",
+    "created": "2026-10-16",
+    "torid": "oei:contratacao-de-consultor-na-modalidade-produto-projeto-acordo-exec-secult-sa-tr-13326",
+    "fonte": "oei",
+    "orgao_parceiro": "OEI",
+    "url_externo": "https://oei.int/oficinas/brasil/contrataciones/contratacao-de-consultor-na-modalidade-produto-projeto-acordo-exec-secult-sa-tr-13326/",
+    "tor_urls": [
+      "https://oei.int/wp-content/uploads/2024/09/procedimento-de-contratacao-v7-publico.pdf",
+      "https://oei.int/wp-content/uploads/2026/10/termo-de-referencia-13326.pdf"
     ]
   },
   {
@@ -386,61 +461,44 @@
     ]
   },
   {
-    "id": "oei:contratacao-de-consultor-na-modalidade-produto-projeto-acordo-exec-secult-sa-tr-13326",
-    "title": "Contratação de consultor na Modalidade PRODUTO PROJETO ACORDO EXEC SECULT SA – TR 13326",
-    "description": "Contratação de Consultoria Técnica em Gestão Operacional nos equipamentos do Complexo Cultural de Salvador sob gestão da OEI.",
-    "comments": "R$ 28.000,00",
-    "startDate": "2026-10-16",
-    "endDate": "2026-10-20",
-    "local": "Salvador - BA",
+    "id": "oei:contratacao-de-consultor-projeto-abdi-tr-13260",
+    "title": "Contratação de consultor PROJETO ABDI – TR 13260 REPUBLICADO",
+    "description": "Contratação de consultoria técnica individual, especializada em engenharia de plataformas e infraestrutura de nuvem, para prestação de serviços técnicos de apoio à ABDI no âmbito do Projeto Nuvem Brasileira, compreendendo a sistematização da Escuta de Mercado, o diagnóstico da capacidade de oferta do ecossistema nacional, o aprimoramento metodológico do Gradiente de Soberania e a produção de subsídios técnicos para a modelagem da solução e do futuro instrumento convocatório.",
+    "comments": "R$ 96.840,00",
+    "startDate": "2026-09-29",
+    "endDate": "2026-10-16",
+    "local": "Remota e/ou presencial em Brasília - DF",
     "receivingEmail": "selecao.bra@oei.int",
     "statusDescription": "En fase de apresentação",
-    "created": "2026-10-16",
-    "torid": "oei:contratacao-de-consultor-na-modalidade-produto-projeto-acordo-exec-secult-sa-tr-13326",
+    "created": "2026-09-29",
+    "torid": "oei:contratacao-de-consultor-projeto-abdi-tr-13260",
     "fonte": "oei",
     "orgao_parceiro": "OEI",
-    "url_externo": "https://oei.int/oficinas/brasil/contrataciones/contratacao-de-consultor-na-modalidade-produto-projeto-acordo-exec-secult-sa-tr-13326/",
+    "url_externo": "https://oei.int/oficinas/brasil/contrataciones/contratacao-de-consultor-projeto-abdi-tr-13260/",
     "tor_urls": [
       "https://oei.int/wp-content/uploads/2024/09/procedimento-de-contratacao-v7-publico.pdf",
-      "https://oei.int/wp-content/uploads/2026/10/termo-de-referencia-13326.pdf"
+      "https://oei.int/wp-content/uploads/2026/09/termo-de-referencia-13260-republicado.pdf",
+      "https://oei.int/wp-content/uploads/2026/09/errata-13260.pdf"
     ]
   },
   {
-    "id": "oei:contratacao-de-consultor-na-modalidade-produto-projeto-cais-das-artes-es-tr13363",
-    "title": "Contratação de consultor na Modalidade PRODUTO PROJETO CAIS DAS ARTES/ES – TR13363",
-    "description": "Contratação de pessoa assistente de projeto para apoio em demandas diárias relacionadas ao cumprimento das metas e objetivos pactuados na gestão do Cais das Artes.",
-    "comments": "R$ 18.000,00",
-    "startDate": "2026-10-20",
-    "endDate": "2026-10-25",
-    "local": "Vitória - ES",
+    "id": "oei:contratacao-de-consultor-na-modalidade-produto-projeto-cais-das-artes-es-tr-13384",
+    "title": "Contratação de consultor na Modalidade PRODUTO PROJETO CAIS DAS ARTES/ES – TR 13384",
+    "description": "Contratação de Especialista em Infraestrutura e Operações, de nível gerencial, para planejar, coordenar e monitorar a infraestrutura e os serviços operacionais do Complexo Cultural Cais das Artes, com entregas técnicas mensais.",
+    "comments": "R$ 39.000,00",
+    "startDate": "2026-10-28",
+    "endDate": "2026-11-01",
+    "local": "Cais das Artes -Vitória ES",
     "receivingEmail": "selecao.bra@oei.int",
-    "statusDescription": "En evaluación",
-    "created": "2026-10-20",
-    "torid": "oei:contratacao-de-consultor-na-modalidade-produto-projeto-cais-das-artes-es-tr13363",
+    "statusDescription": "En fase de apresentação",
+    "created": "2026-10-28",
+    "torid": "oei:contratacao-de-consultor-na-modalidade-produto-projeto-cais-das-artes-es-tr-13384",
     "fonte": "oei",
     "orgao_parceiro": "OEI",
-    "url_externo": "https://oei.int/oficinas/brasil/contrataciones/contratacao-de-consultor-na-modalidade-produto-projeto-cais-das-artes-es-tr13363/",
+    "url_externo": "https://oei.int/oficinas/brasil/contrataciones/contratacao-de-consultor-na-modalidade-produto-projeto-cais-das-artes-es-tr-13384/",
     "tor_urls": [
-      "https://oei.int/wp-content/uploads/2026/10/termo-de-referencia-tr13363.pdf"
-    ]
-  },
-  {
-    "id": "oei:contratacao-de-consultor-na-modalidade-produto-projeto-oei-bra-24-004-tr13375",
-    "title": "Contratação de consultor na Modalidade PRODUTO PROJETO OEI/BRA/24/004 – TR13375",
-    "description": "Consultoria técnica para o mapeamento analítico, diagnóstico institucional, definição de processos operacionais e elaboração dos Manuais Operacionais Padronizados da Diretoria de Contratos, Convênios e Sanções DICON e suas coordenadorias: Coordenadoria de Contratos (CONTR), Coordenadoria de Convênios (CONVE) e Coordenadoria de Processos Sancionatórios (COPSA), visando ao fortalecimento da governança para monitoramento das iniciativas estratégicas da Diretoria, à mitigação de riscos operacionais, à padronização das rotinas administrativas e à implementação de estratégia de transferência de conhecimento para as equipes da Secretaria da Educação do Estado de São Paulo (SEDUC-SP).",
-    "comments": "R$ 70.000,00",
-    "startDate": "2026-10-23",
-    "endDate": "2026-10-23",
-    "local": "São Paulo - SP",
-    "receivingEmail": "selecao.bra@oei.int",
-    "statusDescription": "En evaluación",
-    "created": "2026-10-23",
-    "torid": "oei:contratacao-de-consultor-na-modalidade-produto-projeto-oei-bra-24-004-tr13375",
-    "fonte": "oei",
-    "orgao_parceiro": "OEI/BRA",
-    "url_externo": "https://oei.int/oficinas/brasil/contrataciones/contratacao-de-consultor-na-modalidade-produto-projeto-oei-bra-24-004-tr13375/",
-    "tor_urls": [
-      "https://oei.int/wp-content/uploads/2026/10/termo-de-referencia-tr13375.pdf"
+      "https://oei.int/wp-content/uploads/2024/09/procedimento-de-contratacao-v7-publico.pdf",
+      "https://oei.int/wp-content/uploads/2026/10/termo-de-referencia-13348.pdf"
     ]
   },
   {
@@ -505,6 +563,26 @@
     ]
   },
   {
+    "id": "oei:contratacao-de-consultor-projeto-fpos-2-open-society-foundation-tr-13370",
+    "title": "Contratação de consultor PROJETO FPOS 2 – OPEN SOCIETY FOUNDATION – TR 13370",
+    "description": "O presente termo destina-se à contratação de pessoa física para a realização do monitoramento técnico, físicofinanceiro e territorial da implantação da Etapa 1 do Piloto de Convergência: Fortalecimento da Agricultura Familiar por meio de Energia Renovável e Armazenamento, no âmbito do PTE-NE, compreendendo a estruturação do sistema de monitoramento, a análise técnica dos produtos da pessoa jurídica executora, a verificação in loco das atividades nos territórios, a gestão de riscos e a avaliação final da Etapa, com vistas a subsidiar o Consórcio Nordeste (custeadas pelo projeto) e a OEI na validação das entregas e na preparação da Etapa 2",
+    "comments": "R$ 195.000,00",
+    "startDate": "2026-10-29",
+    "endDate": "2026-11-04",
+    "local": "Remoto com visitas de campo nos locais de implementação",
+    "receivingEmail": "selecao.bra@oei.int",
+    "statusDescription": "En fase de apresentação",
+    "created": "2026-10-29",
+    "torid": "oei:contratacao-de-consultor-projeto-fpos-2-open-society-foundation-tr-13370",
+    "fonte": "oei",
+    "orgao_parceiro": "OEI",
+    "url_externo": "https://oei.int/oficinas/brasil/contrataciones/contratacao-de-consultor-projeto-fpos-2-open-society-foundation-tr-13370/",
+    "tor_urls": [
+      "https://oei.int/wp-content/uploads/2024/09/procedimento-de-contratacao-v7-publico.pdf",
+      "https://oei.int/wp-content/uploads/2026/10/termo-de-referencia-13370.pdf"
+    ]
+  },
+  {
     "id": "oei:contratacao-de-consultor-na-modalidade-produto-projeto-oei-bra-24-004-tr13375-2",
     "title": "Contratação de consultor na Modalidade PRODUTO PROJETO OEI/BRA/24/004 – TR 13375",
     "description": "Consultoria técnica para o mapeamento analítico, diagnóstico institucional, definição de processos operacionais e elaboração dos Manuais Operacionais Padronizados da Diretoria de Contratos, Convênios e Sanções DICON e suas coordenadorias: Coordenadoria de Contratos (CONTR), Coordenadoria de Convênios (CONVE) e Coordenadoria de Processos Sancionatórios (COPSA), visando ao fortalecimento da governança para monitoramento das iniciativas estratégicas da Diretoria, à mitigação de riscos operacionais, à padronização das rotinas administrativas e à implementação de estratégia de transferência de conhecimento para as equipes da Secretaria da Educação do Estado de São Paulo (SEDUC-SP)",
@@ -521,26 +599,6 @@
     "url_externo": "https://oei.int/oficinas/brasil/contrataciones/contratacao-de-consultor-na-modalidade-produto-projeto-oei-bra-24-004-tr13375-2/",
     "tor_urls": [
       "https://oei.int/wp-content/uploads/2026/10/termo-de-referencia-tr13375.pdf"
-    ]
-  },
-  {
-    "id": "oei:contratacao-de-consultor-na-modalidade-produto-projeto-cais-das-artes-es-tr-13384",
-    "title": "Contratação de consultor na Modalidade PRODUTO PROJETO CAIS DAS ARTES/ES – TR 13384",
-    "description": "Contratação de Especialista em Infraestrutura e Operações, de nível gerencial, para planejar, coordenar e monitorar a infraestrutura e os serviços operacionais do Complexo Cultural Cais das Artes, com entregas técnicas mensais.",
-    "comments": "R$ 39.000,00",
-    "startDate": "2026-10-28",
-    "endDate": "2026-11-01",
-    "local": "Cais das Artes -Vitória ES",
-    "receivingEmail": "selecao.bra@oei.int",
-    "statusDescription": "En fase de apresentação",
-    "created": "2026-10-28",
-    "torid": "oei:contratacao-de-consultor-na-modalidade-produto-projeto-cais-das-artes-es-tr-13384",
-    "fonte": "oei",
-    "orgao_parceiro": "OEI",
-    "url_externo": "https://oei.int/oficinas/brasil/contrataciones/contratacao-de-consultor-na-modalidade-produto-projeto-cais-das-artes-es-tr-13384/",
-    "tor_urls": [
-      "https://oei.int/wp-content/uploads/2024/09/procedimento-de-contratacao-v7-publico.pdf",
-      "https://oei.int/wp-content/uploads/2026/10/termo-de-referencia-13348.pdf"
     ]
   },
   {
@@ -563,26 +621,6 @@
     ]
   },
   {
-    "id": "oei:contratacao-de-consultor-projeto-fpos-2-open-society-foundation-tr-13370",
-    "title": "Contratação de consultor PROJETO FPOS 2 – OPEN SOCIETY FOUNDATION – TR 13370",
-    "description": "O presente termo destina-se à contratação de pessoa física para a realização do monitoramento técnico, físicofinanceiro e territorial da implantação da Etapa 1 do Piloto de Convergência: Fortalecimento da Agricultura Familiar por meio de Energia Renovável e Armazenamento, no âmbito do PTE-NE, compreendendo a estruturação do sistema de monitoramento, a análise técnica dos produtos da pessoa jurídica executora, a verificação in loco das atividades nos territórios, a gestão de riscos e a avaliação final da Etapa, com vistas a subsidiar o Consórcio Nordeste (custeadas pelo projeto) e a OEI na validação das entregas e na preparação da Etapa 2",
-    "comments": "R$ 195.000,00",
-    "startDate": "2026-10-29",
-    "endDate": "2026-11-04",
-    "local": "Remoto com visitas de campo nos locais de implementação",
-    "receivingEmail": "selecao.bra@oei.int",
-    "statusDescription": "En fase de apresentação",
-    "created": "2026-10-29",
-    "torid": "oei:contratacao-de-consultor-projeto-fpos-2-open-society-foundation-tr-13370",
-    "fonte": "oei",
-    "orgao_parceiro": "OEI",
-    "url_externo": "https://oei.int/oficinas/brasil/contrataciones/contratacao-de-consultor-projeto-fpos-2-open-society-foundation-tr-13370/",
-    "tor_urls": [
-      "https://oei.int/wp-content/uploads/2024/09/procedimento-de-contratacao-v7-publico.pdf",
-      "https://oei.int/wp-content/uploads/2026/10/termo-de-referencia-13370.pdf"
-    ]
-  },
-  {
     "id": "oei:contratacao-de-consultor-na-modalidade-produto-projeto-abdi-tr13396",
     "title": "Contratação de consultor na Modalidade PRODUTO PROJETO ABDI – TR13396",
     "description": "Contratar consultoria técnica especializada, na modalidade individual por produto, para apoiar a ABDI na formulação e na implementação inicial de sua estratégia de comunicação institucional, fortalecendo seu posicionamento como executora e articuladora da Nova Indústria Brasil e ampliando a visibilidade de seus programas, projetos e resultados. A contratação tem como finalidades: Diagnosticar a comunicação da ABDI, abrangendo canais, públicos, marca, imprensa, presença digital, contratos e fluxos com agências. Elaborar o Plano Estratégico de Comunicação 20272028, com posicionamento, narrativa institucional, objetivos, metas e indicadores. Propor estratégia de comunicação digital da Agência. Planejar campanhas integradas e o calendário de eventos para os projetos prioritários do Plano de Ação da ABDI. Propor modelo de governança, fluxos de trabalho e instrumentos de acompanhamento das ações e dos contratos de comunicação. Capacitar a equipe interna e consolidar recomendações para a continuidade da execução.",
@@ -602,6 +640,25 @@
     ]
   },
   {
+    "id": "oei:contratacao-de-consultor-na-modalidade-produto-projeto-oei-bra-22-003-tr13401",
+    "title": "Contratação de consultor na Modalidade PRODUTO PROJETO OEI/BRA/22/003 – TR13401",
+    "description": "Contratar consultoria técnica especializada, de natureza temporária e por produto, para a elaboração de estudos, diagnósticos, metodologias e propostas de arquitetura de referência voltados ao aprimoramento da governança de segurança da informação e da interoperabilidade dos sistemas tecnológicos da Secretaria de Educação do Recife. A consultoria terá como finalidade o desenvolvimento e a transferência de conhecimentos técnicos especializados, a formulação de modelos de integração e a proposição de diretrizes institucionais que contribuam para o fortalecimento das capacidades técnicas da Secretaria, em consonância com os objetivos e resultados previstos no Projeto de Cooperação Técnica Internacional OEI/BRA/22/003.",
+    "comments": "R$ 168.000,00",
+    "startDate": "2026-11-13",
+    "endDate": "2026-11-18",
+    "local": "Recife - PE",
+    "receivingEmail": "selecao.bra@oei.int",
+    "statusDescription": "En evaluación",
+    "created": "2026-11-13",
+    "torid": "oei:contratacao-de-consultor-na-modalidade-produto-projeto-oei-bra-22-003-tr13401",
+    "fonte": "oei",
+    "orgao_parceiro": "OEI/BRA",
+    "url_externo": "https://oei.int/oficinas/brasil/contrataciones/contratacao-de-consultor-na-modalidade-produto-projeto-oei-bra-22-003-tr13401/",
+    "tor_urls": [
+      "https://oei.int/wp-content/uploads/2026/11/termo-de-referencia-tr13401.pdf"
+    ]
+  },
+  {
     "id": "oei:contratacao-de-consultor-na-modalidade-produto-projeto-abdi-tr13409",
     "title": "Contratação de consultor na Modalidade PRODUTO PROJETO ABDI – TR13409",
     "description": "Contratar consultoria técnica especializada em gestão de projetos, na modalidade individual por produto, para apoiar a implementação do Projeto Destrava Brasil nas frentes Anvisa, ANM e INPI, por meio de suporte ao planejamento, à gestão, ao acompanhamento e ao monitoramento das ações e iniciativas. A contratação tem como finalidades: Estruturar o modelo de gestão e acompanhamento do projeto, com cronograma consolidado e instrumentos de controle de entregas, riscos, indicadores, pendências e planos de ação. Organizar a rotina de acompanhamento e reporte à gerência responsável. Consolidar periodicamente a execução das frentes, com análise de desvios, riscos e pendências e recomendações para a gestão. Manter atualizados os instrumentos de acompanhamento ao longo da vigência. Consolidar os resultados de gestão do período e as recomendações para a continuidade do projeto.",
@@ -618,26 +675,6 @@
     "url_externo": "https://oei.int/oficinas/brasil/contrataciones/contratacao-de-consultor-na-modalidade-produto-projeto-abdi-tr13409/",
     "tor_urls": [
       "https://oei.int/wp-content/uploads/2026/11/termo-de-referencia-tr13409.pdf"
-    ]
-  },
-  {
-    "id": "oei:contratacao-de-consultor-projeto-abdi-13420",
-    "title": "Contratação de consultor PROJETO ABDI – 13420",
-    "description": "Contratar consultoria técnica especializada, na modalidade individual por produto, para apoiar a ABDI na incorporação de critérios de sustentabilidade ambiental, climática e territorial às frentes de industrialização de minerais críticos e estratégicos conduzidas pela Agência, e na produção de subsídios técnicos e normativos para a Plataforma de Inteligência Industrial, a carteira nacional de projetos e o suporte técnico ao CIMCE. A contratação tem como finalidades: Diagnosticar os requisitos ambientais, climáticos e de rastreabilidade incidentes sobre as cadeias de lítio/materiais para baterias e terras raras/ímãs permanentes. Propor matriz de critérios e indicadores de sustentabilidade, com abordagem de ACV, para a Plataforma de Inteligência Industrial e a triagem da carteira nacional de projetos. Elaborar protocolo de avaliação ambiental e de ciclo de vida aplicável aos projetos de refino de lítio e à cadeia de terras raras. Produzir notas técnicas de apoio ao CIMCE e à agenda regulatória do setor. Fornecer insumos de sustentabilidade para a estratégia de cooperação tecnológica internacional e acesso a mercados. Transferir conhecimento às equipes técnicas da ABDI.",
-    "comments": "R$ 96.840,00",
-    "startDate": "2026-11-16",
-    "endDate": "2026-11-22",
-    "local": "Brasília - DF",
-    "receivingEmail": "selecao.bra@oei.int",
-    "statusDescription": "En fase de apresentação",
-    "created": "2026-11-16",
-    "torid": "oei:contratacao-de-consultor-projeto-abdi-13420",
-    "fonte": "oei",
-    "orgao_parceiro": "OEI",
-    "url_externo": "https://oei.int/oficinas/brasil/contrataciones/contratacao-de-consultor-projeto-abdi-13420/",
-    "tor_urls": [
-      "https://oei.int/wp-content/uploads/2024/09/procedimento-de-contratacao-v7-publico.pdf",
-      "https://oei.int/wp-content/uploads/2026/11/termo-de-referencia-13420.pdf"
     ]
   },
   {
@@ -661,25 +698,6 @@
     ]
   },
   {
-    "id": "oei:contratacao-de-consultor-na-modalidade-produto-projeto-oei-bra-22-003-tr13401",
-    "title": "Contratação de consultor na Modalidade PRODUTO PROJETO OEI/BRA/22/003 – TR13401",
-    "description": "Contratar consultoria técnica especializada, de natureza temporária e por produto, para a elaboração de estudos, diagnósticos, metodologias e propostas de arquitetura de referência voltados ao aprimoramento da governança de segurança da informação e da interoperabilidade dos sistemas tecnológicos da Secretaria de Educação do Recife. A consultoria terá como finalidade o desenvolvimento e a transferência de conhecimentos técnicos especializados, a formulação de modelos de integração e a proposição de diretrizes institucionais que contribuam para o fortalecimento das capacidades técnicas da Secretaria, em consonância com os objetivos e resultados previstos no Projeto de Cooperação Técnica Internacional OEI/BRA/22/003.",
-    "comments": "R$ 168.000,00",
-    "startDate": "2026-11-13",
-    "endDate": "2026-11-18",
-    "local": "Recife - PE",
-    "receivingEmail": "selecao.bra@oei.int",
-    "statusDescription": "En evaluación",
-    "created": "2026-11-13",
-    "torid": "oei:contratacao-de-consultor-na-modalidade-produto-projeto-oei-bra-22-003-tr13401",
-    "fonte": "oei",
-    "orgao_parceiro": "OEI/BRA",
-    "url_externo": "https://oei.int/oficinas/brasil/contrataciones/contratacao-de-consultor-na-modalidade-produto-projeto-oei-bra-22-003-tr13401/",
-    "tor_urls": [
-      "https://oei.int/wp-content/uploads/2026/11/termo-de-referencia-tr13401.pdf"
-    ]
-  },
-  {
     "id": "oei:licitacao-no-13360-2026-oei-funai-aecid-tecnica-e-preco",
     "title": "LICITAÇÃO Nº 13360/2026- OEI/FUNAI-AECID TÉCNICA E PREÇO",
     "description": "Contratação de pessoa jurídica especializada para apoio técnico e operacional à FUNAI e à OEI no planejamento e no desenvolvimento dos três encontros formativos e do encontro nacional de intercâmbio, incluindo o levantamento de necessidades, apoio à seleção de participantes, elaboração de propostas de metodológicas, sistematização de informações, articulação com fornecedores e acompanhamento da execução dos serviços necessários à realização das atividades, sob orientação, supervisão da Funai e da OEI e validação da FUNAI, da OEI e da AECID, conforme especificações contidas no Termo de Referência, Anexo “A”, do Edital.",
@@ -699,6 +717,46 @@
       "https://oei.int/wp-content/uploads/2026/10/edital-licitacao-no-13360-2026-oei-funai-aecid-pdf-d4sign.pdf",
       "https://oei.int/wp-content/uploads/2026/10/link-para-licitacao-13360-2026-oei-funai-aecid.pdf",
       "https://oei.int/wp-content/uploads/2026/10/ata-recebimento-documentacao-e-proposta-13360-2026-oei-funai-aecid.pdf"
+    ]
+  },
+  {
+    "id": "oei:contratacao-de-consultor-projeto-abdi-13420",
+    "title": "Contratação de consultor PROJETO ABDI – 13420",
+    "description": "Contratar consultoria técnica especializada, na modalidade individual por produto, para apoiar a ABDI na incorporação de critérios de sustentabilidade ambiental, climática e territorial às frentes de industrialização de minerais críticos e estratégicos conduzidas pela Agência, e na produção de subsídios técnicos e normativos para a Plataforma de Inteligência Industrial, a carteira nacional de projetos e o suporte técnico ao CIMCE. A contratação tem como finalidades: Diagnosticar os requisitos ambientais, climáticos e de rastreabilidade incidentes sobre as cadeias de lítio/materiais para baterias e terras raras/ímãs permanentes. Propor matriz de critérios e indicadores de sustentabilidade, com abordagem de ACV, para a Plataforma de Inteligência Industrial e a triagem da carteira nacional de projetos. Elaborar protocolo de avaliação ambiental e de ciclo de vida aplicável aos projetos de refino de lítio e à cadeia de terras raras. Produzir notas técnicas de apoio ao CIMCE e à agenda regulatória do setor. Fornecer insumos de sustentabilidade para a estratégia de cooperação tecnológica internacional e acesso a mercados. Transferir conhecimento às equipes técnicas da ABDI.",
+    "comments": "R$ 96.840,00",
+    "startDate": "2026-11-16",
+    "endDate": "2026-11-22",
+    "local": "Brasília - DF",
+    "receivingEmail": "selecao.bra@oei.int",
+    "statusDescription": "En fase de apresentação",
+    "created": "2026-11-16",
+    "torid": "oei:contratacao-de-consultor-projeto-abdi-13420",
+    "fonte": "oei",
+    "orgao_parceiro": "OEI",
+    "url_externo": "https://oei.int/oficinas/brasil/contrataciones/contratacao-de-consultor-projeto-abdi-13420/",
+    "tor_urls": [
+      "https://oei.int/wp-content/uploads/2024/09/procedimento-de-contratacao-v7-publico.pdf",
+      "https://oei.int/wp-content/uploads/2026/11/termo-de-referencia-13420.pdf"
+    ]
+  },
+  {
+    "id": "oei:contratacao-de-consultor-na-modalidade-produto-projeto-abdi-tr13386",
+    "title": "Contratação de consultor na Modalidade PRODUTO PROJETO ABDI – TR13386",
+    "description": "Contratar consultoria técnica especializada, na modalidade individual por produto, para atuar no planejamento estratégico, no acompanhamento do portfólio de programas e projetos e na avaliação de políticas industriais vinculadas à Nova Indústria Brasil, no âmbito da DIEI, de modo a apoiar a tomada de decisão e o cumprimento das entregas. A contratação tem como finalidades: Mapear o portfólio de programas e projetos da DIEI e seu alinhamento às missões e objetivos da NIB. Analisar os indicadores de desempenho, as metas pactuadas e os critérios de mensuração dos resultados. Acompanhar a execução física e orçamentária e identificar riscos aos resultados previstos. Diagnosticar o desempenho do portfólio, com identificação de desvios e gargalos operacionais. Avaliar os resultados alcançados e a contribuição das iniciativas para a NIB, incluindo análises ex ante e ex post quando aplicável. Consolidar as análises em relatório gerencial integrado, com medidas de aprimoramento.",
+    "comments": "R$ 101.400,00",
+    "startDate": "2026-11-16",
+    "endDate": "2026-11-22",
+    "local": "Híbrido com atividades presenciais na sede ABDI em Brasília",
+    "receivingEmail": "selecao.bra@oei.int",
+    "statusDescription": "En fase de apresentação",
+    "created": "2026-11-16",
+    "torid": "oei:contratacao-de-consultor-na-modalidade-produto-projeto-abdi-tr13386",
+    "fonte": "oei",
+    "orgao_parceiro": "OEI",
+    "url_externo": "https://oei.int/oficinas/brasil/contrataciones/contratacao-de-consultor-na-modalidade-produto-projeto-abdi-tr13386/",
+    "tor_urls": [
+      "https://oei.int/wp-content/uploads/2026/11/termo-de-referencia-tr13386.pdf",
+      "https://oei.int/wp-content/uploads/2026/11/errata-tr-13386-edital-142-abdi-consultoria-individual.pdf"
     ]
   },
   {
@@ -728,26 +786,6 @@
     ]
   },
   {
-    "id": "oei:contratacao-de-consultor-na-modalidade-produto-projeto-abdi-tr13386",
-    "title": "Contratação de consultor na Modalidade PRODUTO PROJETO ABDI – TR13386",
-    "description": "Contratar consultoria técnica especializada, na modalidade individual por produto, para atuar no planejamento estratégico, no acompanhamento do portfólio de programas e projetos e na avaliação de políticas industriais vinculadas à Nova Indústria Brasil, no âmbito da DIEI, de modo a apoiar a tomada de decisão e o cumprimento das entregas. A contratação tem como finalidades: Mapear o portfólio de programas e projetos da DIEI e seu alinhamento às missões e objetivos da NIB. Analisar os indicadores de desempenho, as metas pactuadas e os critérios de mensuração dos resultados. Acompanhar a execução física e orçamentária e identificar riscos aos resultados previstos. Diagnosticar o desempenho do portfólio, com identificação de desvios e gargalos operacionais. Avaliar os resultados alcançados e a contribuição das iniciativas para a NIB, incluindo análises ex ante e ex post quando aplicável. Consolidar as análises em relatório gerencial integrado, com medidas de aprimoramento.",
-    "comments": "R$ 101.400,00",
-    "startDate": "2026-11-16",
-    "endDate": "2026-11-22",
-    "local": "Híbrido com atividades presenciais na sede ABDI em Brasília",
-    "receivingEmail": "selecao.bra@oei.int",
-    "statusDescription": "En fase de apresentação",
-    "created": "2026-11-16",
-    "torid": "oei:contratacao-de-consultor-na-modalidade-produto-projeto-abdi-tr13386",
-    "fonte": "oei",
-    "orgao_parceiro": "OEI",
-    "url_externo": "https://oei.int/oficinas/brasil/contrataciones/contratacao-de-consultor-na-modalidade-produto-projeto-abdi-tr13386/",
-    "tor_urls": [
-      "https://oei.int/wp-content/uploads/2026/11/termo-de-referencia-tr13386.pdf",
-      "https://oei.int/wp-content/uploads/2026/11/errata-tr-13386-edital-142-abdi-consultoria-individual.pdf"
-    ]
-  },
-  {
     "id": "oei:contratacao-de-consultor-projeto-acordo-exec-museduca-rs-tr-13454",
     "title": "Contratação de consultor PROJETO ACORDO EXEC MUSEDUCA RS – TR 13454",
     "description": "A contratação de consultoria especializada de Pessoa Professora Residente justifica-se pela necessidade de fortalecer a atuação do Núcleo Educativo do ACTI/MUSEDUCA e da SEDUC-RS, promovendo a articulação institucional com a Universidade Federal do Rio Grande do Sul (UFRGS), a ampliação de parcerias e intercâmbios acadêmicos e a aproximação do Museu com as redes universitárias de pesquisa e produção de conhecimento. A atuação terá caráter estratégico e colaborativo, contribuindo para a formação continuada das pessoas educadoras/pesquisadoras, a ampliação de seus repertórios teóricos e metodológicos e o desenvolvimento de processos investigativos vinculados às práticas educativas e às linhas de trabalho do MUSEDUCA. Em articulação com a Coordenação Pedagógica do Projeto e sob a supervisão da Coordenação de Educação da OEI, a pessoa profissional contribuirá para integrar prática, pesquisa e formação continuada, fortalecendo as ações educativas do Museu e promovendo a inclusão produtiva. LOCAL DE ENTREGA/REALIZAÇÃO: Instituto de Educação General Flores da Cunha, Rio Grande do Sul (RS). MODALIDADE DE EXECUÇÃO: Híbrida, com dedicação parcial e disponibilidade para participação em ações formativas e reuniões presenciais no MUSEDUCA, mediante agendamento prévio. Os interessados deverão cadastra",
@@ -765,6 +803,26 @@
     "tor_urls": [
       "https://oei.int/wp-content/uploads/2024/09/procedimento-de-contratacao-v7-publico.pdf",
       "https://oei.int/wp-content/uploads/2026/11/termo-de-referencia-13454.pdf"
+    ]
+  },
+  {
+    "id": "oei:contratacao-de-consultor-projeto-acordo-exec-museduca-rs-tr-13457",
+    "title": "Contratação de consultor PROJETO ACORDO EXEC MUSEDUCA RS – TR 13457",
+    "description": "A contratação de consultoria técnica especializada, por produto, justifica-se pela necessidade de apoiar a SEDUC-RS na integração e no acompanhamento das diferentes frentes de implantação e pré operação do Centro de Referência em Educação, contribuindo para o alinhamento das iniciativas, o planejamento de suas interfaces, o monitoramento de marcos e dependências e a articulação com os atores envolvidos. A atuação terá como foco o acompanhamento integrado das ações, a verificação documentada das condições de prontidão e a identificação de eventuais necessidades de alinhamento entre as frentes de trabalho, tendo como referência as diretrizes, os projetos e os modelos previamente aprovados pelas instâncias competentes. A consultoria deverá sistematizar e documentar, em cada produto, os insumos utilizados, as atividades desenvolvidas, os encaminhamentos realizados e as evidências produzidas no período, de modo a subsidiar o acompanhamento técnico da implantação, fortalecer a articulação institucional e contribuir para a organização e a consolidação das condições necessárias à pré-operação do Centro de Referência em Educação.",
+    "comments": "Não informado",
+    "startDate": "2026-11-24",
+    "endDate": "2026-11-26",
+    "local": "Remoto com disponibilidade para viagens",
+    "receivingEmail": "selecao.bra@oei.int",
+    "statusDescription": "En fase de apresentação",
+    "created": "2026-11-24",
+    "torid": "oei:contratacao-de-consultor-projeto-acordo-exec-museduca-rs-tr-13457",
+    "fonte": "oei",
+    "orgao_parceiro": "OEI",
+    "url_externo": "https://oei.int/oficinas/brasil/contrataciones/contratacao-de-consultor-projeto-acordo-exec-museduca-rs-tr-13457/",
+    "tor_urls": [
+      "https://oei.int/wp-content/uploads/2024/09/procedimento-de-contratacao-v7-publico.pdf",
+      "https://oei.int/wp-content/uploads/2026/11/termo-de-referencia-13457.pdf"
     ]
   },
   {
@@ -808,26 +866,6 @@
     ]
   },
   {
-    "id": "oei:contratacao-de-consultor-projeto-acordo-exec-museduca-rs-tr-13457",
-    "title": "Contratação de consultor PROJETO ACORDO EXEC MUSEDUCA RS – TR 13457",
-    "description": "A contratação de consultoria técnica especializada, por produto, justifica-se pela necessidade de apoiar a SEDUC-RS na integração e no acompanhamento das diferentes frentes de implantação e pré operação do Centro de Referência em Educação, contribuindo para o alinhamento das iniciativas, o planejamento de suas interfaces, o monitoramento de marcos e dependências e a articulação com os atores envolvidos. A atuação terá como foco o acompanhamento integrado das ações, a verificação documentada das condições de prontidão e a identificação de eventuais necessidades de alinhamento entre as frentes de trabalho, tendo como referência as diretrizes, os projetos e os modelos previamente aprovados pelas instâncias competentes. A consultoria deverá sistematizar e documentar, em cada produto, os insumos utilizados, as atividades desenvolvidas, os encaminhamentos realizados e as evidências produzidas no período, de modo a subsidiar o acompanhamento técnico da implantação, fortalecer a articulação institucional e contribuir para a organização e a consolidação das condições necessárias à pré-operação do Centro de Referência em Educação.",
-    "comments": "Não informado",
-    "startDate": "2026-11-24",
-    "endDate": "2026-11-26",
-    "local": "Remoto com disponibilidade para viagens",
-    "receivingEmail": "selecao.bra@oei.int",
-    "statusDescription": "En fase de apresentação",
-    "created": "2026-11-24",
-    "torid": "oei:contratacao-de-consultor-projeto-acordo-exec-museduca-rs-tr-13457",
-    "fonte": "oei",
-    "orgao_parceiro": "OEI",
-    "url_externo": "https://oei.int/oficinas/brasil/contrataciones/contratacao-de-consultor-projeto-acordo-exec-museduca-rs-tr-13457/",
-    "tor_urls": [
-      "https://oei.int/wp-content/uploads/2024/09/procedimento-de-contratacao-v7-publico.pdf",
-      "https://oei.int/wp-content/uploads/2026/11/termo-de-referencia-13457.pdf"
-    ]
-  },
-  {
     "id": "oei:contratacao-de-consultor-na-modalidade-produto-projeto-oei-bra-24-004-tr-13431",
     "title": "Contratação de consultor na Modalidade PRODUTO PROJETO OEI/BRA/24/004 – TR 13431",
     "description": "Consultoria técnica especializada para desenvolver proposta, testar em caráter piloto, avaliar e documentar a metodologia de implantação e governança de bases de conhecimento e instrumentos de acompanhamento do desempenho e da qualidade dos conteúdos utilizados na alimentação dos agentes de Inteligência Artificial da Secretaria da Educação do Estado de São Paulo (SEDUC-SP) com foco nas áreas: DRECID, EFAPE, SUPLAN e SUPED.",
@@ -845,25 +883,6 @@
     "tor_urls": [
       "https://oei.int/wp-content/uploads/2024/09/procedimento-de-contratacao-v7-publico.pdf",
       "https://oei.int/wp-content/uploads/2026/11/termo-de-referencia-13431.pdf"
-    ]
-  },
-  {
-    "id": "oei:contratacao-de-consultor-na-modalidade-produto-projeto-oei-bra-24-004",
-    "title": "Contratação de consultor na Modalidade PRODUTO PROJETO OEI/BRA/24/004 – TR 12879",
-    "description": "Consultoria técnica especializada em gestão de projetos aplicada a facilities e administração predial para apoiar a estruturação, o monitoramento, a governança e a consolidação da cultura de gestão de projetos no âmbito da Coordenadoria Geral de Suporte Administrativo (COGESPA), considerando os projetos estratégicos e complementares relacionados à administração predial, zeladoria, patrimônio e infraestrutura física das unidades da rede estadual de ensino",
-    "comments": "R$ 133.000,00",
-    "startDate": "2026-11-19",
-    "endDate": "2026-11-30",
-    "local": "São Paulo - SP",
-    "receivingEmail": "ugp@educacao.sp.gov.br",
-    "statusDescription": "En evaluación",
-    "created": "2026-11-19",
-    "torid": "oei:contratacao-de-consultor-na-modalidade-produto-projeto-oei-bra-24-004",
-    "fonte": "oei",
-    "orgao_parceiro": "OEI/BRA",
-    "url_externo": "https://oei.int/oficinas/brasil/contrataciones/contratacao-de-consultor-na-modalidade-produto-projeto-oei-bra-24-004/",
-    "tor_urls": [
-      "https://oei.int/wp-content/uploads/2026/11/termo-de-referencia-tr12879.pdf"
     ]
   },
   {
@@ -887,6 +906,49 @@
     ]
   },
   {
+    "id": "oei:contratacao-de-consultor-projeto-abdi-tr-13438",
+    "title": "Contratação de consultor PROJETO ABDI – TR 13438",
+    "description": "Contratar consultoria técnica especializada em gestão de projetos, na modalidade individual por produto, para apoiar a implementação dos Projetos Inovação Aberta e Agro 4.0 da UDT, por meio de suporte ao planejamento, à gestão, ao acompanhamento e ao monitoramento das ações e iniciativas. A contratação tem como finalidades:- Estruturar e manter os instrumentos de acompanhamento dos projetos: cronograma, controle de entregas, matriz de riscos, indicadores, pendências e planos de ação.- Consolidar mensalmente a execução das frentes, incluindo editais, hackathons, chamadas públicas, eventos e processos de aceleração e validação.- Identificar desvios, riscos e pendências e propor medidas corretivas à gerência responsável.- Consolidar os resultados de gestão, as lições aprendidas e as recomendações para a continuidade dos projetos.",
+    "comments": "Não informado",
+    "startDate": "2026-12-02",
+    "endDate": "2026-12-06",
+    "local": "Híbrido com atividades presenciais na sede ABDI em Brasília",
+    "receivingEmail": "selecao.bra@oei.int",
+    "statusDescription": "En fase de apresentação",
+    "created": "2026-12-02",
+    "torid": "oei:contratacao-de-consultor-projeto-abdi-tr-13438",
+    "fonte": "oei",
+    "orgao_parceiro": "OEI",
+    "url_externo": "https://oei.int/oficinas/brasil/contrataciones/contratacao-de-consultor-projeto-abdi-tr-13438/",
+    "tor_urls": [
+      "https://oei.int/wp-content/uploads/2024/09/procedimento-de-contratacao-v7-publico.pdf",
+      "https://oei.int/wp-content/uploads/2026/12/termo-de-referencia-13438.pdf"
+    ]
+  },
+  {
+    "id": "oei:licitacao-no-13360-2026-oei-funai-aecid-republicacao-tecnica-e-preco",
+    "title": "LICITAÇÃO Nº 13360/2026- OEI/FUNAI-AECID – REPUBLICAÇÃO  TÉCNICA E PREÇO",
+    "description": "Contratação de pessoa jurídica especializada para apoio técnico e operacional à FUNAI e  à OEI no planejamento e no desenvolvimento dos três encontros formativos e do encontro  nacional de intercâmbio, incluindo o levantamento de necessidades, apoio à seleção de parti\u0002cipantes, elaboração de propostas de metodológicas, sistematização de informações, articula\u0002ção com fornecedores e acompanhamento da execução dos serviços necessários à realização  das atividades, sob orientação, supervisão da Funai e da OEI e validação da FUNAI, da OEI e  da AECID, conforme especificações contidas no Termo de Referência, Anexo “A”, deste Edital.",
+    "comments": "R$ 1.097.756,00",
+    "startDate": "2026-11-26",
+    "endDate": "2027-01-19",
+    "local": "Territórios Indígenas definidos, Brasília, híbrido",
+    "receivingEmail": "compras.bra@oei.int",
+    "statusDescription": "En fase de apresentação",
+    "created": "2026-11-26",
+    "torid": "oei:licitacao-no-13360-2026-oei-funai-aecid-republicacao-tecnica-e-preco",
+    "fonte": "oei",
+    "orgao_parceiro": "OEI/FUNAI",
+    "url_externo": "https://oei.int/oficinas/brasil/contrataciones/licitacao-no-13360-2026-oei-funai-aecid-republicacao-tecnica-e-preco/",
+    "tor_urls": [
+      "https://oei.int/wp-content/uploads/2024/09/procedimento-de-contratacao-v7-publico.pdf",
+      "https://oei.int/wp-content/uploads/2026/11/edital-licitacao-no-13360-oei-funai-aecid-republicacao.pdf",
+      "https://oei.int/wp-content/uploads/2026/11/link-para-licitacao-no-13360-2026-republicacao.pdf",
+      "https://oei.int/wp-content/uploads/2026/11/errata-i-13360-2026-oei-funai-aecid.pdf",
+      "https://oei.int/wp-content/uploads/2026/11/resposta-a-pedido-de-esclarecimento-01-13360-2026-oei-funai-aecid.pdf"
+    ]
+  },
+  {
     "id": "oei:contratacao-de-consultor-projeto-memp-sebrae-2024-tr-13476",
     "title": "Contratação de consultor PROJETO MEMP/SEBRAE/2024 – TR 13476",
     "description": "Contratar um consultor individual especialista em relacionamento com instituições financeiras, com foco em cooperativas de crédito. Ao longo de 12 meses, ele vai estruturar e conduzir a estratégia de relacionamento e de adesão dessas instituições à Plataforma Empreender Clima, com as seguintes atribuições: a) ampliar a interlocução com cooperativas de crédito e entidades representativas do cooperativismo b) estruturar os instrumentos de adesão (Termo de Adesão, Guia de Adesão Institucional e Manual Técnico de Adesão) e conduzir o piloto de adesão c) propor melhorias à plataforma, junto à equipe de tecnologia, a partir dos retornos das instituições d) planejar eventos e webinars e conduzir a estratégia de comunicação voltada às cooperativas e aos empreendedores.",
@@ -904,6 +966,85 @@
     "tor_urls": [
       "https://oei.int/wp-content/uploads/2024/09/procedimento-de-contratacao-v7-publico.pdf",
       "https://oei.int/wp-content/uploads/2026/12/termo-de-referencia-13476.pdf"
+    ]
+  },
+  {
+    "id": "oei:concorrencia-no-13125-2026-oei-mdhc",
+    "title": "Concorrência nº 13125/2026 – OEI/MDHC – TÉCNICA E PREÇO",
+    "description": "Contratação de empresa especializada para realizar diagnóstico, desenvolver metodologias participativas e produzir materiais técnicos e educomunicativos voltados à proteção e promoção dos direitos de crianças e adolescentes quilombolas, com foco no fortalecimento da atuação do Sistema de Garantia dos Direitos da Criança e do Adolescente — SGDCA em territórios quilombolas, conforme especificações técnicas constantes do Termo de Referência, Anexo “A”, do Edital.",
+    "comments": "R$ 935.000,00",
+    "startDate": "2026-08-10",
+    "endDate": "2026-10-01",
+    "local": "Nacional",
+    "receivingEmail": "compras.bra@oei.int",
+    "statusDescription": "En fase de apresentação",
+    "created": "2026-08-10",
+    "torid": "oei:concorrencia-no-13125-2026-oei-mdhc",
+    "fonte": "oei",
+    "orgao_parceiro": "OEI/MDHC",
+    "url_externo": "https://oei.int/oficinas/brasil/contrataciones/concorrencia-no-13125-2026-oei-mdhc/",
+    "tor_urls": [
+      "https://oei.int/wp-content/uploads/2026/08/edital-concorrencia-no-13125-2026-oei-mdhc.pdf",
+      "https://oei.int/wp-content/uploads/2026/08/link-para-concorrencia-n-13125-2026-oei-mdhc.pdf",
+      "https://oei.int/wp-content/uploads/2026/08/resposta-a-pedido-de-esclarecimento-01-13125-2025.pdf",
+      "https://oei.int/wp-content/uploads/2026/08/resposta-pedido-de-esclarecimento-2-js-brasil-13125-2026.pdf",
+      "https://oei.int/wp-content/uploads/2026/08/ata-de-recebimento-propostas-13125-2026.pdf",
+      "https://oei.int/wp-content/uploads/2026/08/relatorio-de-avaliacao-propostas-tecnicas-13125-2026-oei-mdhc.pdf",
+      "https://oei.int/wp-content/uploads/2026/08/informacao-sessao-abertura-propostas-de-preco-e-classificacao-final-13125-2026-oei-mdhc.pdf",
+      "https://oei.int/wp-content/uploads/2026/08/ata-de-abertura-dos-envelopes-proposnta-de-preco-e-classificacao-final-13125-2026-oei-mdhc.pdf",
+      "https://oei.int/wp-content/uploads/2026/08/jsbrasil-recurso-pontuacao-tecnica-concorrencia-13125-2026-oei-mdhc.pdf",
+      "https://oei.int/wp-content/uploads/2026/08/recurso-instituto-veredas-13125-2026-oei-mdhc.pdf",
+      "https://oei.int/wp-content/uploads/2026/08/contrarazoes-instituto-veredas.pdf",
+      "https://oei.int/wp-content/uploads/2026/08/contrarrazoes-js-brasil-13125-2026-oei-mdhc.pdf",
+      "https://oei.int/wp-content/uploads/2026/08/decisao-de-recurso-jsbrasil-13125-2026-oei-mdhc.pdf",
+      "https://oei.int/wp-content/uploads/2026/08/decisao-de-recurso-instituto-veredas-13125-2026-oei-mdhc.pdf"
+    ]
+  },
+  {
+    "id": "oei:concorrencia-no-13320-2026-oei-seed-pr-tecnica-e-preco",
+    "title": "CONCORRÊNCIA Nº 13320/2026- OEI/SEED-PR TÉCNICA E PREÇO",
+    "description": "Contratação de pessoa jurídica especializada para o desenvolvimento e a implementação  de tri-lha formativa híbrida voltada aos diretores escolares, articuladores e equipes técnicas vinculadas ao Programa Parceiro da Escola da Secretaria de Estado da Educação do Paraná, com foco no fortalecimento de competências estratégicas, gerenciais e de liderança aplicadas ao contexto da gestão escolar contemporânea, visando apoiar a consolidação do modelo de governança do pro-grama, fortalecer a atuação institucional dos gestores escolares e potencializar os resultados educacionais das unidades participantes, conforme especificações técnicas constantes do Termo de Referência, Anexo “A”, do Edital.",
+    "comments": "R$ 463.373,08",
+    "startDate": "2026-10-20",
+    "endDate": "2026-12-15",
+    "local": "Estado do Paraná.",
+    "receivingEmail": "compras.bra@oei.int",
+    "statusDescription": "En fase de apresentação",
+    "created": "2026-10-20",
+    "torid": "oei:concorrencia-no-13320-2026-oei-seed-pr-tecnica-e-preco",
+    "fonte": "oei",
+    "orgao_parceiro": "OEI/SEED",
+    "url_externo": "https://oei.int/oficinas/brasil/contrataciones/concorrencia-no-13320-2026-oei-seed-pr-tecnica-e-preco/",
+    "tor_urls": [
+      "https://oei.int/wp-content/uploads/2026/10/edital-concorrencia-no-13320-2026-oei-seed-pr.pdf",
+      "https://oei.int/wp-content/uploads/2026/10/link-para-sala-virtual-13320-2026-oei-seed-pr.pdf",
+      "https://oei.int/wp-content/uploads/2026/10/resposta-a-pedido-de-esclarecimento-01-13320-2026.pdf",
+      "https://oei.int/wp-content/uploads/2026/10/resposta-a-pedido-de-esclarecimento-02-13320-2026.pdf",
+      "https://oei.int/wp-content/uploads/2026/10/resposta-a-pedido-de-esclarecimento-03-e-04-13320-2026-oei-seed-pr.pdf",
+      "https://oei.int/wp-content/uploads/2026/10/resposta-a-pedido-de-esclarecimento-05-a-08-13320-2026-oei-seed-pr.pdf",
+      "https://oei.int/wp-content/uploads/2026/10/resposta-a-pedido-de-esclarecimento-09-13320-oei-seed-pr.pdf",
+      "https://oei.int/wp-content/uploads/2026/10/resposta-a-pedido-de-esclarecimento-10-13320-2026-oei-seed-pr.pdf",
+      "https://oei.int/wp-content/uploads/2026/10/resposta-a-pedido-de-esclarecimento-11-e-12-13320-2026-oei-seed-pr.pdf",
+      "https://oei.int/wp-content/uploads/2026/10/resposta-a-pedido-de-esclarecimento-013-13320-2026-oei-seed-pr.pdf"
+    ]
+  },
+  {
+    "id": "oei:contratacao-de-consultor-na-modalidade-produto-projeto-oei-bra-24-004",
+    "title": "Contratação de consultor na Modalidade PRODUTO PROJETO OEI/BRA/24/004 – TR 12879",
+    "description": "Consultoria técnica especializada em gestão de projetos aplicada a facilities e administração predial para apoiar a estruturação, o monitoramento, a governança e a consolidação da cultura de gestão de projetos no âmbito da Coordenadoria Geral de Suporte Administrativo (COGESPA), considerando os projetos estratégicos e complementares relacionados à administração predial, zeladoria, patrimônio e infraestrutura física das unidades da rede estadual de ensino",
+    "comments": "R$ 133.000,00",
+    "startDate": "2026-11-19",
+    "endDate": "2026-12-09",
+    "local": "São Paulo - SP",
+    "receivingEmail": "ugp@educacao.sp.gov.br",
+    "statusDescription": "En evaluación",
+    "created": "2026-11-19",
+    "torid": "oei:contratacao-de-consultor-na-modalidade-produto-projeto-oei-bra-24-004",
+    "fonte": "oei",
+    "orgao_parceiro": "OEI/BRA",
+    "url_externo": "https://oei.int/oficinas/brasil/contrataciones/contratacao-de-consultor-na-modalidade-produto-projeto-oei-bra-24-004/",
+    "tor_urls": [
+      "https://oei.int/wp-content/uploads/2026/11/termo-de-referencia-tr12879.pdf"
     ]
   },
   {
@@ -937,109 +1078,6 @@
       "https://oei.int/wp-content/uploads/2026/08/recurso-instuituto-social-casulo.pdf",
       "https://oei.int/wp-content/uploads/2026/08/recurso-instituto-veredas-oei-13126-1.pdf",
       "https://oei.int/wp-content/uploads/2026/08/contrarrazoes-instituto-veredas-13126-2026-oei-mdhc.pdf"
-    ]
-  },
-  {
-    "id": "oei:contratacao-de-consultor-projeto-abdi-tr-13438",
-    "title": "Contratação de consultor PROJETO ABDI – TR 13438",
-    "description": "Contratar consultoria técnica especializada em gestão de projetos, na modalidade individual por produto, para apoiar a implementação dos Projetos Inovação Aberta e Agro 4.0 da UDT, por meio de suporte ao planejamento, à gestão, ao acompanhamento e ao monitoramento das ações e iniciativas. A contratação tem como finalidades:- Estruturar e manter os instrumentos de acompanhamento dos projetos: cronograma, controle de entregas, matriz de riscos, indicadores, pendências e planos de ação.- Consolidar mensalmente a execução das frentes, incluindo editais, hackathons, chamadas públicas, eventos e processos de aceleração e validação.- Identificar desvios, riscos e pendências e propor medidas corretivas à gerência responsável.- Consolidar os resultados de gestão, as lições aprendidas e as recomendações para a continuidade dos projetos.",
-    "comments": "Não informado",
-    "startDate": "2026-12-02",
-    "endDate": "2026-12-06",
-    "local": "Híbrido com atividades presenciais na sede ABDI em Brasília",
-    "receivingEmail": "selecao.bra@oei.int",
-    "statusDescription": "En fase de apresentação",
-    "created": "2026-12-02",
-    "torid": "oei:contratacao-de-consultor-projeto-abdi-tr-13438",
-    "fonte": "oei",
-    "orgao_parceiro": "OEI",
-    "url_externo": "https://oei.int/oficinas/brasil/contrataciones/contratacao-de-consultor-projeto-abdi-tr-13438/",
-    "tor_urls": [
-      "https://oei.int/wp-content/uploads/2024/09/procedimento-de-contratacao-v7-publico.pdf",
-      "https://oei.int/wp-content/uploads/2026/12/termo-de-referencia-13438.pdf"
-    ]
-  },
-  {
-    "id": "oei:concorrencia-no-13320-2026-oei-seed-pr-tecnica-e-preco",
-    "title": "CONCORRÊNCIA Nº 13320/2026- OEI/SEED-PR TÉCNICA E PREÇO",
-    "description": "Contratação de pessoa jurídica especializada para o desenvolvimento e a implementação  de tri-lha formativa híbrida voltada aos diretores escolares, articuladores e equipes técnicas vinculadas ao Programa Parceiro da Escola da Secretaria de Estado da Educação do Paraná, com foco no fortalecimento de competências estratégicas, gerenciais e de liderança aplicadas ao contexto da gestão escolar contemporânea, visando apoiar a consolidação do modelo de governança do pro-grama, fortalecer a atuação institucional dos gestores escolares e potencializar os resultados educacionais das unidades participantes, conforme especificações técnicas constantes do Termo de Referência, Anexo “A”, do Edital.",
-    "comments": "R$ 463.373,08",
-    "startDate": "2026-10-20",
-    "endDate": "2026-12-15",
-    "local": "Estado do Paraná.",
-    "receivingEmail": "compras.bra@oei.int",
-    "statusDescription": "En fase de apresentação",
-    "created": "2026-10-20",
-    "torid": "oei:concorrencia-no-13320-2026-oei-seed-pr-tecnica-e-preco",
-    "fonte": "oei",
-    "orgao_parceiro": "OEI/SEED",
-    "url_externo": "https://oei.int/oficinas/brasil/contrataciones/concorrencia-no-13320-2026-oei-seed-pr-tecnica-e-preco/",
-    "tor_urls": [
-      "https://oei.int/wp-content/uploads/2026/10/edital-concorrencia-no-13320-2026-oei-seed-pr.pdf",
-      "https://oei.int/wp-content/uploads/2026/10/link-para-sala-virtual-13320-2026-oei-seed-pr.pdf",
-      "https://oei.int/wp-content/uploads/2026/10/resposta-a-pedido-de-esclarecimento-01-13320-2026.pdf",
-      "https://oei.int/wp-content/uploads/2026/10/resposta-a-pedido-de-esclarecimento-02-13320-2026.pdf",
-      "https://oei.int/wp-content/uploads/2026/10/resposta-a-pedido-de-esclarecimento-03-e-04-13320-2026-oei-seed-pr.pdf",
-      "https://oei.int/wp-content/uploads/2026/10/resposta-a-pedido-de-esclarecimento-05-a-08-13320-2026-oei-seed-pr.pdf",
-      "https://oei.int/wp-content/uploads/2026/10/resposta-a-pedido-de-esclarecimento-09-13320-oei-seed-pr.pdf",
-      "https://oei.int/wp-content/uploads/2026/10/resposta-a-pedido-de-esclarecimento-10-13320-2026-oei-seed-pr.pdf",
-      "https://oei.int/wp-content/uploads/2026/10/resposta-a-pedido-de-esclarecimento-11-e-12-13320-2026-oei-seed-pr.pdf",
-      "https://oei.int/wp-content/uploads/2026/10/resposta-a-pedido-de-esclarecimento-013-13320-2026-oei-seed-pr.pdf"
-    ]
-  },
-  {
-    "id": "oei:licitacao-no-13360-2026-oei-funai-aecid-republicacao-tecnica-e-preco",
-    "title": "LICITAÇÃO Nº 13360/2026- OEI/FUNAI-AECID – REPUBLICAÇÃO  TÉCNICA E PREÇO",
-    "description": "Contratação de pessoa jurídica especializada para apoio técnico e operacional à FUNAI e  à OEI no planejamento e no desenvolvimento dos três encontros formativos e do encontro  nacional de intercâmbio, incluindo o levantamento de necessidades, apoio à seleção de parti\u0002cipantes, elaboração de propostas de metodológicas, sistematização de informações, articula\u0002ção com fornecedores e acompanhamento da execução dos serviços necessários à realização  das atividades, sob orientação, supervisão da Funai e da OEI e validação da FUNAI, da OEI e  da AECID, conforme especificações contidas no Termo de Referência, Anexo “A”, deste Edital.",
-    "comments": "R$ 1.097.756,00",
-    "startDate": "2026-11-26",
-    "endDate": "2027-01-19",
-    "local": "Territórios Indígenas definidos, Brasília, híbrido",
-    "receivingEmail": "compras.bra@oei.int",
-    "statusDescription": "En fase de apresentação",
-    "created": "2026-11-26",
-    "torid": "oei:licitacao-no-13360-2026-oei-funai-aecid-republicacao-tecnica-e-preco",
-    "fonte": "oei",
-    "orgao_parceiro": "OEI/FUNAI",
-    "url_externo": "https://oei.int/oficinas/brasil/contrataciones/licitacao-no-13360-2026-oei-funai-aecid-republicacao-tecnica-e-preco/",
-    "tor_urls": [
-      "https://oei.int/wp-content/uploads/2024/09/procedimento-de-contratacao-v7-publico.pdf",
-      "https://oei.int/wp-content/uploads/2026/11/edital-licitacao-no-13360-oei-funai-aecid-republicacao.pdf",
-      "https://oei.int/wp-content/uploads/2026/11/link-para-licitacao-no-13360-2026-republicacao.pdf",
-      "https://oei.int/wp-content/uploads/2026/11/errata-i-13360-2026-oei-funai-aecid.pdf",
-      "https://oei.int/wp-content/uploads/2026/11/resposta-a-pedido-de-esclarecimento-01-13360-2026-oei-funai-aecid.pdf"
-    ]
-  },
-  {
-    "id": "oei:concorrencia-no-13125-2026-oei-mdhc",
-    "title": "Concorrência nº 13125/2026 – OEI/MDHC – TÉCNICA E PREÇO",
-    "description": "Contratação de empresa especializada para realizar diagnóstico, desenvolver metodologias participativas e produzir materiais técnicos e educomunicativos voltados à proteção e promoção dos direitos de crianças e adolescentes quilombolas, com foco no fortalecimento da atuação do Sistema de Garantia dos Direitos da Criança e do Adolescente — SGDCA em territórios quilombolas, conforme especificações técnicas constantes do Termo de Referência, Anexo “A”, do Edital.",
-    "comments": "R$ 935.000,00",
-    "startDate": "2026-08-10",
-    "endDate": "2026-10-01",
-    "local": "Nacional",
-    "receivingEmail": "compras.bra@oei.int",
-    "statusDescription": "En fase de apresentação",
-    "created": "2026-08-10",
-    "torid": "oei:concorrencia-no-13125-2026-oei-mdhc",
-    "fonte": "oei",
-    "orgao_parceiro": "OEI/MDHC",
-    "url_externo": "https://oei.int/oficinas/brasil/contrataciones/concorrencia-no-13125-2026-oei-mdhc/",
-    "tor_urls": [
-      "https://oei.int/wp-content/uploads/2026/08/edital-concorrencia-no-13125-2026-oei-mdhc.pdf",
-      "https://oei.int/wp-content/uploads/2026/08/link-para-concorrencia-n-13125-2026-oei-mdhc.pdf",
-      "https://oei.int/wp-content/uploads/2026/08/resposta-a-pedido-de-esclarecimento-01-13125-2025.pdf",
-      "https://oei.int/wp-content/uploads/2026/08/resposta-pedido-de-esclarecimento-2-js-brasil-13125-2026.pdf",
-      "https://oei.int/wp-content/uploads/2026/08/ata-de-recebimento-propostas-13125-2026.pdf",
-      "https://oei.int/wp-content/uploads/2026/08/relatorio-de-avaliacao-propostas-tecnicas-13125-2026-oei-mdhc.pdf",
-      "https://oei.int/wp-content/uploads/2026/08/informacao-sessao-abertura-propostas-de-preco-e-classificacao-final-13125-2026-oei-mdhc.pdf",
-      "https://oei.int/wp-content/uploads/2026/08/ata-de-abertura-dos-envelopes-proposnta-de-preco-e-classificacao-final-13125-2026-oei-mdhc.pdf",
-      "https://oei.int/wp-content/uploads/2026/08/jsbrasil-recurso-pontuacao-tecnica-concorrencia-13125-2026-oei-mdhc.pdf",
-      "https://oei.int/wp-content/uploads/2026/08/recurso-instituto-veredas-13125-2026-oei-mdhc.pdf",
-      "https://oei.int/wp-content/uploads/2026/08/contrarazoes-instituto-veredas.pdf",
-      "https://oei.int/wp-content/uploads/2026/08/contrarrazoes-js-brasil-13125-2026-oei-mdhc.pdf",
-      "https://oei.int/wp-content/uploads/2026/08/decisao-de-recurso-jsbrasil-13125-2026-oei-mdhc.pdf",
-      "https://oei.int/wp-content/uploads/2026/08/decisao-de-recurso-instituto-veredas-13125-2026-oei-mdhc.pdf"
     ]
   }
 ]
