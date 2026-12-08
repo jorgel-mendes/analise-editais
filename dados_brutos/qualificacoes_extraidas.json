@@ -13296,5 +13296,254 @@
     "descricao": "Contratar um consultor individual especialista em relacionamento com instituições financeiras, com foco em cooperativas de crédito. Ao longo de 12 meses, ele vai estruturar e conduzir a estratégia de relacionamento e de adesão dessas instituições à Plataforma Empreender Clima, com as seguintes atribuições: a) ampliar a interlocução com cooperativas de crédito e entidades representativas do cooperativismo b) estruturar os instrumentos de adesão (Termo de Adesão, Guia de Adesão Institucional e Manual Técnico de Adesão) e conduzir o piloto de adesão c) propor melhorias à plataforma, junto à equipe de tecnologia, a partir dos retornos das instituições d) planejar eventos e webinars e conduzir a estratégia de comunicação voltada às cooperativas e aos empreendedores.",
     "local": "Remoto",
     "data_fim": "2026-12-08"
+  },
+  {
+    "torid": "146511",
+    "graduacao": [
+      "engenharia",
+      "economia",
+      "direito",
+      "arquitetura",
+      "ciência de dados",
+      "física",
+      "comunicação"
+    ],
+    "pos_graduacao": [],
+    "mestrado": true,
+    "doutorado": true,
+    "anos_experiencia": null,
+    "ferramentas": [
+      "r",
+      "excel",
+      "sic",
+      "sas",
+      "git"
+    ],
+    "idiomas": [],
+    "certificacoes": [],
+    "valor": "32.600,00",
+    "area_principal": "",
+    "requisitos_obrigatorios": [
+      "(eliminatória) graduação em engenharia civil, engenharia de",
+      "transportes, ou economia, desde que comprovada sua aderência técnica ao objeto da contratação,",
+      "especialmente nas áreas de infraestrutura e operação rodoviária, sistemas de cobrança eletrônica de pedágio,",
+      "análise quantitativa de demanda, modelagem econômico-financeira, avaliação de custos e receitas e gestão",
+      "de riscos associados à infraestrutura de transportes. experiência mínima: 10 (dez) anos em estudos de",
+      "infraestrutura rodoviária e modelagem de transporte que são cruciais para a análise de demanda e eventuais",
+      "impactos da implantação do free flow"
+    ],
+    "requisitos_desejaveis": [],
+    "titulo": "TR 2026-009 Elaboração de estudos técnicos especializados sobre sistemas de cobrança eletrônica de pedágio em fluxo livre (Free Flow), com foco na avaliação de sua implantação em pontes binacionais e demais infraestruturas de conexão internacional.",
+    "descricao": "Contratação de 1 (um) consultor, na modalidade produto, para elaboração de estudos técnicos especializados\r\nsobre sistemas de cobrança eletrônica de pedágio em fluxo livre (Free Flow), com foco na avaliação de sua\r\nimplantação em pontes binacionais e demais infraestruturas de conexão internacional. A consultoria deverá\r\nabranger a análise dos aspectos tecnológicos, operacionais, institucionais e econômico-financeiros desses\r\nsistemas, contemplando estudos de infraestrutura e operação rodoviária, caracterização e comparação de\r\ntecnologias de cobrança eletrônica, avaliação de alternativas de implantação, modelagem econômicofinanceira, análise quantitativa de demanda e arrecadação, identificação dos fatores associados à evasão e\r\ninadimplência, realização de testes de sensibilidade e avaliação dos riscos relacionados à operação do sistema,\r\nespecialmente em ambientes fronteiriços sujeitos à circulação de veículos nacionais e estrangeiros.\r\ncom experiência em:\r\n▪ Estudos de infraestrutura de transportes;\r\n▪ Sistemas de cobrança de pedágio;\r\n▪ Operação de infraestrutura rodoviária;\r\n▪ Modelagem de demanda e infraestrutura de transportes",
+    "local": "BRASÍLIA",
+    "data_fim": "2026-12-13"
+  },
+  {
+    "torid": "146512",
+    "graduacao": [
+      "engenharia",
+      "economia",
+      "estatística",
+      "geografia",
+      "direito",
+      "arquitetura",
+      "urbanismo",
+      "física"
+    ],
+    "pos_graduacao": [],
+    "mestrado": false,
+    "doutorado": false,
+    "anos_experiencia": null,
+    "ferramentas": [
+      "r",
+      "excel",
+      "sic",
+      "sas",
+      "git"
+    ],
+    "idiomas": [],
+    "certificacoes": [],
+    "valor": "24.800,00",
+    "area_principal": "",
+    "requisitos_obrigatorios": [
+      "(eliminatória) graduação em engenharias, geografia, arquitetura e",
+      "urbanismo ou áreas correlatas com formação compatível com planejamento territorial, infraestrutura ou",
+      "transportes. experiência mínima: 8 (oito) anos em análise de redes rodoviárias, estudos de viabilidade",
+      "técnica, econômica e ambiental (evtea), estudos de tráfego e macrossimulação de redes de transporte."
+    ],
+    "requisitos_desejaveis": [],
+    "titulo": "TR 2026-008 Elaborar estudo técnico preliminar de caracterização territorial, infraestrutura, acessibilidade, demanda potencial e alternativas de implantação de ligação binacional na região de Santíssima Trindade, entre Brasil e Bolívia, sem constituir estudo completo de viabilidade técnica, econômica e ambiental ou projeto de engenharia.",
+    "descricao": "Contratação de 1 (um) consultor(a) para elaborar estudo técnico preliminar de caracterização territorial,\r\ninfraestrutura, acessibilidade, demanda potencial e alternativas de implantação de ligação binacional na\r\nregião de Santíssima Trindade, entre Brasil e Bolívia, sem constituir estudo completo de viabilidade técnica,\r\neconômica e ambiental ou projeto de engenharia.\r\n",
+    "local": "BRASÍLIA",
+    "data_fim": "2026-12-13"
+  },
+  {
+    "torid": "146514",
+    "graduacao": [
+      "engenharia",
+      "economia",
+      "administração",
+      "geografia",
+      "direito",
+      "ciências contábeis"
+    ],
+    "pos_graduacao": [
+      "especialização"
+    ],
+    "mestrado": false,
+    "doutorado": false,
+    "anos_experiencia": null,
+    "ferramentas": [
+      "r",
+      "excel",
+      "sic",
+      "sas"
+    ],
+    "idiomas": [],
+    "certificacoes": [],
+    "valor": "20.395,20",
+    "area_principal": "",
+    "requisitos_obrigatorios": [
+      "(eliminatória) graduação em engenharia civil, engenharia de",
+      "transportes, economia, geografia, ciências políticas, administração, ciências contábeis desde que",
+      "comprovada sua aderência técnica ao objeto da contratação, especialmente nas áreas de infraestrutura e",
+      "operação rodoviária, sistemas de cobrança eletrônica de pedágio, análise quantitativa de demanda,",
+      "modelagem econômico-financeira, avaliação de custos e receitas e gestão de riscos associados à",
+      "infraestrutura de transportes. experiência mínima: 5 (cinco) anos em estudos de infraestrutura e logística"
+    ],
+    "requisitos_desejaveis": [],
+    "titulo": "TR 2026-010 Desenvolver metodologias, instrumentos analíticos e modelos de cálculo aplicáveis à identificação, mensuração e avaliação de eventos com potencial de afetar o equilíbrio econômico-financeiro de concessões de infraestrutura de transportes, com ênfase em travessias e pontes binacionais concedidas ou em vias de concessão estudadas pela INFRA S.A. A consultoria deverá produzir referências técnicas replicáveis, análises de cenários, modelos editáveis e diretrizes metodológicas para subsidiar decisões institucionais, sem substituir procedimentos formais de revisão contratual ou decisões das autoridades competentes.",
+    "descricao": "Consultor(a), na modalidade produto, com experiência em concessões de infraestrutura de transportes,\r\nmodelagem econômico-financeira, análise de investimentos e custos operacionais, análises financeiras,\r\navaliação de riscos e metodologias de reequilíbrio econômico-financeiro.para desenvolver metodologias, instrumentos\r\nanalíticos e modelos de cálculo aplicáveis à identificação, mensuração e avaliação de eventos com potencial\r\nde afetar o equilíbrio econômico-financeiro de concessões de infraestrutura de transportes, com ênfase em\r\ntravessias e pontes binacionais concedidas ou em vias de concessão estudadas pela INFRA S.A. A consultoria\r\ndeverá produzir referências técnicas replicáveis, análises de cenários, modelos editáveis e diretrizes\r\nmetodológicas para subsidiar decisões institucionais, sem substituir procedimentos formais de revisão\r\ncontratual ou decisões das autoridades competentes\r\n",
+    "local": "BRASÍLIA",
+    "data_fim": "2026-12-13"
+  },
+  {
+    "torid": "146519",
+    "graduacao": [
+      "economia",
+      "estatística",
+      "arquitetura"
+    ],
+    "pos_graduacao": [],
+    "mestrado": true,
+    "doutorado": true,
+    "anos_experiencia": null,
+    "ferramentas": [
+      "python",
+      "r",
+      "sei",
+      "sas"
+    ],
+    "idiomas": [],
+    "certificacoes": [],
+    "valor": "11.162,98",
+    "area_principal": "",
+    "requisitos_obrigatorios": [],
+    "requisitos_desejaveis": [],
+    "titulo": "Elaboração de estudo sobre melhores práticas internacionais de planejamento estratégico e gerenciamento de riscos da dívida pública",
+    "descricao": "Consultoria técnica especializada para elaboração de estudo sobre melhores práticas internacionais de planejamento estratégico e gerenciamento de riscos da dívida pública. Objetivo: identificar, sistematizar e avaliar as melhores práticas internacionais de planejamento estratégico e gerenciamento de riscos da dívida pública e propor aprimoramentos aplicáveis ao Brasil, abrangendo o papel do Middle Office, o modelo de demanda por títulos públicos e projeções de absorção de mercado e protótipo de painel de monitoramento de mercado e risco da dívida.",
+    "local": "remoto",
+    "data_fim": "2026-12-20"
+  },
+  {
+    "torid": "146521",
+    "graduacao": [
+      "administração",
+      "direito",
+      "ciências sociais"
+    ],
+    "pos_graduacao": [
+      "pós-graduação",
+      "lato sensu"
+    ],
+    "mestrado": true,
+    "doutorado": true,
+    "anos_experiencia": null,
+    "ferramentas": [
+      "r"
+    ],
+    "idiomas": [],
+    "certificacoes": [],
+    "valor": "23.525,28",
+    "area_principal": "",
+    "requisitos_obrigatorios": [],
+    "requisitos_desejaveis": [],
+    "titulo": "Consultoria técnica especializada para avaliação das capacidades institucionais da Secretaria do Tesouro Nacional (STN)",
+    "descricao": "Consultoria técnica especializada para avaliação das capacidades institucionais da Secretaria do Tesouro Nacional (STN) com foco em governança, produzindo diagnóstico e recomendações consolidado num Plano de fortalecimento organizacional.",
+    "local": "remoto",
+    "data_fim": "2026-12-20"
+  },
+  {
+    "torid": "146525",
+    "graduacao": [
+      "administração",
+      "geografia",
+      "direito",
+      "ciências sociais",
+      "física",
+      "políticas públicas"
+    ],
+    "pos_graduacao": [],
+    "mestrado": false,
+    "doutorado": false,
+    "anos_experiencia": null,
+    "ferramentas": [
+      "r",
+      "sic",
+      "sas"
+    ],
+    "idiomas": [],
+    "certificacoes": [],
+    "valor": "5.000,00",
+    "area_principal": "",
+    "requisitos_obrigatorios": [],
+    "requisitos_desejaveis": [],
+    "titulo": "Consultoria de Cooperação Técnica para Fortalecimento Institucional da Secretaria de Políticas para Quilombolas, Povos e Comunidades Tradicionais de Matriz Africana, Povos de Terreiros e Ciganos (SQPT)",
+    "descricao": "Contratação de consultoria individual (pessoa física) para prestar assessoramento técnico especializado na elaboração, revisão, padronização e acompanhamento de Termos de Referência e produtos de consultorias vinculadas ao projeto, visando assegurar qualidade técnica, coerência metodológica e alinhamento às diretrizes da Secretaria de Políticas para Quilombolas, Povos e Comunidades Tradicionais de Matriz Africana, Povos de Terreiro e Ciganos.",
+    "local": "Remoto",
+    "data_fim": "2027-10-15"
+  },
+  {
+    "torid": "unesco:9e5909d1-e86d-4200-6232-08df5166623b",
+    "graduacao": [
+      "administração",
+      "políticas públicas",
+      "comunicação"
+    ],
+    "pos_graduacao": [
+      "pós-graduação",
+      "lato sensu"
+    ],
+    "mestrado": true,
+    "doutorado": true,
+    "anos_experiencia": 3,
+    "ferramentas": [
+      "r",
+      "excel",
+      "sic",
+      "sas",
+      "git"
+    ],
+    "idiomas": [],
+    "certificacoes": [],
+    "valor": null,
+    "area_principal": "",
+    "requisitos_obrigatorios": [
+      "conforme exigido no item “requisitos mínimos de qualificação”.",
+      "7.9.7 a experiência profissional poderá ser comprovada, também, por meio de declaração",
+      "devidamente assinada por profissional competente da empresa onde prestou o serviço ou por",
+      "meio de apresentação de contrato de trabalho;",
+      "7.9.8 deverão ser apresentados, na mesma oportunidade, documentos pessoais (cópia simples ou",
+      "original do cpf, rg, comprovante de residência e dados bancários), bem como outros",
+      "documentos que possam vir a ser solicitados pela comissão;",
+      "7.9.9 caso não haja a apresentação da documentação no prazo estipulado, o candidato será",
+      "considerado desistente e o candidato subsequente poderá ser convocado;",
+      "7.9.10 caso a documentação do candidato indique restrições, de caráter legal ou não, que"
+    ],
+    "requisitos_desejaveis": [],
+    "titulo": "914BRZ1164 - EDITAL 04/2026 - 3 VAGAS - Consultor Individual",
+    "descricao": "Consultoria técnica especializada para o desenvolvimento de diagnósticos, metodologias e estratégias voltadas ao fortalecimento da comunicação institucional do FNDE, com foco no mapeamento de fluxos.",
+    "local": "",
+    "data_fim": "2026-12-11"
   }
 ]
