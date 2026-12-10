@@ -1,16 +1,16 @@
 {
-  "gerado_em": "2026-12-08T23:15:00.448336",
+  "gerado_em": "2026-12-10T02:27:17.808836",
   "resumo": {
-    "total_editais": 51,
-    "novos_hoje": 2,
-    "encerrados_hoje": 0,
+    "total_editais": 42,
+    "novos_hoje": 0,
+    "encerrados_hoje": 9,
     "por_tipo": {
-      "Consultoria Pessoa Física (PF)": 46,
+      "Consultoria Pessoa Física (PF)": 37,
       "Consultoria Pessoa Jurídica (PJ)": 5
     },
     "por_area": {
-      "Educação": 17,
       "Gestão / Administração Pública": 12,
+      "Educação": 8,
       "Gestão de Projetos": 6,
       "Tecnologia da Informação / Dados": 6,
       "Meio Ambiente / Clima": 4,
@@ -22,7 +22,6 @@
     },
     "por_orgao": {
       "ABDI": 10,
-      "FUMEC/MEC": 6,
       "SEDUC-SP": 5,
       "SEDUC-RS / MUSEDUCA": 4,
       "INFRA S.A.": 3,
@@ -32,10 +31,7 @@
       "FUNAI": 2,
       "Cais das Artes/ES": 2,
       "SECULT-BA": 2,
-      "SECADI/MEC": 1,
       "SQPT/Min. Igualdade Racial": 1,
-      "FNDE/MEC": 1,
-      "INEP/MEC": 1,
       "SEBRAE": 1,
       "PNUD/CNJ": 1,
       "MGI": 1,
@@ -93,7 +89,7 @@
       "idiomas": [
         "inglês"
       ],
-      "match_count": 25
+      "match_count": 23
     },
     {
       "nome": "economista",
@@ -120,7 +116,7 @@
       "idiomas": [
         "inglês"
       ],
-      "match_count": 31
+      "match_count": 27
     },
     {
       "nome": "pesquisador_computacao",
@@ -159,7 +155,7 @@
         "inglês",
         "espanhol"
       ],
-      "match_count": 27
+      "match_count": 25
     },
     {
       "nome": "analista_powerbi",
@@ -190,7 +186,7 @@
       "idiomas": [
         "inglês"
       ],
-      "match_count": 18
+      "match_count": 17
     }
   ],
   "editais": [
@@ -376,186 +372,6 @@
       "fonte": "pnud",
       "url_externo": "https://parceiros.undp.org.br/opportunities",
       "url_pdf": ""
-    },
-    {
-      "id": "unesco:4c7ca75c-08ac-4298-e0c3-08df5072fc1d",
-      "torid": "unesco:4c7ca75c-08ac-4298-e0c3-08df5072fc1d",
-      "titulo": "914BRZ1155 - EDITAL Nº 65/2026 - 1 vaga - Consultor Individual",
-      "descricao": "Consultoria especializada para subsidiar tecnicamente a SECADI na elaboração de documentos técnicos sobre trauma, luto, primeiros cuidados psicológicos, impactos psicossociais das emergências",
-      "tipo": "Consultoria Pessoa Física (PF)",
-      "areas_tematicas": [
-        "Educação",
-        "Saúde Mental / Psicologia"
-      ],
-      "data_inicio": "2026-12-08",
-      "data_fim": "2026-12-14",
-      "local": "",
-      "orgao_parceiro": "SECADI/MEC",
-      "email_submissao": "",
-      "valor_estimado": null,
-      "valor_estimado_num": null,
-      "status": "Ongoing",
-      "data_criacao": "2026-12-08",
-      "perfil_classificado": "pesquisador_computacao",
-      "requisitos": {
-        "graduacao": [
-          "psicologia",
-          "educação"
-        ],
-        "ferramentas": [],
-        "idiomas": [
-          "português"
-        ],
-        "anos_experiencia": 3,
-        "mestrado": false,
-        "doutorado": false,
-        "pos_graduacao": [],
-        "certificacoes": [],
-        "valor_tor": null,
-        "obrigatorios": [],
-        "desejaveis": []
-      },
-      "matches": {
-        "engenheiro_dados": {
-          "score": 0.05,
-          "detalhes": {
-            "areas": {
-              "match": false,
-              "encontradas": []
-            },
-            "ferramentas": {
-              "match": [],
-              "faltando": [],
-              "exigidas": []
-            },
-            "graduacao": {
-              "match": [],
-              "exigidas": [
-                "psicologia",
-                "educação"
-              ]
-            },
-            "idiomas": {
-              "match": [
-                "português"
-              ],
-              "exigidos": [
-                "português"
-              ]
-            },
-            "valor": {
-              "edital": null,
-              "minimo_perfil": 50000,
-              "acima_minimo": false
-            }
-          }
-        },
-        "economista": {
-          "score": 0.05,
-          "detalhes": {
-            "areas": {
-              "match": false,
-              "encontradas": []
-            },
-            "ferramentas": {
-              "match": [],
-              "faltando": [],
-              "exigidas": []
-            },
-            "graduacao": {
-              "match": [],
-              "exigidas": [
-                "psicologia",
-                "educação"
-              ]
-            },
-            "idiomas": {
-              "match": [
-                "português"
-              ],
-              "exigidos": [
-                "português"
-              ]
-            },
-            "valor": {
-              "edital": null,
-              "minimo_perfil": 30000,
-              "acima_minimo": false
-            }
-          }
-        },
-        "pesquisador_computacao": {
-          "score": 0.05,
-          "detalhes": {
-            "areas": {
-              "match": false,
-              "encontradas": []
-            },
-            "ferramentas": {
-              "match": [],
-              "faltando": [],
-              "exigidas": []
-            },
-            "graduacao": {
-              "match": [],
-              "exigidas": [
-                "psicologia",
-                "educação"
-              ]
-            },
-            "idiomas": {
-              "match": [
-                "português"
-              ],
-              "exigidos": [
-                "português"
-              ]
-            },
-            "valor": {
-              "edital": null,
-              "minimo_perfil": 40000,
-              "acima_minimo": false
-            }
-          }
-        },
-        "analista_powerbi": {
-          "score": 0.05,
-          "detalhes": {
-            "areas": {
-              "match": false,
-              "encontradas": []
-            },
-            "ferramentas": {
-              "match": [],
-              "faltando": [],
-              "exigidas": []
-            },
-            "graduacao": {
-              "match": [],
-              "exigidas": [
-                "psicologia",
-                "educação"
-              ]
-            },
-            "idiomas": {
-              "match": [
-                "português"
-              ],
-              "exigidos": [
-                "português"
-              ]
-            },
-            "valor": {
-              "edital": null,
-              "minimo_perfil": 35000,
-              "acima_minimo": false
-            }
-          }
-        }
-      },
-      "fonte": "unesco",
-      "url_externo": "https://roster.brasilia.unesco.org/",
-      "url_pdf": "https://apiroster.brasilia.unesco.org/api/public/download/29f8ee95-46d8-4712-7140-08df51259097"
     },
     {
       "id": 1612,
@@ -1704,188 +1520,6 @@
       "url_pdf": ""
     },
     {
-      "id": "unesco:9e5909d1-e86d-4200-6232-08df5166623b",
-      "torid": "unesco:9e5909d1-e86d-4200-6232-08df5166623b",
-      "titulo": "914BRZ1164 - EDITAL 04/2026 - 3 VAGAS - Consultor Individual",
-      "descricao": "Consultoria técnica especializada para o desenvolvimento de diagnósticos, metodologias e estratégias voltadas ao fortalecimento da comunicação institucional do FNDE, com foco no mapeamento de fluxos.",
-      "tipo": "Consultoria Pessoa Física (PF)",
-      "areas_tematicas": [
-        "Educação",
-        "Comunicação Institucional"
-      ],
-      "data_inicio": "2026-12-07",
-      "data_fim": "2026-12-11",
-      "local": "",
-      "orgao_parceiro": "FNDE/MEC",
-      "email_submissao": "",
-      "valor_estimado": null,
-      "valor_estimado_num": null,
-      "status": "Ongoing",
-      "data_criacao": "2026-12-07",
-      "perfil_classificado": "pesquisador_computacao",
-      "requisitos": {
-        "graduacao": [
-          "comunicação",
-          "administração"
-        ],
-        "ferramentas": [],
-        "idiomas": [
-          "português"
-        ],
-        "anos_experiencia": 3,
-        "mestrado": false,
-        "doutorado": false,
-        "pos_graduacao": [],
-        "certificacoes": [],
-        "valor_tor": null,
-        "obrigatorios": [],
-        "desejaveis": []
-      },
-      "matches": {
-        "engenheiro_dados": {
-          "score": 0.05,
-          "detalhes": {
-            "areas": {
-              "match": false,
-              "encontradas": []
-            },
-            "ferramentas": {
-              "match": [],
-              "faltando": [],
-              "exigidas": []
-            },
-            "graduacao": {
-              "match": [],
-              "exigidas": [
-                "comunicação",
-                "administração"
-              ]
-            },
-            "idiomas": {
-              "match": [
-                "português"
-              ],
-              "exigidos": [
-                "português"
-              ]
-            },
-            "valor": {
-              "edital": null,
-              "minimo_perfil": 50000,
-              "acima_minimo": false
-            }
-          }
-        },
-        "economista": {
-          "score": 0.1,
-          "detalhes": {
-            "areas": {
-              "match": false,
-              "encontradas": []
-            },
-            "ferramentas": {
-              "match": [],
-              "faltando": [],
-              "exigidas": []
-            },
-            "graduacao": {
-              "match": [
-                "administração"
-              ],
-              "exigidas": [
-                "comunicação",
-                "administração"
-              ]
-            },
-            "idiomas": {
-              "match": [
-                "português"
-              ],
-              "exigidos": [
-                "português"
-              ]
-            },
-            "valor": {
-              "edital": null,
-              "minimo_perfil": 30000,
-              "acima_minimo": false
-            }
-          }
-        },
-        "pesquisador_computacao": {
-          "score": 0.05,
-          "detalhes": {
-            "areas": {
-              "match": false,
-              "encontradas": []
-            },
-            "ferramentas": {
-              "match": [],
-              "faltando": [],
-              "exigidas": []
-            },
-            "graduacao": {
-              "match": [],
-              "exigidas": [
-                "comunicação",
-                "administração"
-              ]
-            },
-            "idiomas": {
-              "match": [
-                "português"
-              ],
-              "exigidos": [
-                "português"
-              ]
-            },
-            "valor": {
-              "edital": null,
-              "minimo_perfil": 40000,
-              "acima_minimo": false
-            }
-          }
-        },
-        "analista_powerbi": {
-          "score": 0.05,
-          "detalhes": {
-            "areas": {
-              "match": false,
-              "encontradas": []
-            },
-            "ferramentas": {
-              "match": [],
-              "faltando": [],
-              "exigidas": []
-            },
-            "graduacao": {
-              "match": [],
-              "exigidas": [
-                "comunicação",
-                "administração"
-              ]
-            },
-            "idiomas": {
-              "match": [
-                "português"
-              ],
-              "exigidos": [
-                "português"
-              ]
-            },
-            "valor": {
-              "edital": null,
-              "minimo_perfil": 35000,
-              "acima_minimo": false
-            }
-          }
-        }
-      },
-      "fonte": "unesco",
-      "url_externo": "https://roster.brasilia.unesco.org/",
-      "url_pdf": "https://apiroster.brasilia.unesco.org/api/public/download/496e01b1-e62f-49dc-7122-08df51259097"
-    },
-    {
       "id": 1616,
       "torid": 146516,
       "titulo": "Contratação de consultoria técnica especializada em matéria de defesa da concorrência para a elaboração de estudo prospectivo destinado a subsidiar a preparação do novo Guia de Atos de Concentração Horizontais.",
@@ -2067,230 +1701,6 @@
       "fonte": "pnud",
       "url_externo": "https://parceiros.undp.org.br/opportunities",
       "url_pdf": ""
-    },
-    {
-      "id": "unesco:75ec5138-c0bd-4737-0467-08df4f0517e2",
-      "torid": "unesco:75ec5138-c0bd-4737-0467-08df4f0517e2",
-      "titulo": "914BRZ1154 - Edital 07/2026 - 01 perfil - Consultoria Individual",
-      "descricao": "Consultoria especializada em inteligência artificial aplicada para a realização de estudos exploratórios relacionados à avaliação educacional, com ênfase no ENEM. ",
-      "tipo": "Consultoria Pessoa Física (PF)",
-      "areas_tematicas": [
-        "Educação",
-        "Inteligência Artificial"
-      ],
-      "data_inicio": "2026-12-04",
-      "data_fim": "2026-12-13",
-      "local": "",
-      "orgao_parceiro": "INEP/MEC",
-      "email_submissao": "",
-      "valor_estimado": null,
-      "valor_estimado_num": null,
-      "status": "Ongoing",
-      "data_criacao": "2026-12-04",
-      "perfil_classificado": "pesquisador_computacao",
-      "requisitos": {
-        "graduacao": [
-          "ciência da computação",
-          "estatística"
-        ],
-        "ferramentas": [
-          "python",
-          "r"
-        ],
-        "idiomas": [
-          "português",
-          "inglês"
-        ],
-        "anos_experiencia": 3,
-        "mestrado": true,
-        "doutorado": false,
-        "pos_graduacao": [],
-        "certificacoes": [],
-        "valor_tor": null,
-        "obrigatorios": [],
-        "desejaveis": []
-      },
-      "matches": {
-        "engenheiro_dados": {
-          "score": 0.35,
-          "detalhes": {
-            "areas": {
-              "match": false,
-              "encontradas": []
-            },
-            "ferramentas": {
-              "match": [
-                "python",
-                "r"
-              ],
-              "faltando": [],
-              "exigidas": [
-                "python",
-                "r"
-              ]
-            },
-            "graduacao": {
-              "match": [
-                "ciência da computação"
-              ],
-              "exigidas": [
-                "ciência da computação",
-                "estatística"
-              ]
-            },
-            "idiomas": {
-              "match": [
-                "português",
-                "inglês"
-              ],
-              "exigidos": [
-                "português",
-                "inglês"
-              ]
-            },
-            "valor": {
-              "edital": null,
-              "minimo_perfil": 50000,
-              "acima_minimo": false
-            }
-          }
-        },
-        "economista": {
-          "score": 0.15,
-          "detalhes": {
-            "areas": {
-              "match": false,
-              "encontradas": []
-            },
-            "ferramentas": {
-              "match": [
-                "python",
-                "r"
-              ],
-              "faltando": [],
-              "exigidas": [
-                "python",
-                "r"
-              ]
-            },
-            "graduacao": {
-              "match": [],
-              "exigidas": [
-                "ciência da computação",
-                "estatística"
-              ]
-            },
-            "idiomas": {
-              "match": [
-                "português",
-                "inglês"
-              ],
-              "exigidos": [
-                "português",
-                "inglês"
-              ]
-            },
-            "valor": {
-              "edital": null,
-              "minimo_perfil": 30000,
-              "acima_minimo": false
-            }
-          }
-        },
-        "pesquisador_computacao": {
-          "score": 0.4,
-          "detalhes": {
-            "areas": {
-              "match": true,
-              "encontradas": []
-            },
-            "ferramentas": {
-              "match": [
-                "python",
-                "r"
-              ],
-              "faltando": [],
-              "exigidas": [
-                "python",
-                "r"
-              ]
-            },
-            "graduacao": {
-              "match": [
-                "ciência da computação",
-                "estatística"
-              ],
-              "exigidas": [
-                "ciência da computação",
-                "estatística"
-              ]
-            },
-            "idiomas": {
-              "match": [
-                "português",
-                "inglês"
-              ],
-              "exigidos": [
-                "português",
-                "inglês"
-              ]
-            },
-            "valor": {
-              "edital": null,
-              "minimo_perfil": 40000,
-              "acima_minimo": false
-            }
-          }
-        },
-        "analista_powerbi": {
-          "score": 0.2,
-          "detalhes": {
-            "areas": {
-              "match": false,
-              "encontradas": []
-            },
-            "ferramentas": {
-              "match": [
-                "python"
-              ],
-              "faltando": [
-                "r"
-              ],
-              "exigidas": [
-                "python",
-                "r"
-              ]
-            },
-            "graduacao": {
-              "match": [
-                "ciência da computação"
-              ],
-              "exigidas": [
-                "ciência da computação",
-                "estatística"
-              ]
-            },
-            "idiomas": {
-              "match": [
-                "português",
-                "inglês"
-              ],
-              "exigidos": [
-                "português",
-                "inglês"
-              ]
-            },
-            "valor": {
-              "edital": null,
-              "minimo_perfil": 35000,
-              "acima_minimo": false
-            }
-          }
-        }
-      },
-      "fonte": "unesco",
-      "url_externo": "https://roster.brasilia.unesco.org/",
-      "url_pdf": "https://apiroster.brasilia.unesco.org/api/public/download/851ad2ca-5f7f-4677-7135-08df51259097"
     },
     {
       "id": "oei:contratacao-de-consultor-projeto-memp-sebrae-2024-tr-13476",
@@ -2476,1089 +1886,6 @@
       "fonte": "oei",
       "url_externo": "https://oei.int/oficinas/brasil/contrataciones/contratacao-de-consultor-projeto-memp-sebrae-2024-tr-13476/",
       "url_pdf": ""
-    },
-    {
-      "id": "unesco:7535d35b-24d7-47ab-8dcd-08df4a4db7db",
-      "torid": "unesco:7535d35b-24d7-47ab-8dcd-08df4a4db7db",
-      "titulo": "914BRZ1166 - Edital nº 03/2026 - 01 vaga - Consultor Individual",
-      "descricao": "Consultoria especializada em ESG para elaboração de subsídios técnicos destinados à estruturação de incubadora de novos negócios voltada ao empreendedorismo sustentável na EJA e EPT da FUMEC.",
-      "tipo": "Consultoria Pessoa Física (PF)",
-      "areas_tematicas": [
-        "Educação",
-        "ESG / Sustentabilidade"
-      ],
-      "data_inicio": "2026-12-03",
-      "data_fim": "2026-12-11",
-      "local": "",
-      "orgao_parceiro": "FUMEC/MEC",
-      "email_submissao": "",
-      "valor_estimado": null,
-      "valor_estimado_num": null,
-      "status": "Ongoing",
-      "data_criacao": "2026-12-03",
-      "perfil_classificado": "pesquisador_computacao",
-      "requisitos": {
-        "graduacao": [
-          "administração",
-          "engenharia ambiental",
-          "gestão"
-        ],
-        "ferramentas": [],
-        "idiomas": [
-          "português"
-        ],
-        "anos_experiencia": 3,
-        "mestrado": false,
-        "doutorado": false,
-        "pos_graduacao": [],
-        "certificacoes": [],
-        "valor_tor": null,
-        "obrigatorios": [],
-        "desejaveis": []
-      },
-      "matches": {
-        "engenheiro_dados": {
-          "score": 0.15,
-          "detalhes": {
-            "areas": {
-              "match": false,
-              "encontradas": []
-            },
-            "ferramentas": {
-              "match": [],
-              "faltando": [],
-              "exigidas": []
-            },
-            "graduacao": {
-              "match": [],
-              "exigidas": [
-                "administração",
-                "engenharia ambiental",
-                "gestão"
-              ]
-            },
-            "idiomas": {
-              "match": [
-                "português"
-              ],
-              "exigidos": [
-                "português"
-              ]
-            },
-            "valor": {
-              "edital": null,
-              "minimo_perfil": 50000,
-              "acima_minimo": false
-            }
-          }
-        },
-        "economista": {
-          "score": 0.15,
-          "detalhes": {
-            "areas": {
-              "match": false,
-              "encontradas": []
-            },
-            "ferramentas": {
-              "match": [],
-              "faltando": [],
-              "exigidas": []
-            },
-            "graduacao": {
-              "match": [
-                "administração"
-              ],
-              "exigidas": [
-                "administração",
-                "engenharia ambiental",
-                "gestão"
-              ]
-            },
-            "idiomas": {
-              "match": [
-                "português"
-              ],
-              "exigidos": [
-                "português"
-              ]
-            },
-            "valor": {
-              "edital": null,
-              "minimo_perfil": 30000,
-              "acima_minimo": false
-            }
-          }
-        },
-        "pesquisador_computacao": {
-          "score": 0.1,
-          "detalhes": {
-            "areas": {
-              "match": false,
-              "encontradas": []
-            },
-            "ferramentas": {
-              "match": [],
-              "faltando": [],
-              "exigidas": []
-            },
-            "graduacao": {
-              "match": [],
-              "exigidas": [
-                "administração",
-                "engenharia ambiental",
-                "gestão"
-              ]
-            },
-            "idiomas": {
-              "match": [
-                "português"
-              ],
-              "exigidos": [
-                "português"
-              ]
-            },
-            "valor": {
-              "edital": null,
-              "minimo_perfil": 40000,
-              "acima_minimo": false
-            }
-          }
-        },
-        "analista_powerbi": {
-          "score": 0.1,
-          "detalhes": {
-            "areas": {
-              "match": false,
-              "encontradas": []
-            },
-            "ferramentas": {
-              "match": [],
-              "faltando": [],
-              "exigidas": []
-            },
-            "graduacao": {
-              "match": [],
-              "exigidas": [
-                "administração",
-                "engenharia ambiental",
-                "gestão"
-              ]
-            },
-            "idiomas": {
-              "match": [
-                "português"
-              ],
-              "exigidos": [
-                "português"
-              ]
-            },
-            "valor": {
-              "edital": null,
-              "minimo_perfil": 35000,
-              "acima_minimo": false
-            }
-          }
-        }
-      },
-      "fonte": "unesco",
-      "url_externo": "https://roster.brasilia.unesco.org/",
-      "url_pdf": "https://apiroster.brasilia.unesco.org/api/public/download/2ea60635-8bf1-4ba7-fd1d-08df4f900d31"
-    },
-    {
-      "id": "unesco:d7d96db2-ba46-4e56-8dce-08df4a4db7db",
-      "torid": "unesco:d7d96db2-ba46-4e56-8dce-08df4a4db7db",
-      "titulo": "914BRZ1166 - Edital nº 04/2026 - 01 vaga - Consultor Individual",
-      "descricao": "Consultoria especializada em ADM de negócios/inovação/empreendedorismo sustentável para elaborar estratégias para a implementar iniciativa piloto de incubadora de novos negócios em EJA e EPT",
-      "tipo": "Consultoria Pessoa Física (PF)",
-      "areas_tematicas": [
-        "Educação",
-        "Empreendedorismo / Inovação"
-      ],
-      "data_inicio": "2026-12-03",
-      "data_fim": "2026-12-11",
-      "local": "",
-      "orgao_parceiro": "FUMEC/MEC",
-      "email_submissao": "",
-      "valor_estimado": null,
-      "valor_estimado_num": null,
-      "status": "Ongoing",
-      "data_criacao": "2026-12-03",
-      "perfil_classificado": "economista",
-      "requisitos": {
-        "graduacao": [
-          "administração",
-          "economia"
-        ],
-        "ferramentas": [],
-        "idiomas": [
-          "português"
-        ],
-        "anos_experiencia": 3,
-        "mestrado": false,
-        "doutorado": false,
-        "pos_graduacao": [],
-        "certificacoes": [],
-        "valor_tor": null,
-        "obrigatorios": [],
-        "desejaveis": []
-      },
-      "matches": {
-        "engenheiro_dados": {
-          "score": 0.1,
-          "detalhes": {
-            "areas": {
-              "match": false,
-              "encontradas": []
-            },
-            "ferramentas": {
-              "match": [],
-              "faltando": [],
-              "exigidas": []
-            },
-            "graduacao": {
-              "match": [],
-              "exigidas": [
-                "administração",
-                "economia"
-              ]
-            },
-            "idiomas": {
-              "match": [
-                "português"
-              ],
-              "exigidos": [
-                "português"
-              ]
-            },
-            "valor": {
-              "edital": null,
-              "minimo_perfil": 50000,
-              "acima_minimo": false
-            }
-          }
-        },
-        "economista": {
-          "score": 0.3,
-          "detalhes": {
-            "areas": {
-              "match": true,
-              "encontradas": []
-            },
-            "ferramentas": {
-              "match": [],
-              "faltando": [],
-              "exigidas": []
-            },
-            "graduacao": {
-              "match": [
-                "administração",
-                "economia"
-              ],
-              "exigidas": [
-                "administração",
-                "economia"
-              ]
-            },
-            "idiomas": {
-              "match": [
-                "português"
-              ],
-              "exigidos": [
-                "português"
-              ]
-            },
-            "valor": {
-              "edital": null,
-              "minimo_perfil": 30000,
-              "acima_minimo": false
-            }
-          }
-        },
-        "pesquisador_computacao": {
-          "score": 0.15,
-          "detalhes": {
-            "areas": {
-              "match": true,
-              "encontradas": []
-            },
-            "ferramentas": {
-              "match": [],
-              "faltando": [],
-              "exigidas": []
-            },
-            "graduacao": {
-              "match": [
-                "economia"
-              ],
-              "exigidas": [
-                "administração",
-                "economia"
-              ]
-            },
-            "idiomas": {
-              "match": [
-                "português"
-              ],
-              "exigidos": [
-                "português"
-              ]
-            },
-            "valor": {
-              "edital": null,
-              "minimo_perfil": 40000,
-              "acima_minimo": false
-            }
-          }
-        },
-        "analista_powerbi": {
-          "score": 0.1,
-          "detalhes": {
-            "areas": {
-              "match": false,
-              "encontradas": []
-            },
-            "ferramentas": {
-              "match": [],
-              "faltando": [],
-              "exigidas": []
-            },
-            "graduacao": {
-              "match": [],
-              "exigidas": [
-                "administração",
-                "economia"
-              ]
-            },
-            "idiomas": {
-              "match": [
-                "português"
-              ],
-              "exigidos": [
-                "português"
-              ]
-            },
-            "valor": {
-              "edital": null,
-              "minimo_perfil": 35000,
-              "acima_minimo": false
-            }
-          }
-        }
-      },
-      "fonte": "unesco",
-      "url_externo": "https://roster.brasilia.unesco.org/",
-      "url_pdf": "https://apiroster.brasilia.unesco.org/api/public/download/c3ceaf5e-073e-4b1b-fd27-08df4f900d31"
-    },
-    {
-      "id": "unesco:49955b42-92c4-4d36-8dcf-08df4a4db7db",
-      "torid": "unesco:49955b42-92c4-4d36-8dcf-08df4a4db7db",
-      "titulo": "914BRZ1166 - Edital nº 05.2026 - 01 vaga - Consultor Individual",
-      "descricao": "Consultoria especializada em Administração ou áreas correlatas para integração e consolidação de contribuições técnicas relacionadas à estruturação de iniciativa piloto de incubadora de novos negócios",
-      "tipo": "Consultoria Pessoa Física (PF)",
-      "areas_tematicas": [
-        "Educação",
-        "Administração"
-      ],
-      "data_inicio": "2026-12-03",
-      "data_fim": "2026-12-11",
-      "local": "",
-      "orgao_parceiro": "FUMEC/MEC",
-      "email_submissao": "",
-      "valor_estimado": null,
-      "valor_estimado_num": null,
-      "status": "Ongoing",
-      "data_criacao": "2026-12-03",
-      "perfil_classificado": "economista",
-      "requisitos": {
-        "graduacao": [
-          "administração"
-        ],
-        "ferramentas": [],
-        "idiomas": [
-          "português"
-        ],
-        "anos_experiencia": 3,
-        "mestrado": false,
-        "doutorado": false,
-        "pos_graduacao": [],
-        "certificacoes": [],
-        "valor_tor": null,
-        "obrigatorios": [],
-        "desejaveis": []
-      },
-      "matches": {
-        "engenheiro_dados": {
-          "score": 0.1,
-          "detalhes": {
-            "areas": {
-              "match": false,
-              "encontradas": []
-            },
-            "ferramentas": {
-              "match": [],
-              "faltando": [],
-              "exigidas": []
-            },
-            "graduacao": {
-              "match": [],
-              "exigidas": [
-                "administração"
-              ]
-            },
-            "idiomas": {
-              "match": [
-                "português"
-              ],
-              "exigidos": [
-                "português"
-              ]
-            },
-            "valor": {
-              "edital": null,
-              "minimo_perfil": 50000,
-              "acima_minimo": false
-            }
-          }
-        },
-        "economista": {
-          "score": 0.3,
-          "detalhes": {
-            "areas": {
-              "match": true,
-              "encontradas": []
-            },
-            "ferramentas": {
-              "match": [],
-              "faltando": [],
-              "exigidas": []
-            },
-            "graduacao": {
-              "match": [
-                "administração"
-              ],
-              "exigidas": [
-                "administração"
-              ]
-            },
-            "idiomas": {
-              "match": [
-                "português"
-              ],
-              "exigidos": [
-                "português"
-              ]
-            },
-            "valor": {
-              "edital": null,
-              "minimo_perfil": 30000,
-              "acima_minimo": false
-            }
-          }
-        },
-        "pesquisador_computacao": {
-          "score": 0.1,
-          "detalhes": {
-            "areas": {
-              "match": false,
-              "encontradas": []
-            },
-            "ferramentas": {
-              "match": [],
-              "faltando": [],
-              "exigidas": []
-            },
-            "graduacao": {
-              "match": [],
-              "exigidas": [
-                "administração"
-              ]
-            },
-            "idiomas": {
-              "match": [
-                "português"
-              ],
-              "exigidos": [
-                "português"
-              ]
-            },
-            "valor": {
-              "edital": null,
-              "minimo_perfil": 40000,
-              "acima_minimo": false
-            }
-          }
-        },
-        "analista_powerbi": {
-          "score": 0.1,
-          "detalhes": {
-            "areas": {
-              "match": false,
-              "encontradas": []
-            },
-            "ferramentas": {
-              "match": [],
-              "faltando": [],
-              "exigidas": []
-            },
-            "graduacao": {
-              "match": [],
-              "exigidas": [
-                "administração"
-              ]
-            },
-            "idiomas": {
-              "match": [
-                "português"
-              ],
-              "exigidos": [
-                "português"
-              ]
-            },
-            "valor": {
-              "edital": null,
-              "minimo_perfil": 35000,
-              "acima_minimo": false
-            }
-          }
-        }
-      },
-      "fonte": "unesco",
-      "url_externo": "https://roster.brasilia.unesco.org/",
-      "url_pdf": "https://apiroster.brasilia.unesco.org/api/public/download/b0e18f5d-8b52-4509-fd2c-08df4f900d31"
-    },
-    {
-      "id": "unesco:8ea58f19-a4d1-46f7-8dd0-08df4a4db7db",
-      "torid": "unesco:8ea58f19-a4d1-46f7-8dd0-08df4a4db7db",
-      "titulo": "914BRZ1166 - Edital nº 06.2026 - 01 vaga - Consultor Individual",
-      "descricao": "Consultoria especializada em Direito Comercial/Empresarial para elaborar subsídios técnicos que auxiliem a estruturação de iniciativa piloto de incubadora de novos negócios em EJA e EPT",
-      "tipo": "Consultoria Pessoa Física (PF)",
-      "areas_tematicas": [
-        "Educação",
-        "Direito Empresarial"
-      ],
-      "data_inicio": "2026-12-03",
-      "data_fim": "2026-12-11",
-      "local": "",
-      "orgao_parceiro": "FUMEC/MEC",
-      "email_submissao": "",
-      "valor_estimado": null,
-      "valor_estimado_num": null,
-      "status": "Ongoing",
-      "data_criacao": "2026-12-03",
-      "perfil_classificado": "pesquisador_computacao",
-      "requisitos": {
-        "graduacao": [
-          "direito"
-        ],
-        "ferramentas": [],
-        "idiomas": [
-          "português"
-        ],
-        "anos_experiencia": 3,
-        "mestrado": false,
-        "doutorado": false,
-        "pos_graduacao": [],
-        "certificacoes": [],
-        "valor_tor": null,
-        "obrigatorios": [],
-        "desejaveis": []
-      },
-      "matches": {
-        "engenheiro_dados": {
-          "score": 0.05,
-          "detalhes": {
-            "areas": {
-              "match": false,
-              "encontradas": []
-            },
-            "ferramentas": {
-              "match": [],
-              "faltando": [],
-              "exigidas": []
-            },
-            "graduacao": {
-              "match": [],
-              "exigidas": [
-                "direito"
-              ]
-            },
-            "idiomas": {
-              "match": [
-                "português"
-              ],
-              "exigidos": [
-                "português"
-              ]
-            },
-            "valor": {
-              "edital": null,
-              "minimo_perfil": 50000,
-              "acima_minimo": false
-            }
-          }
-        },
-        "economista": {
-          "score": 0.05,
-          "detalhes": {
-            "areas": {
-              "match": false,
-              "encontradas": []
-            },
-            "ferramentas": {
-              "match": [],
-              "faltando": [],
-              "exigidas": []
-            },
-            "graduacao": {
-              "match": [],
-              "exigidas": [
-                "direito"
-              ]
-            },
-            "idiomas": {
-              "match": [
-                "português"
-              ],
-              "exigidos": [
-                "português"
-              ]
-            },
-            "valor": {
-              "edital": null,
-              "minimo_perfil": 30000,
-              "acima_minimo": false
-            }
-          }
-        },
-        "pesquisador_computacao": {
-          "score": 0.05,
-          "detalhes": {
-            "areas": {
-              "match": false,
-              "encontradas": []
-            },
-            "ferramentas": {
-              "match": [],
-              "faltando": [],
-              "exigidas": []
-            },
-            "graduacao": {
-              "match": [],
-              "exigidas": [
-                "direito"
-              ]
-            },
-            "idiomas": {
-              "match": [
-                "português"
-              ],
-              "exigidos": [
-                "português"
-              ]
-            },
-            "valor": {
-              "edital": null,
-              "minimo_perfil": 40000,
-              "acima_minimo": false
-            }
-          }
-        },
-        "analista_powerbi": {
-          "score": 0.05,
-          "detalhes": {
-            "areas": {
-              "match": false,
-              "encontradas": []
-            },
-            "ferramentas": {
-              "match": [],
-              "faltando": [],
-              "exigidas": []
-            },
-            "graduacao": {
-              "match": [],
-              "exigidas": [
-                "direito"
-              ]
-            },
-            "idiomas": {
-              "match": [
-                "português"
-              ],
-              "exigidos": [
-                "português"
-              ]
-            },
-            "valor": {
-              "edital": null,
-              "minimo_perfil": 35000,
-              "acima_minimo": false
-            }
-          }
-        }
-      },
-      "fonte": "unesco",
-      "url_externo": "https://roster.brasilia.unesco.org/",
-      "url_pdf": "https://apiroster.brasilia.unesco.org/api/public/download/aac7c409-a231-45a3-fd35-08df4f900d31"
-    },
-    {
-      "id": "unesco:b6718ca0-7913-4891-935d-08df4aedfa7f",
-      "torid": "unesco:b6718ca0-7913-4891-935d-08df4aedfa7f",
-      "titulo": "914BRZ1166 - Edital nº 07/2026 - 01 vaga - Consultor Individual",
-      "descricao": "Consultoria Especializada em Educação e Pesquisa em Educação para elaborar subsídios técnicos voltados ao aprimoramento da atuação da FUMEC na oferta educacional para imigrantes em EJA e em EPT.",
-      "tipo": "Consultoria Pessoa Física (PF)",
-      "areas_tematicas": [
-        "Educação"
-      ],
-      "data_inicio": "2026-12-03",
-      "data_fim": "2026-12-11",
-      "local": "",
-      "orgao_parceiro": "FUMEC/MEC",
-      "email_submissao": "",
-      "valor_estimado": null,
-      "valor_estimado_num": null,
-      "status": "Ongoing",
-      "data_criacao": "2026-12-03",
-      "perfil_classificado": "pesquisador_computacao",
-      "requisitos": {
-        "graduacao": [
-          "pedagogia",
-          "educação"
-        ],
-        "ferramentas": [],
-        "idiomas": [
-          "português"
-        ],
-        "anos_experiencia": 3,
-        "mestrado": true,
-        "doutorado": false,
-        "pos_graduacao": [],
-        "certificacoes": [],
-        "valor_tor": null,
-        "obrigatorios": [],
-        "desejaveis": []
-      },
-      "matches": {
-        "engenheiro_dados": {
-          "score": 0.05,
-          "detalhes": {
-            "areas": {
-              "match": false,
-              "encontradas": []
-            },
-            "ferramentas": {
-              "match": [],
-              "faltando": [],
-              "exigidas": []
-            },
-            "graduacao": {
-              "match": [],
-              "exigidas": [
-                "pedagogia",
-                "educação"
-              ]
-            },
-            "idiomas": {
-              "match": [
-                "português"
-              ],
-              "exigidos": [
-                "português"
-              ]
-            },
-            "valor": {
-              "edital": null,
-              "minimo_perfil": 50000,
-              "acima_minimo": false
-            }
-          }
-        },
-        "economista": {
-          "score": 0.05,
-          "detalhes": {
-            "areas": {
-              "match": false,
-              "encontradas": []
-            },
-            "ferramentas": {
-              "match": [],
-              "faltando": [],
-              "exigidas": []
-            },
-            "graduacao": {
-              "match": [],
-              "exigidas": [
-                "pedagogia",
-                "educação"
-              ]
-            },
-            "idiomas": {
-              "match": [
-                "português"
-              ],
-              "exigidos": [
-                "português"
-              ]
-            },
-            "valor": {
-              "edital": null,
-              "minimo_perfil": 30000,
-              "acima_minimo": false
-            }
-          }
-        },
-        "pesquisador_computacao": {
-          "score": 0.05,
-          "detalhes": {
-            "areas": {
-              "match": false,
-              "encontradas": []
-            },
-            "ferramentas": {
-              "match": [],
-              "faltando": [],
-              "exigidas": []
-            },
-            "graduacao": {
-              "match": [],
-              "exigidas": [
-                "pedagogia",
-                "educação"
-              ]
-            },
-            "idiomas": {
-              "match": [
-                "português"
-              ],
-              "exigidos": [
-                "português"
-              ]
-            },
-            "valor": {
-              "edital": null,
-              "minimo_perfil": 40000,
-              "acima_minimo": false
-            }
-          }
-        },
-        "analista_powerbi": {
-          "score": 0.05,
-          "detalhes": {
-            "areas": {
-              "match": false,
-              "encontradas": []
-            },
-            "ferramentas": {
-              "match": [],
-              "faltando": [],
-              "exigidas": []
-            },
-            "graduacao": {
-              "match": [],
-              "exigidas": [
-                "pedagogia",
-                "educação"
-              ]
-            },
-            "idiomas": {
-              "match": [
-                "português"
-              ],
-              "exigidos": [
-                "português"
-              ]
-            },
-            "valor": {
-              "edital": null,
-              "minimo_perfil": 35000,
-              "acima_minimo": false
-            }
-          }
-        }
-      },
-      "fonte": "unesco",
-      "url_externo": "https://roster.brasilia.unesco.org/",
-      "url_pdf": "https://apiroster.brasilia.unesco.org/api/public/download/bee27a26-2aca-4992-fd3a-08df4f900d31"
-    },
-    {
-      "id": "unesco:4563ab63-7d6d-462c-935e-08df4aedfa7f",
-      "torid": "unesco:4563ab63-7d6d-462c-935e-08df4aedfa7f",
-      "titulo": "914BRZ1166 - Edital nº 08/2026 - 01 vaga - Consultor Individual",
-      "descricao": "Consultoria especializada em Educação para elaborar proposta de ações pedagógicas de acolhimento aos imigrantes à aprendizagem da língua portuguesa para aprimorar a atuação da FUMEC na oferta para EJA",
-      "tipo": "Consultoria Pessoa Física (PF)",
-      "areas_tematicas": [
-        "Educação",
-        "Linguística"
-      ],
-      "data_inicio": "2026-12-03",
-      "data_fim": "2026-12-11",
-      "local": "",
-      "orgao_parceiro": "FUMEC/MEC",
-      "email_submissao": "",
-      "valor_estimado": null,
-      "valor_estimado_num": null,
-      "status": "Ongoing",
-      "data_criacao": "2026-12-03",
-      "perfil_classificado": "pesquisador_computacao",
-      "requisitos": {
-        "graduacao": [
-          "letras",
-          "pedagogia"
-        ],
-        "ferramentas": [],
-        "idiomas": [
-          "português"
-        ],
-        "anos_experiencia": 3,
-        "mestrado": false,
-        "doutorado": false,
-        "pos_graduacao": [],
-        "certificacoes": [],
-        "valor_tor": null,
-        "obrigatorios": [],
-        "desejaveis": []
-      },
-      "matches": {
-        "engenheiro_dados": {
-          "score": 0.05,
-          "detalhes": {
-            "areas": {
-              "match": false,
-              "encontradas": []
-            },
-            "ferramentas": {
-              "match": [],
-              "faltando": [],
-              "exigidas": []
-            },
-            "graduacao": {
-              "match": [],
-              "exigidas": [
-                "letras",
-                "pedagogia"
-              ]
-            },
-            "idiomas": {
-              "match": [
-                "português"
-              ],
-              "exigidos": [
-                "português"
-              ]
-            },
-            "valor": {
-              "edital": null,
-              "minimo_perfil": 50000,
-              "acima_minimo": false
-            }
-          }
-        },
-        "economista": {
-          "score": 0.05,
-          "detalhes": {
-            "areas": {
-              "match": false,
-              "encontradas": []
-            },
-            "ferramentas": {
-              "match": [],
-              "faltando": [],
-              "exigidas": []
-            },
-            "graduacao": {
-              "match": [],
-              "exigidas": [
-                "letras",
-                "pedagogia"
-              ]
-            },
-            "idiomas": {
-              "match": [
-                "português"
-              ],
-              "exigidos": [
-                "português"
-              ]
-            },
-            "valor": {
-              "edital": null,
-              "minimo_perfil": 30000,
-              "acima_minimo": false
-            }
-          }
-        },
-        "pesquisador_computacao": {
-          "score": 0.05,
-          "detalhes": {
-            "areas": {
-              "match": false,
-              "encontradas": []
-            },
-            "ferramentas": {
-              "match": [],
-              "faltando": [],
-              "exigidas": []
-            },
-            "graduacao": {
-              "match": [],
-              "exigidas": [
-                "letras",
-                "pedagogia"
-              ]
-            },
-            "idiomas": {
-              "match": [
-                "português"
-              ],
-              "exigidos": [
-                "português"
-              ]
-            },
-            "valor": {
-              "edital": null,
-              "minimo_perfil": 40000,
-              "acima_minimo": false
-            }
-          }
-        },
-        "analista_powerbi": {
-          "score": 0.05,
-          "detalhes": {
-            "areas": {
-              "match": false,
-              "encontradas": []
-            },
-            "ferramentas": {
-              "match": [],
-              "faltando": [],
-              "exigidas": []
-            },
-            "graduacao": {
-              "match": [],
-              "exigidas": [
-                "letras",
-                "pedagogia"
-              ]
-            },
-            "idiomas": {
-              "match": [
-                "português"
-              ],
-              "exigidos": [
-                "português"
-              ]
-            },
-            "valor": {
-              "edital": null,
-              "minimo_perfil": 35000,
-              "acima_minimo": false
-            }
-          }
-        }
-      },
-      "fonte": "unesco",
-      "url_externo": "https://roster.brasilia.unesco.org/",
-      "url_pdf": "https://apiroster.brasilia.unesco.org/api/public/download/fddd72ba-ab56-4ff3-fd02-08df4f900d31"
     },
     {
       "id": "oei:contratacao-de-consultor-projeto-abdi-tr-13440",
@@ -11418,7 +9745,7 @@
       "status": "Ongoing",
       "data_criacao": "2026-12-08",
       "url_externo": "https://roster.brasilia.unesco.org/",
-      "url_pdf": "https://apiroster.brasilia.unesco.org/api/public/download/29f8ee95-46d8-4712-7140-08df51259097",
+      "url_pdf": "",
       "requisitos": {
         "graduacao": [
           "administração",
@@ -11663,7 +9990,7 @@
           }
         }
       },
-      "ativo": true,
+      "ativo": false,
       "perfil_classificado": "economista"
     },
     {
@@ -13366,7 +11693,7 @@
       "status": "Ongoing",
       "data_criacao": "2026-12-07",
       "url_externo": "https://roster.brasilia.unesco.org/",
-      "url_pdf": "https://apiroster.brasilia.unesco.org/api/public/download/496e01b1-e62f-49dc-7122-08df51259097",
+      "url_pdf": "",
       "requisitos": {
         "graduacao": [
           "administração",
@@ -13617,7 +11944,7 @@
           }
         }
       },
-      "ativo": true,
+      "ativo": false,
       "perfil_classificado": "economista"
     },
     {
@@ -13927,7 +12254,7 @@
       "status": "Ongoing",
       "data_criacao": "2026-12-04",
       "url_externo": "https://roster.brasilia.unesco.org/",
-      "url_pdf": "https://apiroster.brasilia.unesco.org/api/public/download/851ad2ca-5f7f-4677-7135-08df51259097",
+      "url_pdf": "",
       "requisitos": {
         "graduacao": [
           "ciência da computação",
@@ -14214,7 +12541,7 @@
           }
         }
       },
-      "ativo": true,
+      "ativo": false,
       "perfil_classificado": "pesquisador_computacao"
     },
     {
@@ -14571,7 +12898,7 @@
       "status": "Ongoing",
       "data_criacao": "2026-12-03",
       "url_externo": "https://roster.brasilia.unesco.org/",
-      "url_pdf": "https://apiroster.brasilia.unesco.org/api/public/download/2ea60635-8bf1-4ba7-fd1d-08df4f900d31",
+      "url_pdf": "",
       "requisitos": {
         "graduacao": [
           "administração",
@@ -14803,7 +13130,7 @@
           }
         }
       },
-      "ativo": true,
+      "ativo": false,
       "perfil_classificado": "economista"
     },
     {
@@ -14826,7 +13153,7 @@
       "status": "Ongoing",
       "data_criacao": "2026-12-03",
       "url_externo": "https://roster.brasilia.unesco.org/",
-      "url_pdf": "https://apiroster.brasilia.unesco.org/api/public/download/c3ceaf5e-073e-4b1b-fd27-08df4f900d31",
+      "url_pdf": "",
       "requisitos": {
         "graduacao": [
           "administração",
@@ -15058,7 +13385,7 @@
           }
         }
       },
-      "ativo": true,
+      "ativo": false,
       "perfil_classificado": "economista"
     },
     {
@@ -15081,7 +13408,7 @@
       "status": "Ongoing",
       "data_criacao": "2026-12-03",
       "url_externo": "https://roster.brasilia.unesco.org/",
-      "url_pdf": "https://apiroster.brasilia.unesco.org/api/public/download/b0e18f5d-8b52-4509-fd2c-08df4f900d31",
+      "url_pdf": "",
       "requisitos": {
         "graduacao": [
           "engenharia",
@@ -15344,7 +13671,7 @@
           }
         }
       },
-      "ativo": true,
+      "ativo": false,
       "perfil_classificado": "economista"
     },
     {
@@ -15367,7 +13694,7 @@
       "status": "Ongoing",
       "data_criacao": "2026-12-03",
       "url_externo": "https://roster.brasilia.unesco.org/",
-      "url_pdf": "https://apiroster.brasilia.unesco.org/api/public/download/aac7c409-a231-45a3-fd35-08df4f900d31",
+      "url_pdf": "",
       "requisitos": {
         "graduacao": [
           "administração",
@@ -15601,7 +13928,7 @@
           }
         }
       },
-      "ativo": true,
+      "ativo": false,
       "perfil_classificado": "economista"
     },
     {
@@ -15624,7 +13951,7 @@
       "status": "Ongoing",
       "data_criacao": "2026-12-03",
       "url_externo": "https://roster.brasilia.unesco.org/",
-      "url_pdf": "https://apiroster.brasilia.unesco.org/api/public/download/bee27a26-2aca-4992-fd3a-08df4f900d31",
+      "url_pdf": "",
       "requisitos": {
         "graduacao": [
           "administração",
@@ -15864,7 +14191,7 @@
           }
         }
       },
-      "ativo": true,
+      "ativo": false,
       "perfil_classificado": "economista"
     },
     {
@@ -15887,7 +14214,7 @@
       "status": "Ongoing",
       "data_criacao": "2026-12-03",
       "url_externo": "https://roster.brasilia.unesco.org/",
-      "url_pdf": "https://apiroster.brasilia.unesco.org/api/public/download/fddd72ba-ab56-4ff3-fd02-08df4f900d31",
+      "url_pdf": "",
       "requisitos": {
         "graduacao": [
           "administração",
@@ -16124,7 +14451,7 @@
           }
         }
       },
-      "ativo": true,
+      "ativo": false,
       "perfil_classificado": "economista"
     },
     {
@@ -91398,7 +89725,7 @@
           }
         }
       },
-      "ativo": false,
+      "ativo": true,
       "perfil_classificado": "economista"
     },
     {
@@ -91711,7 +90038,7 @@
           }
         }
       },
-      "ativo": false,
+      "ativo": true,
       "perfil_classificado": "pesquisador_computacao"
     },
     {
