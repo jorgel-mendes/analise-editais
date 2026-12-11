@@ -13613,5 +13613,43 @@
     "descricao": "Consultoria especializada para subsidiar tecnicamente a SECADI na elaboração de documentos técnicos sobre trauma, luto, primeiros cuidados psicológicos, impactos psicossociais das emergências",
     "local": "",
     "data_fim": "2026-12-14"
+  },
+  {
+    "torid": "146528",
+    "graduacao": [
+      "economia",
+      "administração",
+      "direito",
+      "ciências sociais",
+      "sociologia",
+      "gestão pública",
+      "políticas públicas",
+      "saúde pública",
+      "comunicação",
+      "ciência política",
+      "relações internacionais"
+    ],
+    "pos_graduacao": [
+      "especialização",
+      "lato sensu"
+    ],
+    "mestrado": true,
+    "doutorado": true,
+    "anos_experiencia": null,
+    "ferramentas": [
+      "r",
+      "sic",
+      "sas"
+    ],
+    "idiomas": [],
+    "certificacoes": [],
+    "valor": "18.000,00",
+    "area_principal": "",
+    "requisitos_obrigatorios": [],
+    "requisitos_desejaveis": [],
+    "titulo": "Edital n° 04/2026 - Realização de estudo técnico aplicado sobre a Rede Pró-Vida e as condições intitucionais para a estruturação e implementação de políticas de qualidade de vida no trabalho nas instituições de Segurança Pública",
+    "descricao": "Contratação de 2 (dois) consultores especializados, em caráter individual, com escopos, responsabilidades e produtos próprios, complementares e não hierarquizados, para a realização de Estudo Técnico Aplicado estruturado em dois eixos temáticos: (i) análise da estruturação, do funcionamento, da governança e da capacidade de articulação da Rede Pró-Vida; e (ii) análise das capacidades institucionais das Instituições de Segurança Pública (ISP) para a estruturação e implementação de políticas, programas e ações de Qualidade de Vida no Trabalho (QVT), incluindo a identificação de níveis de estruturação e maturidade, lacunas e fatores críticos.",
+    "local": "Home-based",
+    "data_fim": "2026-12-31"
   }
 ]

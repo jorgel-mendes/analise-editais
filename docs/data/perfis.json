@@ -49,35 +49,40 @@
       "contexto": "Engenheiro de Dados com +50 pipelines de ETL/web scraping (Python, PySpark, Databricks, Azure Data Factory) em manufatura, setor público e telecom, além de projeto envolvendo privacidade diferencial (PySyft) com IBGE/PNUD. Cursos complementares em Python, R e estatística básica. Mestrado (Software Engineering) e especialização (Indústria 4.0) em andamento — ainda não concluídos, por isso continuam como gap."
     },
     {
-      "nome": "economista",
-      "descricao": "Economista com stack técnica em análise de dados e políticas públicas, sem pós-graduação",
+      "nome": "analista_powerbi",
+      "descricao": "Analista de BI (Engenharia da Computação + Técnico em Computação), 5+ anos em Power BI/SQL, 3 anos com dados públicos, econômicos e sociais",
       "graduacoes": [
-        "economia",
-        "políticas públicas",
-        "gestão pública",
-        "administração"
+        "engenharia da computação",
+        "ciência da computação",
+        "sistemas de informação",
+        "análise e desenvolvimento de sistemas",
+        "técnico em informática",
+        "técnico em computação"
       ],
       "ferramentas": [
-        "python",
-        "excel",
         "power bi",
         "sql",
-        "r",
-        "stata"
+        "excel",
+        "dax",
+        "power query",
+        "power automate",
+        "python"
       ],
       "areas_interesse": [
+        "Tecnologia da Informação / Dados",
         "Economia / Finanças Públicas",
-        "Gestão / Administração Pública",
-        "Estatística / Pesquisa / Metodologia"
+        "Estatística / Pesquisa / Metodologia",
+        "Gestão / Administração Pública"
       ],
       "idiomas": [
         "inglês"
       ],
-      "valor_minimo": 30000,
-      "experiencia_anos": 2,
+      "valor_minimo": 35000,
+      "experiencia_anos": 5,
       "tem_pos_graduacao": false,
       "tem_mestrado": false,
-      "tem_doutorado": false
+      "tem_doutorado": false,
+      "contexto": "5+ anos de experiência geral em Power BI e SQL, com 3 anos específicos trabalhando com dados públicos, econômicos e sociais. Formação técnica em computação, sem pós-graduação."
     },
     {
       "nome": "pesquisador_computacao",
@@ -119,40 +124,35 @@
       "valor_minimo": 40000
     },
     {
-      "nome": "analista_powerbi",
-      "descricao": "Analista de BI (Engenharia da Computação + Técnico em Computação), 5+ anos em Power BI/SQL, 3 anos com dados públicos, econômicos e sociais",
+      "nome": "economista",
+      "descricao": "Economista com stack técnica em análise de dados e políticas públicas, sem pós-graduação",
       "graduacoes": [
-        "engenharia da computação",
-        "ciência da computação",
-        "sistemas de informação",
-        "análise e desenvolvimento de sistemas",
-        "técnico em informática",
-        "técnico em computação"
+        "economia",
+        "políticas públicas",
+        "gestão pública",
+        "administração"
       ],
       "ferramentas": [
+        "python",
+        "excel",
         "power bi",
         "sql",
-        "excel",
-        "dax",
-        "power query",
-        "power automate",
-        "python"
+        "r",
+        "stata"
       ],
       "areas_interesse": [
-        "Tecnologia da Informação / Dados",
         "Economia / Finanças Públicas",
-        "Estatística / Pesquisa / Metodologia",
-        "Gestão / Administração Pública"
+        "Gestão / Administração Pública",
+        "Estatística / Pesquisa / Metodologia"
       ],
       "idiomas": [
         "inglês"
       ],
-      "valor_minimo": 35000,
-      "experiencia_anos": 5,
+      "valor_minimo": 30000,
+      "experiencia_anos": 2,
       "tem_pos_graduacao": false,
       "tem_mestrado": false,
-      "tem_doutorado": false,
-      "contexto": "5+ anos de experiência geral em Power BI e SQL, com 3 anos específicos trabalhando com dados públicos, econômicos e sociais. Formação técnica em computação, sem pós-graduação."
+      "tem_doutorado": false
     }
   ]
 }
