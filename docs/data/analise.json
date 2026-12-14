@@ -1,11 +1,11 @@
 {
-  "gerado_em": "2026-12-13T03:58:17.356078",
+  "gerado_em": "2026-12-14T03:19:30.999014",
   "resumo": {
-    "total_editais": 48,
+    "total_editais": 45,
     "novos_hoje": 0,
-    "encerrados_hoje": 0,
+    "encerrados_hoje": 3,
     "por_tipo": {
-      "Consultoria Pessoa Física (PF)": 43,
+      "Consultoria Pessoa Física (PF)": 40,
       "Consultoria Pessoa Jurídica (PJ)": 5
     },
     "por_area": {
@@ -25,7 +25,6 @@
       "SEDUC-SP": 5,
       "SEDUC-RS": 4,
       "SECULT-SA": 3,
-      "INFRA S.A.": 3,
       "Open Society Foundation": 3,
       "MinC": 2,
       "CADE": 2,
@@ -44,9 +43,9 @@
     "valores": {
       "minimo": 18000.0,
       "maximo": 2778901.38,
-      "medio": 427851.7,
-      "mediano": 463373.08,
-      "quantidade_com_valor": 47
+      "medio": 447427.95,
+      "mediano": 600000.0,
+      "quantidade_com_valor": 44
     }
   },
   "perfis": [
@@ -91,7 +90,7 @@
       "idiomas": [
         "inglês"
       ],
-      "match_count": 27
+      "match_count": 24
     },
     {
       "nome": "economista",
@@ -118,7 +117,7 @@
       "idiomas": [
         "inglês"
       ],
-      "match_count": 34
+      "match_count": 32
     },
     {
       "nome": "pesquisador_computacao",
@@ -157,7 +156,7 @@
         "inglês",
         "espanhol"
       ],
-      "match_count": 37
+      "match_count": 34
     },
     {
       "nome": "analista_powerbi",
@@ -188,7 +187,7 @@
       "idiomas": [
         "inglês"
       ],
-      "match_count": 28
+      "match_count": 26
     }
   ],
   "editais": [
@@ -1614,615 +1613,6 @@
               "exigidos": [
                 "português",
                 "inglês"
-              ]
-            },
-            "valor": {
-              "edital": null,
-              "minimo_perfil": 35000,
-              "acima_minimo": false
-            }
-          }
-        }
-      },
-      "fonte": "pnud",
-      "url_externo": "https://parceiros.undp.org.br/opportunities",
-      "url_pdf": ""
-    },
-    {
-      "id": 1612,
-      "torid": 146511,
-      "titulo": "TR 2026-009 Elaboração de estudos técnicos especializados sobre sistemas de cobrança eletrônica de pedágio em fluxo livre (Free Flow), com foco na avaliação de sua implantação em pontes binacionais e demais infraestruturas de conexão internacional.",
-      "descricao": "Contratação de 1 (um) consultor, na modalidade produto, para elaboração de estudos técnicos especializados\r\nsobre sistemas de cobrança eletrônica de pedágio em fluxo livre (Free Flow), com foco na avaliação de sua\r\nimplantação em pontes binacionais e demais infraestruturas de conexão internacional. A consultoria deverá\r\nabranger a análise dos aspectos tecnológicos, operacionais, institucionais e econômico-financeiros desses\r\nsistemas, contemplando estudos de infraestrutura e operação rodoviária, caracterização e comparação de\r\ntecnologias de cobrança eletrônica, avaliação de alternativas de implantação, modelagem econômicofinanceira, análise quantitativa de demanda e arrecadação, identificação dos fatores associados à evasão e\r\ninadimplência, realização de testes de sensibilidade e avaliação dos riscos relacionados à operação do sistema,\r\nespecialmente em ambientes fronteiriços sujeitos à circulação de veículos nacionais e estrangeiros.\r\ncom experiência em:\r\n▪ Estudos de infraestrutura de transportes;\r\n▪ Sistemas de cobrança de pedágio;\r\n▪ Operação de infraestrutura rodoviária;\r\n▪ Modelagem de demanda e infraestrutura de transportes",
-      "tipo": "Consultoria Pessoa Física (PF)",
-      "areas_tematicas": [
-        "Infraestrutura / Transportes"
-      ],
-      "data_inicio": "2026-12-07",
-      "data_fim": "2026-12-13",
-      "local": "BRASÍLIA",
-      "orgao_parceiro": "INFRA S.A.",
-      "email_submissao": "processoseletivo.pnud@infrasa.gov.br",
-      "valor_estimado": "R$ 174.000,00",
-      "valor_estimado_num": 174000.0,
-      "status": "Aprovada",
-      "data_criacao": "2026-12-01",
-      "perfil_classificado": "engenheiro_dados",
-      "requisitos": {
-        "graduacao": [
-          "engenharia"
-        ],
-        "ferramentas": [
-          "excel"
-        ],
-        "idiomas": [
-          "português"
-        ],
-        "anos_experiencia": 5,
-        "mestrado": false,
-        "doutorado": false,
-        "pos_graduacao": [],
-        "certificacoes": [],
-        "valor_tor": 174000.0,
-        "obrigatorios": [],
-        "desejaveis": []
-      },
-      "matches": {
-        "engenheiro_dados": {
-          "score": 0.35,
-          "detalhes": {
-            "areas": {
-              "match": true,
-              "encontradas": []
-            },
-            "ferramentas": {
-              "match": [
-                "excel"
-              ],
-              "faltando": [],
-              "exigidas": [
-                "excel"
-              ]
-            },
-            "graduacao": {
-              "match": [
-                "engenharia"
-              ],
-              "exigidas": [
-                "engenharia"
-              ]
-            },
-            "idiomas": {
-              "match": [
-                "inglês"
-              ],
-              "exigidos": [
-                "português"
-              ]
-            },
-            "valor": {
-              "edital": null,
-              "minimo_perfil": 50000,
-              "acima_minimo": false
-            }
-          }
-        },
-        "economista": {
-          "score": 0.15,
-          "detalhes": {
-            "areas": {
-              "match": false,
-              "encontradas": []
-            },
-            "ferramentas": {
-              "match": [
-                "excel"
-              ],
-              "faltando": [],
-              "exigidas": [
-                "excel"
-              ]
-            },
-            "graduacao": {
-              "match": [],
-              "exigidas": [
-                "engenharia"
-              ]
-            },
-            "idiomas": {
-              "match": [
-                "inglês"
-              ],
-              "exigidos": [
-                "português"
-              ]
-            },
-            "valor": {
-              "edital": null,
-              "minimo_perfil": 30000,
-              "acima_minimo": false
-            }
-          }
-        },
-        "pesquisador_computacao": {
-          "score": 0.15,
-          "detalhes": {
-            "areas": {
-              "match": false,
-              "encontradas": []
-            },
-            "ferramentas": {
-              "match": [],
-              "faltando": [
-                "excel"
-              ],
-              "exigidas": [
-                "excel"
-              ]
-            },
-            "graduacao": {
-              "match": [],
-              "exigidas": [
-                "engenharia"
-              ]
-            },
-            "idiomas": {
-              "match": [
-                "inglês"
-              ],
-              "exigidos": [
-                "português"
-              ]
-            },
-            "valor": {
-              "edital": null,
-              "minimo_perfil": 40000,
-              "acima_minimo": false
-            }
-          }
-        },
-        "analista_powerbi": {
-          "score": 0.15,
-          "detalhes": {
-            "areas": {
-              "match": false,
-              "encontradas": []
-            },
-            "ferramentas": {
-              "match": [
-                "excel"
-              ],
-              "faltando": [],
-              "exigidas": [
-                "excel"
-              ]
-            },
-            "graduacao": {
-              "match": [],
-              "exigidas": [
-                "engenharia"
-              ]
-            },
-            "idiomas": {
-              "match": [
-                "inglês"
-              ],
-              "exigidos": [
-                "português"
-              ]
-            },
-            "valor": {
-              "edital": null,
-              "minimo_perfil": 35000,
-              "acima_minimo": false
-            }
-          }
-        }
-      },
-      "fonte": "pnud",
-      "url_externo": "https://parceiros.undp.org.br/opportunities",
-      "url_pdf": ""
-    },
-    {
-      "id": 1614,
-      "torid": 146512,
-      "titulo": "TR 2026-008 Elaborar estudo técnico preliminar de caracterização territorial, infraestrutura, acessibilidade, demanda potencial e alternativas de implantação de ligação binacional na região de Santíssima Trindade, entre Brasil e Bolívia, sem constituir estudo completo de viabilidade técnica, econômica e ambiental ou projeto de engenharia.",
-      "descricao": "Contratação de 1 (um) consultor(a) para elaborar estudo técnico preliminar de caracterização territorial,\r\ninfraestrutura, acessibilidade, demanda potencial e alternativas de implantação de ligação binacional na\r\nregião de Santíssima Trindade, entre Brasil e Bolívia, sem constituir estudo completo de viabilidade técnica,\r\neconômica e ambiental ou projeto de engenharia.\r\n",
-      "tipo": "Consultoria Pessoa Física (PF)",
-      "areas_tematicas": [
-        "Infraestrutura / Geografia"
-      ],
-      "data_inicio": "2026-12-07",
-      "data_fim": "2026-12-13",
-      "local": "BRASÍLIA",
-      "orgao_parceiro": "INFRA S.A.",
-      "email_submissao": "processoseletivo.pnud@infrasa.gov.br",
-      "valor_estimado": "R$ 136.200,00",
-      "valor_estimado_num": 136200.0,
-      "status": "Aprovada",
-      "data_criacao": "2026-12-01",
-      "perfil_classificado": "pesquisador_computacao",
-      "requisitos": {
-        "graduacao": [
-          "geografia",
-          "engenharia"
-        ],
-        "ferramentas": [
-          "qgis",
-          "excel"
-        ],
-        "idiomas": [
-          "português"
-        ],
-        "anos_experiencia": 5,
-        "mestrado": false,
-        "doutorado": false,
-        "pos_graduacao": [],
-        "certificacoes": [],
-        "valor_tor": 136200.0,
-        "obrigatorios": [],
-        "desejaveis": []
-      },
-      "matches": {
-        "engenheiro_dados": {
-          "score": 0.25,
-          "detalhes": {
-            "areas": {
-              "match": true,
-              "encontradas": []
-            },
-            "ferramentas": {
-              "match": [
-                "excel"
-              ],
-              "faltando": [
-                "qgis"
-              ],
-              "exigidas": [
-                "qgis",
-                "excel"
-              ]
-            },
-            "graduacao": {
-              "match": [
-                "engenharia"
-              ],
-              "exigidas": [
-                "geografia",
-                "engenharia"
-              ]
-            },
-            "idiomas": {
-              "match": [
-                "inglês"
-              ],
-              "exigidos": [
-                "português"
-              ]
-            },
-            "valor": {
-              "edital": null,
-              "minimo_perfil": 50000,
-              "acima_minimo": false
-            }
-          }
-        },
-        "economista": {
-          "score": 0.1,
-          "detalhes": {
-            "areas": {
-              "match": false,
-              "encontradas": []
-            },
-            "ferramentas": {
-              "match": [
-                "excel"
-              ],
-              "faltando": [
-                "qgis"
-              ],
-              "exigidas": [
-                "qgis",
-                "excel"
-              ]
-            },
-            "graduacao": {
-              "match": [],
-              "exigidas": [
-                "geografia",
-                "engenharia"
-              ]
-            },
-            "idiomas": {
-              "match": [
-                "inglês"
-              ],
-              "exigidos": [
-                "português"
-              ]
-            },
-            "valor": {
-              "edital": null,
-              "minimo_perfil": 30000,
-              "acima_minimo": false
-            }
-          }
-        },
-        "pesquisador_computacao": {
-          "score": 0.35,
-          "detalhes": {
-            "areas": {
-              "match": true,
-              "encontradas": []
-            },
-            "ferramentas": {
-              "match": [
-                "qgis"
-              ],
-              "faltando": [],
-              "exigidas": [
-                "qgis",
-                "excel"
-              ]
-            },
-            "graduacao": {
-              "match": [
-                "geografia"
-              ],
-              "exigidas": [
-                "geografia",
-                "engenharia"
-              ]
-            },
-            "idiomas": {
-              "match": [
-                "inglês"
-              ],
-              "exigidos": [
-                "português"
-              ]
-            },
-            "valor": {
-              "edital": null,
-              "minimo_perfil": 40000,
-              "acima_minimo": false
-            }
-          }
-        },
-        "analista_powerbi": {
-          "score": 0.1,
-          "detalhes": {
-            "areas": {
-              "match": false,
-              "encontradas": []
-            },
-            "ferramentas": {
-              "match": [
-                "excel"
-              ],
-              "faltando": [
-                "qgis"
-              ],
-              "exigidas": [
-                "qgis",
-                "excel"
-              ]
-            },
-            "graduacao": {
-              "match": [],
-              "exigidas": [
-                "geografia",
-                "engenharia"
-              ]
-            },
-            "idiomas": {
-              "match": [
-                "inglês"
-              ],
-              "exigidos": [
-                "português"
-              ]
-            },
-            "valor": {
-              "edital": null,
-              "minimo_perfil": 35000,
-              "acima_minimo": false
-            }
-          }
-        }
-      },
-      "fonte": "pnud",
-      "url_externo": "https://parceiros.undp.org.br/opportunities",
-      "url_pdf": ""
-    },
-    {
-      "id": 1615,
-      "torid": 146514,
-      "titulo": "TR 2026-010 Desenvolver metodologias, instrumentos analíticos e modelos de cálculo aplicáveis à identificação, mensuração e avaliação de eventos com potencial de afetar o equilíbrio econômico-financeiro de concessões de infraestrutura de transportes, com ênfase em travessias e pontes binacionais concedidas ou em vias de concessão estudadas pela INFRA S.A. A consultoria deverá produzir referências técnicas replicáveis, análises de cenários, modelos editáveis e diretrizes metodológicas para subsidiar decisões institucionais, sem substituir procedimentos formais de revisão contratual ou decisões das autoridades competentes.",
-      "descricao": "Consultor(a), na modalidade produto, com experiência em concessões de infraestrutura de transportes,\r\nmodelagem econômico-financeira, análise de investimentos e custos operacionais, análises financeiras,\r\navaliação de riscos e metodologias de reequilíbrio econômico-financeiro.para desenvolver metodologias, instrumentos\r\nanalíticos e modelos de cálculo aplicáveis à identificação, mensuração e avaliação de eventos com potencial\r\nde afetar o equilíbrio econômico-financeiro de concessões de infraestrutura de transportes, com ênfase em\r\ntravessias e pontes binacionais concedidas ou em vias de concessão estudadas pela INFRA S.A. A consultoria\r\ndeverá produzir referências técnicas replicáveis, análises de cenários, modelos editáveis e diretrizes\r\nmetodológicas para subsidiar decisões institucionais, sem substituir procedimentos formais de revisão\r\ncontratual ou decisões das autoridades competentes\r\n",
-      "tipo": "Consultoria Pessoa Física (PF)",
-      "areas_tematicas": [
-        "Infraestrutura / Economia"
-      ],
-      "data_inicio": "2026-12-07",
-      "data_fim": "2026-12-13",
-      "local": "BRASÍLIA",
-      "orgao_parceiro": "INFRA S.A.",
-      "email_submissao": "processoseletivo.pnud@infrasa.gov.br",
-      "valor_estimado": "R$ 112.000,00",
-      "valor_estimado_num": 112000.0,
-      "status": "Aprovada",
-      "data_criacao": "2026-12-01",
-      "perfil_classificado": "economista",
-      "requisitos": {
-        "graduacao": [
-          "economia",
-          "engenharia"
-        ],
-        "ferramentas": [
-          "excel"
-        ],
-        "idiomas": [
-          "português"
-        ],
-        "anos_experiencia": 5,
-        "mestrado": true,
-        "doutorado": false,
-        "pos_graduacao": [],
-        "certificacoes": [],
-        "valor_tor": 112000.0,
-        "obrigatorios": [],
-        "desejaveis": []
-      },
-      "matches": {
-        "engenheiro_dados": {
-          "score": 0.2,
-          "detalhes": {
-            "areas": {
-              "match": true,
-              "encontradas": []
-            },
-            "ferramentas": {
-              "match": [
-                "excel"
-              ],
-              "faltando": [],
-              "exigidas": [
-                "excel"
-              ]
-            },
-            "graduacao": {
-              "match": [
-                "engenharia"
-              ],
-              "exigidas": [
-                "economia",
-                "engenharia"
-              ]
-            },
-            "idiomas": {
-              "match": [
-                "inglês"
-              ],
-              "exigidos": [
-                "português"
-              ]
-            },
-            "valor": {
-              "edital": null,
-              "minimo_perfil": 50000,
-              "acima_minimo": false
-            }
-          }
-        },
-        "economista": {
-          "score": 0.4,
-          "detalhes": {
-            "areas": {
-              "match": true,
-              "encontradas": []
-            },
-            "ferramentas": {
-              "match": [
-                "excel"
-              ],
-              "faltando": [],
-              "exigidas": [
-                "excel"
-              ]
-            },
-            "graduacao": {
-              "match": [
-                "economia"
-              ],
-              "exigidas": [
-                "economia",
-                "engenharia"
-              ]
-            },
-            "idiomas": {
-              "match": [
-                "inglês"
-              ],
-              "exigidos": [
-                "português"
-              ]
-            },
-            "valor": {
-              "edital": null,
-              "minimo_perfil": 30000,
-              "acima_minimo": false
-            }
-          }
-        },
-        "pesquisador_computacao": {
-          "score": 0.2,
-          "detalhes": {
-            "areas": {
-              "match": true,
-              "encontradas": []
-            },
-            "ferramentas": {
-              "match": [],
-              "faltando": [
-                "excel"
-              ],
-              "exigidas": [
-                "excel"
-              ]
-            },
-            "graduacao": {
-              "match": [
-                "economia"
-              ],
-              "exigidas": [
-                "economia",
-                "engenharia"
-              ]
-            },
-            "idiomas": {
-              "match": [
-                "inglês"
-              ],
-              "exigidos": [
-                "português"
-              ]
-            },
-            "valor": {
-              "edital": null,
-              "minimo_perfil": 40000,
-              "acima_minimo": false
-            }
-          }
-        },
-        "analista_powerbi": {
-          "score": 0.15,
-          "detalhes": {
-            "areas": {
-              "match": false,
-              "encontradas": []
-            },
-            "ferramentas": {
-              "match": [
-                "excel"
-              ],
-              "faltando": [],
-              "exigidas": [
-                "excel"
-              ]
-            },
-            "graduacao": {
-              "match": [],
-              "exigidas": [
-                "economia",
-                "engenharia"
-              ]
-            },
-            "idiomas": {
-              "match": [
-                "inglês"
-              ],
-              "exigidos": [
-                "português"
               ]
             },
             "valor": {
@@ -14523,7 +13913,7 @@
           }
         }
       },
-      "ativo": true,
+      "ativo": false,
       "perfil_classificado": "engenheiro_dados"
     },
     {
@@ -14830,7 +14220,7 @@
           }
         }
       },
-      "ativo": true,
+      "ativo": false,
       "perfil_classificado": "pesquisador_computacao"
     },
     {
@@ -15127,7 +14517,7 @@
           }
         }
       },
-      "ativo": true,
+      "ativo": false,
       "perfil_classificado": "engenheiro_dados"
     },
     {
