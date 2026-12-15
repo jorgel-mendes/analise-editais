@@ -13879,5 +13879,335 @@
     "descricao": "Contratação de 01 (uma) Consultor(a) Especialista em Gestão Operacional de Equipamentos Culturais, para diagnóstico, elaboração e proposição de instrumentos técnicos de planejamento, organização e aprimoramento dos procedimentos operacionais dos equipamentos que integram o Complexo Cultural de Salvador, sob gestão da OEI. a. Objetivo geral da contratação: Contratar consultoria técnica especializada em Gestão Operacional para desenvolver e propor instrumentos técnicos de planejamento, organização, prevenção de riscos e aprimoramento dos procedimentos operacionais dos equipamentos que integram o Complexo Cultural de Salvador, sob gestão da OEI, contribuindo para a qualificação da gestão dos espaços, a segurança de usuários e trabalhadores, a preservação da infraestrutura e a continuidade dos serviços e atividades culturais.",
     "local": "Salvador - BA",
     "data_fim": "2026-12-14"
+  },
+  {
+    "torid": "unesco:b9890564-d6fe-481c-4169-08df546b3109",
+    "graduacao": [
+      "economia",
+      "administração",
+      "estatística",
+      "geografia",
+      "direito",
+      "sociologia",
+      "políticas públicas",
+      "comunicação",
+      "ciência política"
+    ],
+    "pos_graduacao": [
+      "mba"
+    ],
+    "mestrado": true,
+    "doutorado": false,
+    "anos_experiencia": 10,
+    "ferramentas": [
+      "r",
+      "excel",
+      "sic",
+      "stata",
+      "spss",
+      "sas"
+    ],
+    "idiomas": [],
+    "certificacoes": [],
+    "valor": null,
+    "area_principal": "",
+    "requisitos_obrigatorios": [],
+    "requisitos_desejaveis": [],
+    "titulo": "914BRZ1155 - EDITAL Nº 69/2026 - 2 vagas - Consultor Individual",
+    "descricao": "Contratação de consultorias especializadas para apoiar a coleta, o tratamento, a sistematização e a disponibilização de dados relativos aos Programas Partiu IF e Rede Nacional de Cursinhos Populares (",
+    "local": "",
+    "data_fim": "2026-12-20"
+  },
+  {
+    "torid": "unesco:73be699c-c2d2-4c7c-4165-08df546b3109",
+    "graduacao": [
+      "administração",
+      "direito",
+      "políticas públicas",
+      "comunicação"
+    ],
+    "pos_graduacao": [
+      "mba"
+    ],
+    "mestrado": true,
+    "doutorado": true,
+    "anos_experiencia": 3,
+    "ferramentas": [
+      "r",
+      "excel",
+      "stata",
+      "sas",
+      "git"
+    ],
+    "idiomas": [],
+    "certificacoes": [],
+    "valor": "218,00",
+    "area_principal": "",
+    "requisitos_obrigatorios": [],
+    "requisitos_desejaveis": [],
+    "titulo": "914BRZ3061 - EDITAL Nº 21/2026 - 01 VAGA - CONSULTOR INDIVIDUAL",
+    "descricao": "Graduação de nível superior completa em qualquer área do conhecimento, desde que o curso seja devidamente reconhecido pelo Ministério da Educação (MEC).",
+    "local": "",
+    "data_fim": "2026-12-15"
+  },
+  {
+    "torid": "unesco:faa6942b-1040-4c69-10de-08df4fc92538",
+    "graduacao": [
+      "administração",
+      "direito",
+      "políticas públicas",
+      "comunicação"
+    ],
+    "pos_graduacao": [
+      "pós-graduação"
+    ],
+    "mestrado": true,
+    "doutorado": true,
+    "anos_experiencia": 3,
+    "ferramentas": [
+      "r",
+      "excel",
+      "sic",
+      "sas",
+      "git"
+    ],
+    "idiomas": [],
+    "certificacoes": [],
+    "valor": null,
+    "area_principal": "",
+    "requisitos_obrigatorios": [],
+    "requisitos_desejaveis": [],
+    "titulo": "914BRZ1155 - EDITAL Nº 66/2026 - 1 vaga - Consultor Individual",
+    "descricao": "Contratação de consultoria técnica especializada para subsidiar a Diretoria de Educação do Campo e Educação Ambiental – Dipecea na elaboração de estudos analíticos e subsídios técnico-metodológicos vo",
+    "local": "",
+    "data_fim": "2026-12-20"
+  },
+  {
+    "torid": "unesco:5f1e84f7-64f8-4c10-b6de-08df520ab525",
+    "graduacao": [
+      "administração",
+      "políticas públicas",
+      "comunicação"
+    ],
+    "pos_graduacao": [
+      "pós-graduação",
+      "lato sensu"
+    ],
+    "mestrado": true,
+    "doutorado": true,
+    "anos_experiencia": 7,
+    "ferramentas": [
+      "r",
+      "excel",
+      "sic",
+      "sas",
+      "git"
+    ],
+    "idiomas": [],
+    "certificacoes": [],
+    "valor": null,
+    "area_principal": "",
+    "requisitos_obrigatorios": [
+      "e desejáveis, conforme",
+      "exigido no item “requisitos mínimos de qualificação”.",
+      "7.3.6 a experiência profissional poderá ser comprovada, também, por meio de declaração devidamente",
+      "assinada por profissional competente da empresa onde prestou o serviço ou por meio de apresentação",
+      "de contrato de trabalho;",
+      "7.3.7 deverão ser apresentados, na mesma oportunidade, documentos pessoais (cópia simples ou",
+      "original do cpf, rg, comprovante de residência e dados bancários), bem como outros documentos que",
+      "possam vir a ser solicitados pela comissão;",
+      "7.3.8 caso não haja a apresentação da documentação no prazo estipulado, o candidato será",
+      "considerado desistente e o candidato subsequente poderá ser convocado;"
+    ],
+    "requisitos_desejaveis": [],
+    "titulo": "914BRZ1164- EDITAL 05/2026- 02 vagas - Consultor Individual ",
+    "descricao": "Consultoria técnica especializada em design gráfico editorial, editoração e diagramação para preparação de publicações institucionais sobre o Programa FNDE Chegando Junto e o Pacto Nacional pela Retom",
+    "local": "",
+    "data_fim": "2026-12-18"
+  },
+  {
+    "torid": "unesco:c2e7897a-1b53-435b-b6df-08df520ab525",
+    "graduacao": [
+      "administração",
+      "direito",
+      "física",
+      "gestão pública",
+      "políticas públicas",
+      "comunicação"
+    ],
+    "pos_graduacao": [
+      "pós-graduação",
+      "lato sensu"
+    ],
+    "mestrado": true,
+    "doutorado": true,
+    "anos_experiencia": 8,
+    "ferramentas": [
+      "r",
+      "excel",
+      "sic",
+      "sas"
+    ],
+    "idiomas": [],
+    "certificacoes": [],
+    "valor": "638.542.780,35",
+    "area_principal": "",
+    "requisitos_obrigatorios": [
+      "e desejáveis, conforme",
+      "exigido no item “requisitos mínimos de qualificação”.",
+      "7.3.6 a experiência profissional poderá ser comprovada, também, por meio de declaração",
+      "devidamente assinada por profissional competente da empresa onde prestou o serviço ou por meio",
+      "de apresentação de contrato de trabalho;",
+      "7.3.7 deverão ser apresentados, na mesma oportunidade, documentos pessoais (cópia simples ou",
+      "original do cpf, rg, comprovante de residência e dados bancários), bem como outros documentos",
+      "que possam vir a ser solicitados pela comissão;",
+      "7.3.8 caso não haja a apresentação da documentação no prazo estipulado, o candidato será",
+      "considerado desistente e o candidato subsequente poderá ser convocado;"
+    ],
+    "requisitos_desejaveis": [],
+    "titulo": "914BRZ1164 - EDITAL 06/2026 - 05 vagas - Consultor Individual ",
+    "descricao": "Contratação de cinco consultores individuais para estudos técnicos de avaliação das entregas e resultados de 2023 a 2026, por unidade federativa, nos âmbitos do PAR, do Pacto Nacional pela Retomada de",
+    "local": "",
+    "data_fim": "2026-12-18"
+  },
+  {
+    "torid": "unesco:12dc8dac-97a1-4129-e0c4-08df5072fc1d",
+    "graduacao": [
+      "economia",
+      "administração",
+      "direito",
+      "políticas públicas",
+      "comunicação"
+    ],
+    "pos_graduacao": [
+      "especialização",
+      "lato sensu"
+    ],
+    "mestrado": true,
+    "doutorado": true,
+    "anos_experiencia": 11,
+    "ferramentas": [
+      "r",
+      "excel",
+      "sei",
+      "sic",
+      "sas"
+    ],
+    "idiomas": [],
+    "certificacoes": [],
+    "valor": null,
+    "area_principal": "",
+    "requisitos_obrigatorios": [],
+    "requisitos_desejaveis": [],
+    "titulo": "914BRZ1155 - EDITAL Nº 67/2026 - 1 vaga - Consultor Individual",
+    "descricao": "Consultoria especializada para desenvolvimento de estratégias de difusão e incorporação do parâmetro de escolas sustentáveis e resilientes nas redes de educação, com ênfase no currículo, participação ",
+    "local": "",
+    "data_fim": "2026-12-19"
+  },
+  {
+    "torid": "unesco:2f07dbd9-2f58-4100-b6dd-08df520ab525",
+    "graduacao": [
+      "administração",
+      "direito",
+      "políticas públicas",
+      "comunicação",
+      "relações internacionais"
+    ],
+    "pos_graduacao": [
+      "pós-graduação",
+      "lato sensu"
+    ],
+    "mestrado": true,
+    "doutorado": true,
+    "anos_experiencia": 14,
+    "ferramentas": [
+      "r",
+      "stata",
+      "sas"
+    ],
+    "idiomas": [],
+    "certificacoes": [],
+    "valor": null,
+    "area_principal": "",
+    "requisitos_obrigatorios": [],
+    "requisitos_desejaveis": [],
+    "titulo": "570BRZ3012 - Edital 04/2026 - Consultor individual",
+    "descricao": "Profissional na área de mobilização empresarial, gestão de redes e enfrentamento das violências contra mulheres e meninas",
+    "local": "",
+    "data_fim": "2026-12-17"
+  },
+  {
+    "torid": "unesco:964f6d50-b985-4ea1-ba5a-08df552998a4",
+    "graduacao": [
+      "administração",
+      "direito",
+      "ciências sociais",
+      "arquitetura",
+      "políticas públicas",
+      "comunicação",
+      "relações internacionais"
+    ],
+    "pos_graduacao": [
+      "pós-graduação",
+      "lato sensu"
+    ],
+    "mestrado": true,
+    "doutorado": true,
+    "anos_experiencia": 11,
+    "ferramentas": [
+      "r",
+      "sas"
+    ],
+    "idiomas": [
+      "Inglês"
+    ],
+    "certificacoes": [],
+    "valor": null,
+    "area_principal": "",
+    "requisitos_obrigatorios": [],
+    "requisitos_desejaveis": [],
+    "titulo": "570BRZ3012 - Edital 05/2026 - Consultor individual",
+    "descricao": "Profissional da área de Administração, Ciências Sociais Aplicadas, Relações Internacionais, Comunicação, Políticas Públicas",
+    "local": "",
+    "data_fim": "2026-12-19"
+  },
+  {
+    "torid": "unesco:94312538-fc35-4f77-ba5b-08df552998a4",
+    "graduacao": [
+      "administração",
+      "estatística",
+      "direito",
+      "ciências sociais",
+      "sociologia",
+      "antropologia",
+      "gestão pública",
+      "comunicação"
+    ],
+    "pos_graduacao": [
+      "pós-graduação",
+      "mba"
+    ],
+    "mestrado": true,
+    "doutorado": true,
+    "anos_experiencia": null,
+    "ferramentas": [
+      "r",
+      "excel",
+      "word",
+      "sei",
+      "sic",
+      "stata",
+      "sas"
+    ],
+    "idiomas": [],
+    "certificacoes": [],
+    "valor": null,
+    "area_principal": "",
+    "requisitos_obrigatorios": [],
+    "requisitos_desejaveis": [],
+    "titulo": "Projeto 914BRZ3051 - EDITAL 28/2026 (REPUBLICAÇÃO)",
+    "descricao": "Especialista em realizar estudo e avaliação dos resultados e impactos do Serviço de Convivência e Fortalecimento de Vínculos (SCFV).",
+    "local": "",
+    "data_fim": "2026-12-15"
   }
 ]
