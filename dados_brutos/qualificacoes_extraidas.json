@@ -14209,5 +14209,180 @@
     "descricao": "Especialista em realizar estudo e avaliação dos resultados e impactos do Serviço de Convivência e Fortalecimento de Vínculos (SCFV).",
     "local": "",
     "data_fim": "2026-12-15"
+  },
+  {
+    "torid": "unesco:a60f3852-0890-4b2f-0481-08df59e33ed6",
+    "graduacao": [
+      "engenharia",
+      "administração",
+      "ciências sociais",
+      "antropologia",
+      "história",
+      "arquitetura",
+      "comunicação"
+    ],
+    "pos_graduacao": [
+      "especialização"
+    ],
+    "mestrado": true,
+    "doutorado": true,
+    "anos_experiencia": 10,
+    "ferramentas": [
+      "r",
+      "excel",
+      "sas"
+    ],
+    "idiomas": [],
+    "certificacoes": [],
+    "valor": null,
+    "area_principal": "",
+    "requisitos_obrigatorios": [],
+    "requisitos_desejaveis": [],
+    "titulo": "914BRZ4028 – Museografia do Museu Nacional do Rio de Janeiro  - Edital 01/2026",
+    "descricao": "Consultor Individual",
+    "local": "",
+    "data_fim": "2026-12-19"
+  },
+  {
+    "torid": "unesco:e89eab26-2900-4256-b6dc-08df520ab525",
+    "graduacao": [
+      "administração",
+      "direito",
+      "física",
+      "políticas públicas",
+      "comunicação"
+    ],
+    "pos_graduacao": [
+      "pós-graduação",
+      "especialização",
+      "lato sensu"
+    ],
+    "mestrado": true,
+    "doutorado": true,
+    "anos_experiencia": 3,
+    "ferramentas": [
+      "r",
+      "excel",
+      "sic",
+      "sas",
+      "git"
+    ],
+    "idiomas": [],
+    "certificacoes": [],
+    "valor": null,
+    "area_principal": "",
+    "requisitos_obrigatorios": [],
+    "requisitos_desejaveis": [],
+    "titulo": "914BRZ1160 - Edital 35/2026 - 01 vaga - Consultor Individual",
+    "descricao": "Consultoria técnica para elaboração de materiais didáticos inéditos de Redação e Leitura (6º ao 9º ano do Ensino Fundamental) no âmbito do Projeto VOAR.",
+    "local": "",
+    "data_fim": "2026-12-20"
+  },
+  {
+    "torid": "unesco:00f3e8e8-8071-4bb0-4168-08df546b3109",
+    "graduacao": [
+      "economia",
+      "administração",
+      "estatística",
+      "direito",
+      "arquitetura",
+      "ciência de dados",
+      "física",
+      "gestão pública",
+      "políticas públicas",
+      "comunicação"
+    ],
+    "pos_graduacao": [],
+    "mestrado": true,
+    "doutorado": true,
+    "anos_experiencia": 6,
+    "ferramentas": [
+      "power bi",
+      "r",
+      "sql",
+      "excel",
+      "word",
+      "sic",
+      "sas",
+      "git"
+    ],
+    "idiomas": [],
+    "certificacoes": [],
+    "valor": null,
+    "area_principal": "",
+    "requisitos_obrigatorios": [],
+    "requisitos_desejaveis": [],
+    "titulo": "914BRZ1155 - EDITAL Nº 70/2026 - 2 vagas - Consultor Individual",
+    "descricao": "Contratação de consultoria especializada para desenvolver produtos técnicos destinados ao fortalecimento da capacidade institucional do Ministério da Educação (MEC) em análise de dados, produção de in",
+    "local": "",
+    "data_fim": "2026-12-21"
+  },
+  {
+    "torid": "unesco:134987e8-11d9-4c20-3736-08df55f78024",
+    "graduacao": [
+      "economia",
+      "administração",
+      "direito",
+      "políticas públicas",
+      "comunicação"
+    ],
+    "pos_graduacao": [
+      "pós-graduação",
+      "lato sensu"
+    ],
+    "mestrado": false,
+    "doutorado": false,
+    "anos_experiencia": 4,
+    "ferramentas": [
+      "r",
+      "excel",
+      "sas"
+    ],
+    "idiomas": [],
+    "certificacoes": [],
+    "valor": null,
+    "area_principal": "",
+    "requisitos_obrigatorios": [],
+    "requisitos_desejaveis": [],
+    "titulo": "914BRZ1163 - Publicação -  Edital 71/2026 - 01 Vaga - Consultor Individual",
+    "descricao": "Consultoria especializada em monitoramento de resultados ",
+    "local": "",
+    "data_fim": "2026-12-21"
+  },
+  {
+    "torid": "oei:contratacao-de-consultor-na-modalidade-produto-projeto-minc-cv-2026-tr13521",
+    "graduacao": [
+      "economia",
+      "direito",
+      "física",
+      "políticas públicas",
+      "comunicação"
+    ],
+    "pos_graduacao": [],
+    "mestrado": false,
+    "doutorado": false,
+    "anos_experiencia": null,
+    "ferramentas": [
+      "r",
+      "excel",
+      "sic",
+      "sas",
+      "git"
+    ],
+    "idiomas": [
+      "Espanhol"
+    ],
+    "certificacoes": [],
+    "valor": null,
+    "area_principal": "",
+    "requisitos_obrigatorios": [
+      "previsto neste termo de referência. descrições genéricas ou incompletas poderão ensejar não",
+      "pontuação, com possível eliminação do candidato."
+    ],
+    "requisitos_desejaveis": [],
+    "titulo": "Contratação de consultor na Modalidade PRODUTO PROJETO MINC-CV-2026 – TR13521",
+    "descricao": "Contratar profissional especialista para apoiar tecnicamente a gestão de projetos e iniciativas no âmbito do Programa de Cooperação entre a OEI e o Ministério da Cultura, por meio da realização de levantamentos e estudos sobre práticas, experiências e referenciais de gestão de iniciativas culturais e educacionais, com vistas à proposição de referencial que oriente estados e municípios na implementação integrada de políticas culturais e educacionais.",
+    "local": "Brasília - DF",
+    "data_fim": "2026-12-20"
   }
 ]
