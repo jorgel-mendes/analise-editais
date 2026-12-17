@@ -14384,5 +14384,35 @@
     "descricao": "Contratar profissional especialista para apoiar tecnicamente a gestão de projetos e iniciativas no âmbito do Programa de Cooperação entre a OEI e o Ministério da Cultura, por meio da realização de levantamentos e estudos sobre práticas, experiências e referenciais de gestão de iniciativas culturais e educacionais, com vistas à proposição de referencial que oriente estados e municípios na implementação integrada de políticas culturais e educacionais.",
     "local": "Brasília - DF",
     "data_fim": "2026-12-20"
+  },
+  {
+    "torid": "unesco:86f7ffdf-8f24-42b7-416a-08df546b3109",
+    "graduacao": [
+      "administração",
+      "direito",
+      "gestão pública",
+      "políticas públicas",
+      "comunicação"
+    ],
+    "pos_graduacao": [],
+    "mestrado": false,
+    "doutorado": true,
+    "anos_experiencia": 7,
+    "ferramentas": [
+      "r",
+      "excel",
+      "sic",
+      "sas"
+    ],
+    "idiomas": [],
+    "certificacoes": [],
+    "valor": null,
+    "area_principal": "",
+    "requisitos_obrigatorios": [],
+    "requisitos_desejaveis": [],
+    "titulo": "914BRZ1155 - EDITAL Nº 68/2026 - 1 vaga - Consultor Individual",
+    "descricao": "Consultoria especializada para realizar estudos e análises voltados ao fortalecimento das políticas de Educação das Relações Étnico-Raciais, Educação Escolar Indígena e de Educação Escolar Quilombola ",
+    "local": "",
+    "data_fim": "2026-12-22"
   }
 ]
