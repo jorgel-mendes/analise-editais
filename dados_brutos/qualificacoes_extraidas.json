@@ -14414,5 +14414,40 @@
     "descricao": "Consultoria especializada para realizar estudos e análises voltados ao fortalecimento das políticas de Educação das Relações Étnico-Raciais, Educação Escolar Indígena e de Educação Escolar Quilombola ",
     "local": "",
     "data_fim": "2026-12-22"
+  },
+  {
+    "torid": "unesco:d94bc0a4-038b-4199-e77e-08df5a951225",
+    "graduacao": [
+      "administração",
+      "direito",
+      "ciências sociais",
+      "políticas públicas",
+      "comunicação"
+    ],
+    "pos_graduacao": [
+      "pós-graduação"
+    ],
+    "mestrado": true,
+    "doutorado": true,
+    "anos_experiencia": 5,
+    "ferramentas": [
+      "teams",
+      "r",
+      "excel",
+      "powerpoint",
+      "word",
+      "sic",
+      "sas"
+    ],
+    "idiomas": [],
+    "certificacoes": [],
+    "valor": null,
+    "area_principal": "",
+    "requisitos_obrigatorios": [],
+    "requisitos_desejaveis": [],
+    "titulo": "914BRZ1156– Edital 10/2026 – Consultor individual ",
+    "descricao": "Consultoria para subsidiar o planejamento, desenvolvimento, acompanhamento, monitoramento e avaliação de formação de membros de conselhos e fóruns de educação.",
+    "local": "",
+    "data_fim": "2026-12-22"
   }
 ]

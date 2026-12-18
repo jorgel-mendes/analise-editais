@@ -1,52 +1,40 @@
 {
   "perfis": [
     {
-      "nome": "engenheiro_dados",
-      "descricao": "Engenheiro de Dados (Eng. Química + Ciência da Computação), 5 anos em pipelines ETL, Spark/Databricks/Azure e web scraping",
+      "nome": "analista_powerbi",
+      "descricao": "Analista de BI (Engenharia da Computação + Técnico em Computação), 5+ anos em Power BI/SQL, 3 anos com dados públicos, econômicos e sociais",
       "graduacoes": [
-        "engenharia química",
+        "engenharia da computação",
         "ciência da computação",
-        "engenharia",
-        "engenharia de software",
-        "sistemas de informação"
+        "sistemas de informação",
+        "análise e desenvolvimento de sistemas",
+        "técnico em informática",
+        "técnico em computação"
       ],
       "ferramentas": [
-        "python",
+        "power bi",
         "sql",
-        "r",
-        "estatística",
-        "pyspark",
-        "databricks",
-        "azure data factory",
-        "airflow",
-        "azure",
-        "aws",
-        "gcp",
-        "shell script",
-        "linux",
-        "informatica powercenter",
-        "oracle",
-        "selenium",
-        "scrapy",
-        "beautiful soup",
-        "git",
-        "docker"
+        "excel",
+        "dax",
+        "power query",
+        "power automate",
+        "python"
       ],
       "areas_interesse": [
         "Tecnologia da Informação / Dados",
+        "Economia / Finanças Públicas",
         "Estatística / Pesquisa / Metodologia",
-        "Meio Ambiente / Clima / Geografia",
         "Gestão / Administração Pública"
       ],
       "idiomas": [
         "inglês"
       ],
-      "valor_minimo": 50000,
+      "valor_minimo": 35000,
       "experiencia_anos": 5,
       "tem_pos_graduacao": false,
       "tem_mestrado": false,
       "tem_doutorado": false,
-      "contexto": "Engenheiro de Dados com +50 pipelines de ETL/web scraping (Python, PySpark, Databricks, Azure Data Factory) em manufatura, setor público e telecom, além de projeto envolvendo privacidade diferencial (PySyft) com IBGE/PNUD. Cursos complementares em Python, R e estatística básica. Mestrado (Software Engineering) e especialização (Indústria 4.0) em andamento — ainda não concluídos, por isso continuam como gap."
+      "contexto": "5+ anos de experiência geral em Power BI e SQL, com 3 anos específicos trabalhando com dados públicos, econômicos e sociais. Formação técnica em computação, sem pós-graduação."
     },
     {
       "nome": "economista",
@@ -119,40 +107,52 @@
       "valor_minimo": 40000
     },
     {
-      "nome": "analista_powerbi",
-      "descricao": "Analista de BI (Engenharia da Computação + Técnico em Computação), 5+ anos em Power BI/SQL, 3 anos com dados públicos, econômicos e sociais",
+      "nome": "engenheiro_dados",
+      "descricao": "Engenheiro de Dados (Eng. Química + Ciência da Computação), 5 anos em pipelines ETL, Spark/Databricks/Azure e web scraping",
       "graduacoes": [
-        "engenharia da computação",
+        "engenharia química",
         "ciência da computação",
-        "sistemas de informação",
-        "análise e desenvolvimento de sistemas",
-        "técnico em informática",
-        "técnico em computação"
+        "engenharia",
+        "engenharia de software",
+        "sistemas de informação"
       ],
       "ferramentas": [
-        "power bi",
+        "python",
         "sql",
-        "excel",
-        "dax",
-        "power query",
-        "power automate",
-        "python"
+        "r",
+        "estatística",
+        "pyspark",
+        "databricks",
+        "azure data factory",
+        "airflow",
+        "azure",
+        "aws",
+        "gcp",
+        "shell script",
+        "linux",
+        "informatica powercenter",
+        "oracle",
+        "selenium",
+        "scrapy",
+        "beautiful soup",
+        "git",
+        "docker"
       ],
       "areas_interesse": [
         "Tecnologia da Informação / Dados",
-        "Economia / Finanças Públicas",
         "Estatística / Pesquisa / Metodologia",
+        "Meio Ambiente / Clima / Geografia",
         "Gestão / Administração Pública"
       ],
       "idiomas": [
         "inglês"
       ],
-      "valor_minimo": 35000,
+      "valor_minimo": 50000,
       "experiencia_anos": 5,
       "tem_pos_graduacao": false,
       "tem_mestrado": false,
       "tem_doutorado": false,
-      "contexto": "5+ anos de experiência geral em Power BI e SQL, com 3 anos específicos trabalhando com dados públicos, econômicos e sociais. Formação técnica em computação, sem pós-graduação."
+      "contexto": "Engenheiro de Dados com +50 pipelines de ETL/web scraping (Python, PySpark, Databricks, Azure Data Factory) em manufatura, setor público e telecom, além de projeto envolvendo privacidade diferencial (PySyft) com IBGE/PNUD. Cursos complementares em Python, R e estatística básica. Mestrado (Software Engineering) e especialização (Indústria 4.0) em andamento — ainda não concluídos, por isso continuam como gap."
     }
   ]
 }
