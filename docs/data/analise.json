@@ -1,24 +1,24 @@
 {
-  "gerado_em": "2026-12-18T17:32:21.472904",
+  "gerado_em": "2026-12-19T16:33:45.724380",
   "resumo": {
-    "total_editais": 53,
-    "novos_hoje": 1,
-    "encerrados_hoje": 2,
+    "total_editais": 50,
+    "novos_hoje": 0,
+    "encerrados_hoje": 3,
     "por_tipo": {
-      "Consultoria Pessoa Física (PF)": 48,
+      "Consultoria Pessoa Física (PF)": 45,
       "Licitação (PJ)": 5
     },
     "por_area": {
       "Gestão / Administração Pública": 32,
-      "Educação": 20,
+      "Educação": 17,
       "Economia / Finanças Públicas": 11,
       "Cultura": 10,
-      "Tecnologia da Informação / Dados": 9,
+      "Tecnologia da Informação / Dados": 8,
       "Meio Ambiente / Clima / Geografia": 6,
-      "Estatística / Pesquisa / Metodologia": 2,
       "Políticas Públicas": 2,
-      "Comunicação": 2,
-      "Saúde": 1
+      "Estatística / Pesquisa / Metodologia": 1,
+      "Saúde": 1,
+      "Comunicação": 1
     },
     "por_orgao": {
       "ABDI": 10,
@@ -26,7 +26,6 @@
       "SEDUC-SP": 5,
       "SEDUC-RS": 4,
       "MinC": 3,
-      "FNDE": 2,
       "CADE": 2,
       "Tesouro Nacional": 2,
       "FUNAI": 2,
@@ -37,7 +36,6 @@
       "SECULT-BA": 1,
       "MJ": 1,
       "Ministério da Igualdade Racial": 1,
-      "INEP": 1,
       "SEBRAE": 1,
       "OEI/BRA/22/003": 1,
       "SEED-PR": 1,
@@ -46,10 +44,10 @@
     },
     "valores": {
       "minimo": 18000.0,
-      "maximo": 4164454167.41,
-      "medio": 101992463.35,
-      "mediano": 463373.08,
-      "quantidade_com_valor": 41
+      "maximo": 2778901.38,
+      "medio": 430920.75,
+      "mediano": 343316.31,
+      "quantidade_com_valor": 40
     }
   },
   "perfis": [
@@ -82,7 +80,7 @@
       "idiomas": [
         "inglês"
       ],
-      "match_count": 40
+      "match_count": 38
     },
     {
       "nome": "economista",
@@ -109,7 +107,7 @@
       "idiomas": [
         "inglês"
       ],
-      "match_count": 40
+      "match_count": 38
     },
     {
       "nome": "pesquisador_computacao",
@@ -148,7 +146,7 @@
         "inglês",
         "espanhol"
       ],
-      "match_count": 36
+      "match_count": 34
     },
     {
       "nome": "engenheiro_dados",
@@ -191,7 +189,7 @@
       "idiomas": [
         "inglês"
       ],
-      "match_count": 33
+      "match_count": 31
     }
   ],
   "editais": [
@@ -2879,350 +2877,6 @@
       "url_pdf": ""
     },
     {
-      "id": "unesco:5f1e84f7-64f8-4c10-b6de-08df520ab525",
-      "torid": "unesco:5f1e84f7-64f8-4c10-b6de-08df520ab525",
-      "titulo": "914BRZ1164- EDITAL 05/2026- 02 vagas - Consultor Individual ",
-      "descricao": "Consultoria técnica especializada em design gráfico editorial, editoração e diagramação para preparação de publicações institucionais sobre o Programa FNDE Chegando Junto e o Pacto Nacional pela Retom",
-      "tipo": "Consultoria Pessoa Física (PF)",
-      "areas_tematicas": [
-        "Educação",
-        "Comunicação"
-      ],
-      "data_inicio": "2026-12-10",
-      "data_fim": "2026-12-18",
-      "local": "",
-      "orgao_parceiro": "FNDE",
-      "email_submissao": "",
-      "valor_estimado": null,
-      "valor_estimado_num": null,
-      "status": "Ongoing",
-      "data_criacao": "2026-12-10",
-      "perfil_classificado": "analista_powerbi",
-      "requisitos": {
-        "graduacao": [],
-        "ferramentas": [
-          "design gráfico",
-          "editoração"
-        ],
-        "idiomas": [],
-        "anos_experiencia": null,
-        "mestrado": false,
-        "doutorado": false,
-        "pos_graduacao": [],
-        "certificacoes": [],
-        "valor_tor": null,
-        "obrigatorios": [],
-        "desejaveis": []
-      },
-      "matches": {
-        "analista_powerbi": {
-          "score": 0.1,
-          "detalhes": {
-            "areas": {
-              "match": false,
-              "encontradas": []
-            },
-            "ferramentas": {
-              "match": [],
-              "faltando": [
-                "design gráfico"
-              ],
-              "exigidas": [
-                "design gráfico",
-                "editoração"
-              ]
-            },
-            "graduacao": {
-              "match": [],
-              "exigidas": []
-            },
-            "idiomas": {
-              "match": [],
-              "exigidos": []
-            },
-            "valor": {
-              "edital": null,
-              "minimo_perfil": 35000,
-              "acima_minimo": false
-            }
-          }
-        },
-        "economista": {
-          "score": 0.1,
-          "detalhes": {
-            "areas": {
-              "match": false,
-              "encontradas": []
-            },
-            "ferramentas": {
-              "match": [],
-              "faltando": [
-                "design gráfico"
-              ],
-              "exigidas": [
-                "design gráfico",
-                "editoração"
-              ]
-            },
-            "graduacao": {
-              "match": [],
-              "exigidas": []
-            },
-            "idiomas": {
-              "match": [],
-              "exigidos": []
-            },
-            "valor": {
-              "edital": null,
-              "minimo_perfil": 30000,
-              "acima_minimo": false
-            }
-          }
-        },
-        "pesquisador_computacao": {
-          "score": 0.1,
-          "detalhes": {
-            "areas": {
-              "match": false,
-              "encontradas": []
-            },
-            "ferramentas": {
-              "match": [],
-              "faltando": [
-                "design gráfico"
-              ],
-              "exigidas": [
-                "design gráfico",
-                "editoração"
-              ]
-            },
-            "graduacao": {
-              "match": [],
-              "exigidas": []
-            },
-            "idiomas": {
-              "match": [],
-              "exigidos": []
-            },
-            "valor": {
-              "edital": null,
-              "minimo_perfil": 40000,
-              "acima_minimo": false
-            }
-          }
-        },
-        "engenheiro_dados": {
-          "score": 0.1,
-          "detalhes": {
-            "areas": {
-              "match": false,
-              "encontradas": []
-            },
-            "ferramentas": {
-              "match": [],
-              "faltando": [
-                "design gráfico"
-              ],
-              "exigidas": [
-                "design gráfico",
-                "editoração"
-              ]
-            },
-            "graduacao": {
-              "match": [],
-              "exigidas": []
-            },
-            "idiomas": {
-              "match": [],
-              "exigidos": []
-            },
-            "valor": {
-              "edital": null,
-              "minimo_perfil": 50000,
-              "acima_minimo": false
-            }
-          }
-        }
-      },
-      "fonte": "unesco",
-      "url_externo": "https://roster.brasilia.unesco.org/",
-      "url_pdf": "https://apiroster.brasilia.unesco.org/api/public/download/4a8567c5-7b36-42f3-d4ac-08df5517f397"
-    },
-    {
-      "id": "unesco:c2e7897a-1b53-435b-b6df-08df520ab525",
-      "torid": "unesco:c2e7897a-1b53-435b-b6df-08df520ab525",
-      "titulo": "914BRZ1164 - EDITAL 06/2026 - 05 vagas - Consultor Individual ",
-      "descricao": "Contratação de cinco consultores individuais para estudos técnicos de avaliação das entregas e resultados de 2023 a 2026, por unidade federativa, nos âmbitos do PAR, do Pacto Nacional pela Retomada de",
-      "tipo": "Consultoria Pessoa Física (PF)",
-      "areas_tematicas": [
-        "Educação",
-        "Estatística / Pesquisa / Metodologia"
-      ],
-      "data_inicio": "2026-12-10",
-      "data_fim": "2026-12-18",
-      "local": "",
-      "orgao_parceiro": "FNDE",
-      "email_submissao": "",
-      "valor_estimado": "R$ 4.164.454.167,41",
-      "valor_estimado_num": 4164454167.41,
-      "status": "Ongoing",
-      "data_criacao": "2026-12-10",
-      "perfil_classificado": "analista_powerbi",
-      "requisitos": {
-        "graduacao": [],
-        "ferramentas": [
-          "avaliação",
-          "estudos técnicos"
-        ],
-        "idiomas": [],
-        "anos_experiencia": null,
-        "mestrado": false,
-        "doutorado": false,
-        "pos_graduacao": [],
-        "certificacoes": [],
-        "valor_tor": 4164454167.41,
-        "obrigatorios": [],
-        "desejaveis": []
-      },
-      "matches": {
-        "analista_powerbi": {
-          "score": 0.4,
-          "detalhes": {
-            "areas": {
-              "match": true,
-              "encontradas": []
-            },
-            "ferramentas": {
-              "match": [
-                "avaliação",
-                "estudos técnicos"
-              ],
-              "faltando": [],
-              "exigidas": [
-                "avaliação",
-                "estudos técnicos"
-              ]
-            },
-            "graduacao": {
-              "match": [],
-              "exigidas": []
-            },
-            "idiomas": {
-              "match": [],
-              "exigidos": []
-            },
-            "valor": {
-              "edital": null,
-              "minimo_perfil": 35000,
-              "acima_minimo": false
-            }
-          }
-        },
-        "economista": {
-          "score": 0.35,
-          "detalhes": {
-            "areas": {
-              "match": true,
-              "encontradas": []
-            },
-            "ferramentas": {
-              "match": [
-                "avaliação",
-                "estudos técnicos"
-              ],
-              "faltando": [],
-              "exigidas": [
-                "avaliação",
-                "estudos técnicos"
-              ]
-            },
-            "graduacao": {
-              "match": [],
-              "exigidas": []
-            },
-            "idiomas": {
-              "match": [],
-              "exigidos": []
-            },
-            "valor": {
-              "edital": null,
-              "minimo_perfil": 30000,
-              "acima_minimo": false
-            }
-          }
-        },
-        "pesquisador_computacao": {
-          "score": 0.4,
-          "detalhes": {
-            "areas": {
-              "match": true,
-              "encontradas": []
-            },
-            "ferramentas": {
-              "match": [
-                "avaliação",
-                "estudos técnicos"
-              ],
-              "faltando": [],
-              "exigidas": [
-                "avaliação",
-                "estudos técnicos"
-              ]
-            },
-            "graduacao": {
-              "match": [],
-              "exigidas": []
-            },
-            "idiomas": {
-              "match": [],
-              "exigidos": []
-            },
-            "valor": {
-              "edital": null,
-              "minimo_perfil": 40000,
-              "acima_minimo": false
-            }
-          }
-        },
-        "engenheiro_dados": {
-          "score": 0.3,
-          "detalhes": {
-            "areas": {
-              "match": true,
-              "encontradas": []
-            },
-            "ferramentas": {
-              "match": [
-                "avaliação",
-                "estudos técnicos"
-              ],
-              "faltando": [],
-              "exigidas": [
-                "avaliação",
-                "estudos técnicos"
-              ]
-            },
-            "graduacao": {
-              "match": [],
-              "exigidas": []
-            },
-            "idiomas": {
-              "match": [],
-              "exigidos": []
-            },
-            "valor": {
-              "edital": null,
-              "minimo_perfil": 50000,
-              "acima_minimo": false
-            }
-          }
-        }
-      },
-      "fonte": "unesco",
-      "url_externo": "https://roster.brasilia.unesco.org/",
-      "url_pdf": "https://apiroster.brasilia.unesco.org/api/public/download/3d370fae-40e2-48a0-d4b4-08df5517f397"
-    },
-    {
       "id": "unesco:12dc8dac-97a1-4129-e0c4-08df5072fc1d",
       "torid": "unesco:12dc8dac-97a1-4129-e0c4-08df5072fc1d",
       "titulo": "914BRZ1155 - EDITAL Nº 67/2026 - 1 vaga - Consultor Individual",
@@ -4250,171 +3904,6 @@
       "fonte": "pnud",
       "url_externo": "https://parceiros.undp.org.br/opportunities",
       "url_pdf": ""
-    },
-    {
-      "id": "unesco:75ec5138-c0bd-4737-0467-08df4f0517e2",
-      "torid": "unesco:75ec5138-c0bd-4737-0467-08df4f0517e2",
-      "titulo": "914BRZ1154 - Edital 07/2026 - 01 perfil - Consultoria Individual",
-      "descricao": "Consultoria especializada em inteligência artificial aplicada para a realização de estudos exploratórios relacionados à avaliação educacional, com ênfase no ENEM. ",
-      "tipo": "Consultoria Pessoa Física (PF)",
-      "areas_tematicas": [
-        "Educação",
-        "Tecnologia da Informação / Dados"
-      ],
-      "data_inicio": "2026-12-04",
-      "data_fim": "2026-12-18",
-      "local": "",
-      "orgao_parceiro": "INEP",
-      "email_submissao": "",
-      "valor_estimado": null,
-      "valor_estimado_num": null,
-      "status": "Ongoing",
-      "data_criacao": "2026-12-04",
-      "perfil_classificado": "pesquisador_computacao",
-      "requisitos": {
-        "graduacao": [],
-        "ferramentas": [
-          "inteligência artificial"
-        ],
-        "idiomas": [],
-        "anos_experiencia": null,
-        "mestrado": false,
-        "doutorado": false,
-        "pos_graduacao": [],
-        "certificacoes": [],
-        "valor_tor": null,
-        "obrigatorios": [],
-        "desejaveis": []
-      },
-      "matches": {
-        "analista_powerbi": {
-          "score": 0.3,
-          "detalhes": {
-            "areas": {
-              "match": true,
-              "encontradas": []
-            },
-            "ferramentas": {
-              "match": [],
-              "faltando": [
-                "inteligência artificial"
-              ],
-              "exigidas": [
-                "inteligência artificial"
-              ]
-            },
-            "graduacao": {
-              "match": [],
-              "exigidas": []
-            },
-            "idiomas": {
-              "match": [],
-              "exigidos": []
-            },
-            "valor": {
-              "edital": null,
-              "minimo_perfil": 35000,
-              "acima_minimo": false
-            }
-          }
-        },
-        "economista": {
-          "score": 0.2,
-          "detalhes": {
-            "areas": {
-              "match": false,
-              "encontradas": []
-            },
-            "ferramentas": {
-              "match": [],
-              "faltando": [
-                "inteligência artificial"
-              ],
-              "exigidas": [
-                "inteligência artificial"
-              ]
-            },
-            "graduacao": {
-              "match": [],
-              "exigidas": []
-            },
-            "idiomas": {
-              "match": [],
-              "exigidos": []
-            },
-            "valor": {
-              "edital": null,
-              "minimo_perfil": 30000,
-              "acima_minimo": false
-            }
-          }
-        },
-        "pesquisador_computacao": {
-          "score": 0.45,
-          "detalhes": {
-            "areas": {
-              "match": true,
-              "encontradas": []
-            },
-            "ferramentas": {
-              "match": [
-                "inteligência artificial"
-              ],
-              "faltando": [],
-              "exigidas": [
-                "inteligência artificial"
-              ]
-            },
-            "graduacao": {
-              "match": [],
-              "exigidas": []
-            },
-            "idiomas": {
-              "match": [],
-              "exigidos": []
-            },
-            "valor": {
-              "edital": null,
-              "minimo_perfil": 40000,
-              "acima_minimo": false
-            }
-          }
-        },
-        "engenheiro_dados": {
-          "score": 0.3,
-          "detalhes": {
-            "areas": {
-              "match": true,
-              "encontradas": []
-            },
-            "ferramentas": {
-              "match": [],
-              "faltando": [
-                "inteligência artificial"
-              ],
-              "exigidas": [
-                "inteligência artificial"
-              ]
-            },
-            "graduacao": {
-              "match": [],
-              "exigidas": []
-            },
-            "idiomas": {
-              "match": [],
-              "exigidos": []
-            },
-            "valor": {
-              "edital": null,
-              "minimo_perfil": 50000,
-              "acima_minimo": false
-            }
-          }
-        }
-      },
-      "fonte": "unesco",
-      "url_externo": "https://roster.brasilia.unesco.org/",
-      "url_pdf": "https://apiroster.brasilia.unesco.org/api/public/download/851ad2ca-5f7f-4677-7135-08df51259097"
     },
     {
       "id": "oei:contratacao-de-consultor-projeto-memp-sebrae-2024-tr-13476",
@@ -15910,7 +15399,7 @@
       "status": "Ongoing",
       "data_criacao": "2026-12-10",
       "url_externo": "https://roster.brasilia.unesco.org/",
-      "url_pdf": "https://apiroster.brasilia.unesco.org/api/public/download/4a8567c5-7b36-42f3-d4ac-08df5517f397",
+      "url_pdf": "",
       "requisitos": {
         "graduacao": [
           "administração",
@@ -16153,7 +15642,7 @@
           }
         }
       },
-      "ativo": true,
+      "ativo": false,
       "perfil_classificado": "economista"
     },
     {
@@ -16178,7 +15667,7 @@
       "status": "Ongoing",
       "data_criacao": "2026-12-10",
       "url_externo": "https://roster.brasilia.unesco.org/",
-      "url_pdf": "https://apiroster.brasilia.unesco.org/api/public/download/3d370fae-40e2-48a0-d4b4-08df5517f397",
+      "url_pdf": "",
       "requisitos": {
         "graduacao": [
           "administração",
@@ -16446,7 +15935,7 @@
           }
         }
       },
-      "ativo": true,
+      "ativo": false,
       "perfil_classificado": "economista"
     },
     {
@@ -19786,7 +19275,7 @@
       "status": "Ongoing",
       "data_criacao": "2026-12-04",
       "url_externo": "https://roster.brasilia.unesco.org/",
-      "url_pdf": "https://apiroster.brasilia.unesco.org/api/public/download/851ad2ca-5f7f-4677-7135-08df51259097",
+      "url_pdf": "",
       "requisitos": {
         "graduacao": [
           "ciência da computação",
@@ -20073,7 +19562,7 @@
           }
         }
       },
-      "ativo": true,
+      "ativo": false,
       "perfil_classificado": "pesquisador_computacao"
     },
     {
@@ -97257,7 +96746,7 @@
           }
         }
       },
-      "ativo": false,
+      "ativo": true,
       "perfil_classificado": "economista"
     },
     {
@@ -97570,7 +97059,7 @@
           }
         }
       },
-      "ativo": false,
+      "ativo": true,
       "perfil_classificado": "pesquisador_computacao"
     },
     {
