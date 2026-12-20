@@ -1,28 +1,28 @@
 {
-  "gerado_em": "2026-12-19T16:33:45.724380",
+  "gerado_em": "2026-12-20T16:52:13.955444",
   "resumo": {
-    "total_editais": 50,
+    "total_editais": 46,
     "novos_hoje": 0,
-    "encerrados_hoje": 3,
+    "encerrados_hoje": 4,
     "por_tipo": {
-      "Consultoria Pessoa Física (PF)": 45,
+      "Consultoria Pessoa Física (PF)": 41,
       "Licitação (PJ)": 5
     },
     "por_area": {
-      "Gestão / Administração Pública": 32,
-      "Educação": 17,
+      "Gestão / Administração Pública": 30,
+      "Educação": 16,
       "Economia / Finanças Públicas": 11,
-      "Cultura": 10,
       "Tecnologia da Informação / Dados": 8,
-      "Meio Ambiente / Clima / Geografia": 6,
-      "Políticas Públicas": 2,
+      "Cultura": 8,
+      "Meio Ambiente / Clima / Geografia": 5,
       "Estatística / Pesquisa / Metodologia": 1,
       "Saúde": 1,
+      "Políticas Públicas": 1,
       "Comunicação": 1
     },
     "por_orgao": {
       "ABDI": 10,
-      "MEC": 8,
+      "MEC": 7,
       "SEDUC-SP": 5,
       "SEDUC-RS": 4,
       "MinC": 3,
@@ -30,24 +30,22 @@
       "Tesouro Nacional": 2,
       "FUNAI": 2,
       "Open Society Foundation": 2,
-      "Cais das Artes/ES": 2,
-      "UNESCO": 1,
-      "Museu Nacional": 1,
       "SECULT-BA": 1,
       "MJ": 1,
       "Ministério da Igualdade Racial": 1,
       "SEBRAE": 1,
       "OEI/BRA/22/003": 1,
+      "Cais das Artes/ES": 1,
       "SEED-PR": 1,
       "SECULT-ES": 1,
       "FPOS": 1
     },
     "valores": {
-      "minimo": 18000.0,
+      "minimo": 45000.0,
       "maximo": 2778901.38,
-      "medio": 430920.75,
-      "mediano": 343316.31,
-      "quantidade_com_valor": 40
+      "medio": 441508.46,
+      "mediano": 463373.08,
+      "quantidade_com_valor": 39
     }
   },
   "perfis": [
@@ -80,7 +78,7 @@
       "idiomas": [
         "inglês"
       ],
-      "match_count": 38
+      "match_count": 35
     },
     {
       "nome": "economista",
@@ -107,7 +105,7 @@
       "idiomas": [
         "inglês"
       ],
-      "match_count": 38
+      "match_count": 35
     },
     {
       "nome": "pesquisador_computacao",
@@ -146,7 +144,7 @@
         "inglês",
         "espanhol"
       ],
-      "match_count": 34
+      "match_count": 32
     },
     {
       "nome": "engenheiro_dados",
@@ -189,7 +187,7 @@
       "idiomas": [
         "inglês"
       ],
-      "match_count": 31
+      "match_count": 29
     }
   ],
   "editais": [
@@ -960,332 +958,6 @@
       "fonte": "unesco",
       "url_externo": "https://roster.brasilia.unesco.org/",
       "url_pdf": "https://apiroster.brasilia.unesco.org/api/public/download/fd7ab73b-18c8-415a-f0ae-08df55d912ad"
-    },
-    {
-      "id": "unesco:964f6d50-b985-4ea1-ba5a-08df552998a4",
-      "torid": "unesco:964f6d50-b985-4ea1-ba5a-08df552998a4",
-      "titulo": "570BRZ3012 - Edital 05/2026 - Consultor individual",
-      "descricao": "Profissional da área de Administração, Ciências Sociais Aplicadas, Relações Internacionais, Comunicação, Políticas Públicas",
-      "tipo": "Consultoria Pessoa Física (PF)",
-      "areas_tematicas": [
-        "Gestão / Administração Pública",
-        "Políticas Públicas"
-      ],
-      "data_inicio": "2026-12-15",
-      "data_fim": "2026-12-19",
-      "local": "",
-      "orgao_parceiro": "UNESCO",
-      "email_submissao": "",
-      "valor_estimado": null,
-      "valor_estimado_num": null,
-      "status": "Ongoing",
-      "data_criacao": "2026-12-15",
-      "perfil_classificado": "economista",
-      "requisitos": {
-        "graduacao": [
-          "administração",
-          "ciências sociais aplicadas",
-          "relações internacionais",
-          "comunicação",
-          "políticas públicas"
-        ],
-        "ferramentas": [],
-        "idiomas": [],
-        "anos_experiencia": null,
-        "mestrado": false,
-        "doutorado": false,
-        "pos_graduacao": [],
-        "certificacoes": [],
-        "valor_tor": null,
-        "obrigatorios": [],
-        "desejaveis": []
-      },
-      "matches": {
-        "analista_powerbi": {
-          "score": 0.2,
-          "detalhes": {
-            "areas": {
-              "match": true,
-              "encontradas": []
-            },
-            "ferramentas": {
-              "match": [],
-              "faltando": [],
-              "exigidas": []
-            },
-            "graduacao": {
-              "match": [],
-              "exigidas": [
-                "administração",
-                "ciências sociais aplicadas",
-                "relações internacionais",
-                "comunicação",
-                "políticas públicas"
-              ]
-            },
-            "idiomas": {
-              "match": [],
-              "exigidos": []
-            },
-            "valor": {
-              "edital": null,
-              "minimo_perfil": 35000,
-              "acima_minimo": false
-            }
-          }
-        },
-        "economista": {
-          "score": 0.45,
-          "detalhes": {
-            "areas": {
-              "match": true,
-              "encontradas": []
-            },
-            "ferramentas": {
-              "match": [],
-              "faltando": [],
-              "exigidas": []
-            },
-            "graduacao": {
-              "match": [
-                "administração",
-                "políticas públicas"
-              ],
-              "exigidas": [
-                "administração",
-                "ciências sociais aplicadas",
-                "relações internacionais",
-                "comunicação",
-                "políticas públicas"
-              ]
-            },
-            "idiomas": {
-              "match": [],
-              "exigidos": []
-            },
-            "valor": {
-              "edital": null,
-              "minimo_perfil": 30000,
-              "acima_minimo": false
-            }
-          }
-        },
-        "pesquisador_computacao": {
-          "score": 0.15,
-          "detalhes": {
-            "areas": {
-              "match": false,
-              "encontradas": []
-            },
-            "ferramentas": {
-              "match": [],
-              "faltando": [],
-              "exigidas": []
-            },
-            "graduacao": {
-              "match": [],
-              "exigidas": [
-                "administração",
-                "ciências sociais aplicadas",
-                "relações internacionais",
-                "comunicação",
-                "políticas públicas"
-              ]
-            },
-            "idiomas": {
-              "match": [],
-              "exigidos": []
-            },
-            "valor": {
-              "edital": null,
-              "minimo_perfil": 40000,
-              "acima_minimo": false
-            }
-          }
-        },
-        "engenheiro_dados": {
-          "score": 0.15,
-          "detalhes": {
-            "areas": {
-              "match": false,
-              "encontradas": []
-            },
-            "ferramentas": {
-              "match": [],
-              "faltando": [],
-              "exigidas": []
-            },
-            "graduacao": {
-              "match": [],
-              "exigidas": [
-                "administração",
-                "ciências sociais aplicadas",
-                "relações internacionais",
-                "comunicação",
-                "políticas públicas"
-              ]
-            },
-            "idiomas": {
-              "match": [],
-              "exigidos": []
-            },
-            "valor": {
-              "edital": null,
-              "minimo_perfil": 50000,
-              "acima_minimo": false
-            }
-          }
-        }
-      },
-      "fonte": "unesco",
-      "url_externo": "https://roster.brasilia.unesco.org/",
-      "url_pdf": "https://apiroster.brasilia.unesco.org/api/public/download/3bd84340-2a44-4f84-d4a6-08df5517f397"
-    },
-    {
-      "id": "unesco:a60f3852-0890-4b2f-0481-08df59e33ed6",
-      "torid": "unesco:a60f3852-0890-4b2f-0481-08df59e33ed6",
-      "titulo": "914BRZ4028 – Museografia do Museu Nacional do Rio de Janeiro  - Edital 01/2026",
-      "descricao": "Consultor Individual",
-      "tipo": "Consultoria Pessoa Física (PF)",
-      "areas_tematicas": [
-        "Cultura"
-      ],
-      "data_inicio": "2026-12-15",
-      "data_fim": "2026-12-19",
-      "local": "",
-      "orgao_parceiro": "Museu Nacional",
-      "email_submissao": "",
-      "valor_estimado": null,
-      "valor_estimado_num": null,
-      "status": "Ongoing",
-      "data_criacao": "2026-12-15",
-      "perfil_classificado": "analista_powerbi",
-      "requisitos": {
-        "graduacao": [],
-        "ferramentas": [],
-        "idiomas": [],
-        "anos_experiencia": null,
-        "mestrado": false,
-        "doutorado": false,
-        "pos_graduacao": [],
-        "certificacoes": [],
-        "valor_tor": null,
-        "obrigatorios": [],
-        "desejaveis": []
-      },
-      "matches": {
-        "analista_powerbi": {
-          "score": 0.1,
-          "detalhes": {
-            "areas": {
-              "match": false,
-              "encontradas": []
-            },
-            "ferramentas": {
-              "match": [],
-              "faltando": [],
-              "exigidas": []
-            },
-            "graduacao": {
-              "match": [],
-              "exigidas": []
-            },
-            "idiomas": {
-              "match": [],
-              "exigidos": []
-            },
-            "valor": {
-              "edital": null,
-              "minimo_perfil": 35000,
-              "acima_minimo": false
-            }
-          }
-        },
-        "economista": {
-          "score": 0.1,
-          "detalhes": {
-            "areas": {
-              "match": false,
-              "encontradas": []
-            },
-            "ferramentas": {
-              "match": [],
-              "faltando": [],
-              "exigidas": []
-            },
-            "graduacao": {
-              "match": [],
-              "exigidas": []
-            },
-            "idiomas": {
-              "match": [],
-              "exigidos": []
-            },
-            "valor": {
-              "edital": null,
-              "minimo_perfil": 30000,
-              "acima_minimo": false
-            }
-          }
-        },
-        "pesquisador_computacao": {
-          "score": 0.1,
-          "detalhes": {
-            "areas": {
-              "match": false,
-              "encontradas": []
-            },
-            "ferramentas": {
-              "match": [],
-              "faltando": [],
-              "exigidas": []
-            },
-            "graduacao": {
-              "match": [],
-              "exigidas": []
-            },
-            "idiomas": {
-              "match": [],
-              "exigidos": []
-            },
-            "valor": {
-              "edital": null,
-              "minimo_perfil": 40000,
-              "acima_minimo": false
-            }
-          }
-        },
-        "engenheiro_dados": {
-          "score": 0.1,
-          "detalhes": {
-            "areas": {
-              "match": false,
-              "encontradas": []
-            },
-            "ferramentas": {
-              "match": [],
-              "faltando": [],
-              "exigidas": []
-            },
-            "graduacao": {
-              "match": [],
-              "exigidas": []
-            },
-            "idiomas": {
-              "match": [],
-              "exigidos": []
-            },
-            "valor": {
-              "edital": null,
-              "minimo_perfil": 50000,
-              "acima_minimo": false
-            }
-          }
-        }
-      },
-      "fonte": "unesco",
-      "url_externo": "https://roster.brasilia.unesco.org/",
-      "url_pdf": "https://apiroster.brasilia.unesco.org/api/public/download/ab87451c-9154-46b5-89e7-08df59dcc619"
     },
     {
       "id": "oei:contratacao-de-consultor-na-modalidade-produto-projeto-minc-cv-2026-tr13521",
@@ -2875,171 +2547,6 @@
       "fonte": "pnud",
       "url_externo": "https://parceiros.undp.org.br/opportunities",
       "url_pdf": ""
-    },
-    {
-      "id": "unesco:12dc8dac-97a1-4129-e0c4-08df5072fc1d",
-      "torid": "unesco:12dc8dac-97a1-4129-e0c4-08df5072fc1d",
-      "titulo": "914BRZ1155 - EDITAL Nº 67/2026 - 1 vaga - Consultor Individual",
-      "descricao": "Consultoria especializada para desenvolvimento de estratégias de difusão e incorporação do parâmetro de escolas sustentáveis e resilientes nas redes de educação, com ênfase no currículo, participação ",
-      "tipo": "Consultoria Pessoa Física (PF)",
-      "areas_tematicas": [
-        "Educação",
-        "Meio Ambiente / Clima / Geografia"
-      ],
-      "data_inicio": "2026-12-10",
-      "data_fim": "2026-12-19",
-      "local": "",
-      "orgao_parceiro": "MEC",
-      "email_submissao": "",
-      "valor_estimado": null,
-      "valor_estimado_num": null,
-      "status": "Ongoing",
-      "data_criacao": "2026-12-10",
-      "perfil_classificado": "pesquisador_computacao",
-      "requisitos": {
-        "graduacao": [],
-        "ferramentas": [
-          "estratégias de difusão"
-        ],
-        "idiomas": [],
-        "anos_experiencia": null,
-        "mestrado": false,
-        "doutorado": false,
-        "pos_graduacao": [],
-        "certificacoes": [],
-        "valor_tor": null,
-        "obrigatorios": [],
-        "desejaveis": []
-      },
-      "matches": {
-        "analista_powerbi": {
-          "score": 0.15,
-          "detalhes": {
-            "areas": {
-              "match": false,
-              "encontradas": []
-            },
-            "ferramentas": {
-              "match": [],
-              "faltando": [
-                "estratégias de difusão"
-              ],
-              "exigidas": [
-                "estratégias de difusão"
-              ]
-            },
-            "graduacao": {
-              "match": [],
-              "exigidas": []
-            },
-            "idiomas": {
-              "match": [],
-              "exigidos": []
-            },
-            "valor": {
-              "edital": null,
-              "minimo_perfil": 35000,
-              "acima_minimo": false
-            }
-          }
-        },
-        "economista": {
-          "score": 0.15,
-          "detalhes": {
-            "areas": {
-              "match": false,
-              "encontradas": []
-            },
-            "ferramentas": {
-              "match": [],
-              "faltando": [
-                "estratégias de difusão"
-              ],
-              "exigidas": [
-                "estratégias de difusão"
-              ]
-            },
-            "graduacao": {
-              "match": [],
-              "exigidas": []
-            },
-            "idiomas": {
-              "match": [],
-              "exigidos": []
-            },
-            "valor": {
-              "edital": null,
-              "minimo_perfil": 30000,
-              "acima_minimo": false
-            }
-          }
-        },
-        "pesquisador_computacao": {
-          "score": 0.25,
-          "detalhes": {
-            "areas": {
-              "match": true,
-              "encontradas": []
-            },
-            "ferramentas": {
-              "match": [],
-              "faltando": [
-                "estratégias de difusão"
-              ],
-              "exigidas": [
-                "estratégias de difusão"
-              ]
-            },
-            "graduacao": {
-              "match": [],
-              "exigidas": []
-            },
-            "idiomas": {
-              "match": [],
-              "exigidos": []
-            },
-            "valor": {
-              "edital": null,
-              "minimo_perfil": 40000,
-              "acima_minimo": false
-            }
-          }
-        },
-        "engenheiro_dados": {
-          "score": 0.2,
-          "detalhes": {
-            "areas": {
-              "match": true,
-              "encontradas": []
-            },
-            "ferramentas": {
-              "match": [],
-              "faltando": [
-                "estratégias de difusão"
-              ],
-              "exigidas": [
-                "estratégias de difusão"
-              ]
-            },
-            "graduacao": {
-              "match": [],
-              "exigidas": []
-            },
-            "idiomas": {
-              "match": [],
-              "exigidos": []
-            },
-            "valor": {
-              "edital": null,
-              "minimo_perfil": 50000,
-              "acima_minimo": false
-            }
-          }
-        }
-      },
-      "fonte": "unesco",
-      "url_externo": "https://roster.brasilia.unesco.org/",
-      "url_pdf": "https://apiroster.brasilia.unesco.org/api/public/download/b5e7ee63-30c5-4475-91c2-08df54542469"
     },
     {
       "id": 1622,
@@ -8022,171 +7529,6 @@
       "url_pdf": ""
     },
     {
-      "id": "oei:contratacao-de-consultor-na-modalidade-produto-projeto-cais-das-artes-es-tr13363",
-      "torid": "oei:contratacao-de-consultor-na-modalidade-produto-projeto-cais-das-artes-es-tr13363",
-      "titulo": "Contratação de consultor na Modalidade PRODUTO PROJETO CAIS DAS ARTES/ES – TR13363",
-      "descricao": "Contratação de pessoa assistente de projeto para apoio em demandas diárias relacionadas ao cumprimento das metas e objetivos pactuados na gestão do Cais das Artes.",
-      "tipo": "Consultoria Pessoa Física (PF)",
-      "areas_tematicas": [
-        "Cultura",
-        "Gestão / Administração Pública"
-      ],
-      "data_inicio": "2026-10-20",
-      "data_fim": "2026-10-25",
-      "local": "Vitória - ES",
-      "orgao_parceiro": "Cais das Artes/ES",
-      "email_submissao": "selecao.bra@oei.int",
-      "valor_estimado": "R$ 18.000,00",
-      "valor_estimado_num": 18000.0,
-      "status": "En evaluación",
-      "data_criacao": "2026-10-20",
-      "perfil_classificado": "analista_powerbi",
-      "requisitos": {
-        "graduacao": [],
-        "ferramentas": [
-          "apoio de projeto"
-        ],
-        "idiomas": [],
-        "anos_experiencia": null,
-        "mestrado": false,
-        "doutorado": false,
-        "pos_graduacao": [],
-        "certificacoes": [],
-        "valor_tor": null,
-        "obrigatorios": [],
-        "desejaveis": []
-      },
-      "matches": {
-        "analista_powerbi": {
-          "score": 0.15,
-          "detalhes": {
-            "areas": {
-              "match": false,
-              "encontradas": []
-            },
-            "ferramentas": {
-              "match": [
-                "apoio de projeto"
-              ],
-              "faltando": [],
-              "exigidas": [
-                "apoio de projeto"
-              ]
-            },
-            "graduacao": {
-              "match": [],
-              "exigidas": []
-            },
-            "idiomas": {
-              "match": [],
-              "exigidos": []
-            },
-            "valor": {
-              "edital": 18000.0,
-              "minimo_perfil": 35000,
-              "acima_minimo": false
-            }
-          }
-        },
-        "economista": {
-          "score": 0.15,
-          "detalhes": {
-            "areas": {
-              "match": false,
-              "encontradas": []
-            },
-            "ferramentas": {
-              "match": [
-                "apoio de projeto"
-              ],
-              "faltando": [],
-              "exigidas": [
-                "apoio de projeto"
-              ]
-            },
-            "graduacao": {
-              "match": [],
-              "exigidas": []
-            },
-            "idiomas": {
-              "match": [],
-              "exigidos": []
-            },
-            "valor": {
-              "edital": 18000.0,
-              "minimo_perfil": 30000,
-              "acima_minimo": false
-            }
-          }
-        },
-        "pesquisador_computacao": {
-          "score": 0.1,
-          "detalhes": {
-            "areas": {
-              "match": false,
-              "encontradas": []
-            },
-            "ferramentas": {
-              "match": [
-                "apoio de projeto"
-              ],
-              "faltando": [],
-              "exigidas": [
-                "apoio de projeto"
-              ]
-            },
-            "graduacao": {
-              "match": [],
-              "exigidas": []
-            },
-            "idiomas": {
-              "match": [],
-              "exigidos": []
-            },
-            "valor": {
-              "edital": 18000.0,
-              "minimo_perfil": 40000,
-              "acima_minimo": false
-            }
-          }
-        },
-        "engenheiro_dados": {
-          "score": 0.1,
-          "detalhes": {
-            "areas": {
-              "match": false,
-              "encontradas": []
-            },
-            "ferramentas": {
-              "match": [
-                "apoio de projeto"
-              ],
-              "faltando": [],
-              "exigidas": [
-                "apoio de projeto"
-              ]
-            },
-            "graduacao": {
-              "match": [],
-              "exigidas": []
-            },
-            "idiomas": {
-              "match": [],
-              "exigidos": []
-            },
-            "valor": {
-              "edital": 18000.0,
-              "minimo_perfil": 50000,
-              "acima_minimo": false
-            }
-          }
-        }
-      },
-      "fonte": "oei",
-      "url_externo": "https://oei.int/oficinas/brasil/contrataciones/contratacao-de-consultor-na-modalidade-produto-projeto-cais-das-artes-es-tr13363/",
-      "url_pdf": ""
-    },
-    {
       "id": "oei:procedimento-simplificado-no-13340-2026-oei-secult-es-menor-preco",
       "torid": "oei:procedimento-simplificado-no-13340-2026-oei-secult-es-menor-preco",
       "titulo": "PROCEDIMENTO SIMPLIFICADO Nº 13340/2026- OEI/SECULT-ES MENOR PREÇO",
@@ -11542,7 +10884,7 @@
       "status": "Ongoing",
       "data_criacao": "2026-12-15",
       "url_externo": "https://roster.brasilia.unesco.org/",
-      "url_pdf": "https://apiroster.brasilia.unesco.org/api/public/download/3bd84340-2a44-4f84-d4a6-08df5517f397",
+      "url_pdf": "",
       "requisitos": {
         "graduacao": [
           "administração",
@@ -11802,7 +11144,7 @@
           }
         }
       },
-      "ativo": true,
+      "ativo": false,
       "perfil_classificado": "economista"
     },
     {
@@ -11825,7 +11167,7 @@
       "status": "Ongoing",
       "data_criacao": "2026-12-15",
       "url_externo": "https://roster.brasilia.unesco.org/",
-      "url_pdf": "https://apiroster.brasilia.unesco.org/api/public/download/ab87451c-9154-46b5-89e7-08df59dcc619",
+      "url_pdf": "",
       "requisitos": {
         "graduacao": [
           "engenharia",
@@ -12073,7 +11415,7 @@
           }
         }
       },
-      "ativo": true,
+      "ativo": false,
       "perfil_classificado": "economista"
     },
     {
@@ -15958,7 +15300,7 @@
       "status": "Ongoing",
       "data_criacao": "2026-12-10",
       "url_externo": "https://roster.brasilia.unesco.org/",
-      "url_pdf": "https://apiroster.brasilia.unesco.org/api/public/download/b5e7ee63-30c5-4475-91c2-08df54542469",
+      "url_pdf": "",
       "requisitos": {
         "graduacao": [
           "economia",
@@ -16203,7 +15545,7 @@
           }
         }
       },
-      "ativo": true,
+      "ativo": false,
       "perfil_classificado": "economista"
     },
     {
@@ -46890,7 +46232,7 @@
           }
         }
       },
-      "ativo": true,
+      "ativo": false,
       "perfil_classificado": "pesquisador_computacao"
     },
     {
