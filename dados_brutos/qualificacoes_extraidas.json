@@ -14839,5 +14839,75 @@
     "descricao": "Contratar profissional especialista para elaborar estudos e subsídios técnicos sobre governança, segurança e qualidade das informações utilizadas na gestão de iniciativas culturais e educacionais, com vistas à proposição de parâmetros e orientações que apoiem estados e municípios na organização e na proteção de suas bases de dados.",
     "local": "Brasília - DF",
     "data_fim": "2026-12-26"
+  },
+  {
+    "torid": "unesco:908edd72-39d7-4cda-6422-08df5c4ae642",
+    "graduacao": [
+      "administração",
+      "física",
+      "políticas públicas",
+      "comunicação"
+    ],
+    "pos_graduacao": [],
+    "mestrado": true,
+    "doutorado": false,
+    "anos_experiencia": 4,
+    "ferramentas": [
+      "r",
+      "excel",
+      "sic",
+      "sas",
+      "git"
+    ],
+    "idiomas": [],
+    "certificacoes": [],
+    "valor": null,
+    "area_principal": "",
+    "requisitos_obrigatorios": [],
+    "requisitos_desejaveis": [],
+    "titulo": "914BRZ1159 - Publicação Edital 45/2026 - 1 vaga - Consultor Individual",
+    "descricao": "Consultoria especializada para apoiar tecnicamente a SEB/MEC na organização, sistematização e acompanhamento de sua carteira de políticas, programas, projetos e ações no âmbito do PNE.",
+    "local": "",
+    "data_fim": "2026-12-31"
+  },
+  {
+    "torid": "unesco:dc89a6dc-0830-4547-e786-08df5a951225",
+    "graduacao": [
+      "economia",
+      "administração",
+      "estatística",
+      "direito",
+      "ciências sociais",
+      "sociologia",
+      "gestão pública",
+      "políticas públicas",
+      "comunicação",
+      "ciência política"
+    ],
+    "pos_graduacao": [
+      "pós-graduação",
+      "lato sensu",
+      "mba"
+    ],
+    "mestrado": true,
+    "doutorado": true,
+    "anos_experiencia": 10,
+    "ferramentas": [
+      "python",
+      "r",
+      "excel",
+      "stata",
+      "sas"
+    ],
+    "idiomas": [],
+    "certificacoes": [],
+    "valor": "218,00",
+    "area_principal": "",
+    "requisitos_obrigatorios": [],
+    "requisitos_desejaveis": [],
+    "titulo": "914BRZ3061 - EDITAL Nº 18/2026 - REPUBLICAÇÃO - 01 VAGA - CONSULTOR INDIVIDUAL",
+    "descricao": "Graduação completa em Ciências Sociais, Ciência Política, Sociologia, Economia, Administração, Administração Pública, Políticas Públicas, Gestão Pública, Estatística, Demografia ou Serviço Social,",
+    "local": "",
+    "data_fim": "2026-12-27"
   }
 ]
