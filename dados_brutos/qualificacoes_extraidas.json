@@ -14909,5 +14909,75 @@
     "descricao": "Graduação completa em Ciências Sociais, Ciência Política, Sociologia, Economia, Administração, Administração Pública, Políticas Públicas, Gestão Pública, Estatística, Demografia ou Serviço Social,",
     "local": "",
     "data_fim": "2026-12-27"
+  },
+  {
+    "torid": "unesco:aadeac14-d429-48f8-e781-08df5a951225",
+    "graduacao": [
+      "economia",
+      "administração",
+      "direito",
+      "políticas públicas",
+      "comunicação"
+    ],
+    "pos_graduacao": [
+      "pós-graduação",
+      "lato sensu"
+    ],
+    "mestrado": true,
+    "doutorado": true,
+    "anos_experiencia": 6,
+    "ferramentas": [
+      "r",
+      "excel",
+      "sic",
+      "sas",
+      "git"
+    ],
+    "idiomas": [
+      "Inglês"
+    ],
+    "certificacoes": [],
+    "valor": null,
+    "area_principal": "",
+    "requisitos_obrigatorios": [],
+    "requisitos_desejaveis": [],
+    "titulo": "914BRZ1166 - Edital nº 12.2026 - 01 vaga - Consultor Individual",
+    "descricao": "Consultoria especializada em Educação, com foco em Educação Profissional e Tecnológica (EPT) e integração curricular EJA-EPT.",
+    "local": "",
+    "data_fim": "2027-01-01"
+  },
+  {
+    "torid": "unesco:7a13c46c-ff0e-4446-a587-08df5d185287",
+    "graduacao": [
+      "direito",
+      "políticas públicas",
+      "comunicação"
+    ],
+    "pos_graduacao": [
+      "pós-graduação",
+      "especialização",
+      "lato sensu"
+    ],
+    "mestrado": true,
+    "doutorado": true,
+    "anos_experiencia": 10,
+    "ferramentas": [
+      "r",
+      "sei",
+      "sic",
+      "sas"
+    ],
+    "idiomas": [
+      "Inglês"
+    ],
+    "certificacoes": [],
+    "valor": null,
+    "area_principal": "",
+    "requisitos_obrigatorios": [],
+    "requisitos_desejaveis": [],
+    "titulo": "570BRZ3012 - Edital 07/2026 - Consultor individual",
+    "descricao": "Profissional na área de Ciências Humanas e Sociais. Governança, integridade e regulação esportiva",
+    "local": "",
+    "data_fim": "2026-12-28"
   }
 ]
