@@ -14979,5 +14979,40 @@
     "descricao": "Profissional na área de Ciências Humanas e Sociais. Governança, integridade e regulação esportiva",
     "local": "",
     "data_fim": "2026-12-28"
+  },
+  {
+    "torid": "146552",
+    "graduacao": [
+      "física",
+      "políticas públicas",
+      "medicina"
+    ],
+    "pos_graduacao": [
+      "lato sensu",
+      "mba"
+    ],
+    "mestrado": true,
+    "doutorado": false,
+    "anos_experiencia": null,
+    "ferramentas": [
+      "r",
+      "excel",
+      "sic",
+      "stata",
+      "sas"
+    ],
+    "idiomas": [],
+    "certificacoes": [
+      "bsafe",
+      "security clearance"
+    ],
+    "valor": null,
+    "area_principal": "",
+    "requisitos_obrigatorios": [],
+    "requisitos_desejaveis": [],
+    "titulo": "IC - UNDP-BRA-01320 - Consultoria para elaborar estudo regional sobre queijos artesanais e de embutidos produzidos pela agricultura familiar, camponesa e indígena (AFCI)",
+    "descricao": null,
+    "local": "Remoto (Notar: na data de término, o prazo se encerra às 17h de Brasília)",
+    "data_fim": "2027-01-08"
   }
 ]
