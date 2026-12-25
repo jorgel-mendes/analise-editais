@@ -1,9 +1,9 @@
 {
-  "gerado_em": "2026-12-24T18:28:16.088536",
+  "gerado_em": "2026-12-25T18:21:16.528740",
   "resumo": {
     "total_editais": 48,
-    "novos_hoje": 1,
-    "encerrados_hoje": 2,
+    "novos_hoje": 0,
+    "encerrados_hoje": 0,
     "por_tipo": {
       "Consultoria Pessoa Física (PF)": 43,
       "Licitação (PJ)": 3,
@@ -100042,7 +100042,7 @@
           }
         }
       },
-      "ativo": false,
+      "ativo": true,
       "perfil_classificado": "pesquisador_computacao"
     },
     {
