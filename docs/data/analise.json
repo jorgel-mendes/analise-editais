@@ -1,11 +1,11 @@
 {
-  "gerado_em": "2026-12-29T19:39:10.752826",
+  "gerado_em": "2026-12-30T23:28:09.384240",
   "resumo": {
-    "total_editais": 40,
+    "total_editais": 39,
     "novos_hoje": 0,
-    "encerrados_hoje": 3,
+    "encerrados_hoje": 1,
     "por_tipo": {
-      "Consultoria Pessoa Física (PF)": 36,
+      "Consultoria Pessoa Física (PF)": 35,
       "Licitação (PJ)": 3,
       "Concorrência (PJ)": 1
     },
@@ -26,9 +26,9 @@
       "ABDI": 9,
       "SEDUC-RS": 4,
       "MinC": 3,
-      "SEDUC-SP": 3,
       "CADE": 2,
       "FUNAI": 2,
+      "SEDUC-SP": 2,
       "PNUD": 1,
       "UNESCO": 1,
       "SECULT-BA": 1,
@@ -39,11 +39,11 @@
       "Open Society Foundation": 1
     },
     "valores": {
-      "minimo": 70000.0,
+      "minimo": 85000.0,
       "maximo": 2778901.38,
-      "medio": 502613.33,
+      "medio": 518063.8,
       "mediano": 600000.0,
-      "quantidade_com_valor": 29
+      "quantidade_com_valor": 28
     }
   },
   "perfis": [
@@ -76,7 +76,7 @@
       "idiomas": [
         "inglês"
       ],
-      "match_count": 19
+      "match_count": 18
     },
     {
       "nome": "economista",
@@ -103,7 +103,7 @@
       "idiomas": [
         "inglês"
       ],
-      "match_count": 23
+      "match_count": 22
     },
     {
       "nome": "pesquisador_computacao",
@@ -5858,153 +5858,6 @@
       },
       "fonte": "oei",
       "url_externo": "https://oei.int/oficinas/brasil/contrataciones/licitacao-no-13360-2026-oei-funai-aecid-tecnica-e-preco/",
-      "url_pdf": ""
-    },
-    {
-      "id": "oei:contratacao-de-consultor-na-modalidade-produto-projeto-oei-bra-24-004-tr13375-2",
-      "torid": "oei:contratacao-de-consultor-na-modalidade-produto-projeto-oei-bra-24-004-tr13375-2",
-      "titulo": "Contratação de consultor na Modalidade PRODUTO PROJETO OEI/BRA/24/004 – TR 13375",
-      "descricao": "Consultoria técnica para o mapeamento analítico, diagnóstico institucional, definição de processos operacionais e elaboração dos Manuais Operacionais Padronizados da Diretoria de Contratos, Convênios e Sanções DICON e suas coordenadorias: Coordenadoria de Contratos (CONTR), Coordenadoria de Convênios (CONVE) e Coordenadoria de Processos Sancionatórios (COPSA), visando ao fortalecimento da governança para monitoramento das iniciativas estratégicas da Diretoria, à mitigação de riscos operacionais, à padronização das rotinas administrativas e à implementação de estratégia de transferência de conhecimento para as equipes da Secretaria da Educação do Estado de São Paulo (SEDUC-SP)",
-      "tipo": "Consultoria Pessoa Física (PF)",
-      "areas_tematicas": [
-        "Gestão de Processos",
-        "Manuais Operacionais"
-      ],
-      "data_inicio": "2026-10-23",
-      "data_fim": "2026-11-06",
-      "local": "São Paulo - SP",
-      "orgao_parceiro": "SEDUC-SP",
-      "email_submissao": "seleao.bra@oei.int",
-      "valor_estimado": "R$ 70.000,00",
-      "valor_estimado_num": 70000.0,
-      "status": "En evaluación",
-      "data_criacao": "2026-10-23",
-      "perfil_classificado": "economista",
-      "requisitos": {
-        "graduacao": [],
-        "ferramentas": [],
-        "idiomas": [],
-        "anos_experiencia": null,
-        "mestrado": false,
-        "doutorado": false,
-        "pos_graduacao": [],
-        "certificacoes": [],
-        "valor_tor": null,
-        "obrigatorios": [],
-        "desejaveis": []
-      },
-      "matches": {
-        "analista_powerbi": {
-          "score": 0.15,
-          "detalhes": {
-            "areas": {
-              "match": false,
-              "encontradas": []
-            },
-            "ferramentas": {
-              "match": [],
-              "faltando": [],
-              "exigidas": []
-            },
-            "graduacao": {
-              "match": [],
-              "exigidas": []
-            },
-            "idiomas": {
-              "match": [],
-              "exigidos": []
-            },
-            "valor": {
-              "edital": 70000.0,
-              "minimo_perfil": 35000,
-              "acima_minimo": true
-            }
-          }
-        },
-        "economista": {
-          "score": 0.2,
-          "detalhes": {
-            "areas": {
-              "match": false,
-              "encontradas": []
-            },
-            "ferramentas": {
-              "match": [],
-              "faltando": [],
-              "exigidas": []
-            },
-            "graduacao": {
-              "match": [],
-              "exigidas": []
-            },
-            "idiomas": {
-              "match": [],
-              "exigidos": []
-            },
-            "valor": {
-              "edital": 70000.0,
-              "minimo_perfil": 30000,
-              "acima_minimo": true
-            }
-          }
-        },
-        "pesquisador_computacao": {
-          "score": 0.1,
-          "detalhes": {
-            "areas": {
-              "match": false,
-              "encontradas": []
-            },
-            "ferramentas": {
-              "match": [],
-              "faltando": [],
-              "exigidas": []
-            },
-            "graduacao": {
-              "match": [],
-              "exigidas": []
-            },
-            "idiomas": {
-              "match": [],
-              "exigidos": []
-            },
-            "valor": {
-              "edital": 70000.0,
-              "minimo_perfil": 40000,
-              "acima_minimo": true
-            }
-          }
-        },
-        "engenheiro_dados": {
-          "score": 0.1,
-          "detalhes": {
-            "areas": {
-              "match": false,
-              "encontradas": []
-            },
-            "ferramentas": {
-              "match": [],
-              "faltando": [],
-              "exigidas": []
-            },
-            "graduacao": {
-              "match": [],
-              "exigidas": []
-            },
-            "idiomas": {
-              "match": [],
-              "exigidos": []
-            },
-            "valor": {
-              "edital": 70000.0,
-              "minimo_perfil": 50000,
-              "acima_minimo": true
-            }
-          }
-        }
-      },
-      "fonte": "oei",
-      "url_externo": "https://oei.int/oficinas/brasil/contrataciones/contratacao-de-consultor-na-modalidade-produto-projeto-oei-bra-24-004-tr13375-2/",
       "url_pdf": ""
     },
     {
@@ -44726,7 +44579,7 @@
           }
         }
       },
-      "ativo": true,
+      "ativo": false,
       "perfil_classificado": "pesquisador_computacao"
     },
     {
