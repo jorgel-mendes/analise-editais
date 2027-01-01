@@ -1,16 +1,16 @@
 {
-  "gerado_em": "2026-12-31T19:32:19.772497",
+  "gerado_em": "2027-01-01T19:29:38.253897",
   "resumo": {
-    "total_editais": 32,
+    "total_editais": 30,
     "novos_hoje": 0,
-    "encerrados_hoje": 7,
+    "encerrados_hoje": 2,
     "por_tipo": {
-      "Consultoria Pessoa Física (PF)": 28,
+      "Consultoria Pessoa Física (PF)": 26,
       "Licitação (PJ)": 3,
       "Concorrência (PJ)": 1
     },
     "por_area": {
-      "Educação": 8,
+      "Educação": 7,
       "Gestão de Projetos": 5,
       "Cultura": 4,
       "Indústria": 3,
@@ -25,14 +25,13 @@
       "ABDI": 9,
       "SEDUC-RS": 4,
       "MinC": 3,
-      "MEC": 2,
       "CADE": 2,
       "FUNAI": 2,
       "SEDUC-SP": 2,
       "PNUD": 1,
+      "MEC": 1,
       "UNESCO": 1,
       "SECULT-BA": 1,
-      "MJ": 1,
       "SEBRAE": 1,
       "OEI": 1,
       "SEED-PR": 1,
@@ -41,9 +40,9 @@
     "valores": {
       "minimo": 85000.0,
       "maximo": 2778901.38,
-      "medio": 518063.8,
+      "medio": 532806.91,
       "mediano": 600000.0,
-      "quantidade_com_valor": 28
+      "quantidade_com_valor": 27
     }
   },
   "perfis": [
@@ -76,7 +75,7 @@
       "idiomas": [
         "inglês"
       ],
-      "match_count": 17
+      "match_count": 16
     },
     {
       "nome": "economista",
@@ -103,7 +102,7 @@
       "idiomas": [
         "inglês"
       ],
-      "match_count": 21
+      "match_count": 19
     },
     {
       "nome": "pesquisador_computacao",
@@ -142,7 +141,7 @@
         "inglês",
         "espanhol"
       ],
-      "match_count": 15
+      "match_count": 14
     },
     {
       "nome": "engenheiro_dados",
@@ -647,152 +646,6 @@
       "fonte": "pnud",
       "url_externo": "https://parceiros.undp.org.br/opportunities",
       "url_pdf": ""
-    },
-    {
-      "id": "unesco:908edd72-39d7-4cda-6422-08df5c4ae642",
-      "torid": "unesco:908edd72-39d7-4cda-6422-08df5c4ae642",
-      "titulo": "914BRZ1159 - Publicação Edital 45/2026 - 1 vaga - Consultor Individual",
-      "descricao": "Consultoria especializada para apoiar tecnicamente a SEB/MEC na organização, sistematização e acompanhamento de sua carteira de políticas, programas, projetos e ações no âmbito do PNE.",
-      "tipo": "Consultoria Pessoa Física (PF)",
-      "areas_tematicas": [
-        "Educação"
-      ],
-      "data_inicio": "2026-12-22",
-      "data_fim": "2026-12-31",
-      "local": "",
-      "orgao_parceiro": "MEC",
-      "email_submissao": "",
-      "valor_estimado": null,
-      "valor_estimado_num": null,
-      "status": "Ongoing",
-      "data_criacao": "2026-12-22",
-      "perfil_classificado": "pesquisador_computacao",
-      "requisitos": {
-        "graduacao": [],
-        "ferramentas": [],
-        "idiomas": [],
-        "anos_experiencia": null,
-        "mestrado": false,
-        "doutorado": false,
-        "pos_graduacao": [],
-        "certificacoes": [],
-        "valor_tor": null,
-        "obrigatorios": [],
-        "desejaveis": []
-      },
-      "matches": {
-        "analista_powerbi": {
-          "score": 0.1,
-          "detalhes": {
-            "areas": {
-              "match": false,
-              "encontradas": []
-            },
-            "ferramentas": {
-              "match": [],
-              "faltando": [],
-              "exigidas": []
-            },
-            "graduacao": {
-              "match": [],
-              "exigidas": []
-            },
-            "idiomas": {
-              "match": [],
-              "exigidos": []
-            },
-            "valor": {
-              "edital": null,
-              "minimo_perfil": 35000,
-              "acima_minimo": false
-            }
-          }
-        },
-        "economista": {
-          "score": 0.15,
-          "detalhes": {
-            "areas": {
-              "match": false,
-              "encontradas": []
-            },
-            "ferramentas": {
-              "match": [],
-              "faltando": [],
-              "exigidas": []
-            },
-            "graduacao": {
-              "match": [],
-              "exigidas": []
-            },
-            "idiomas": {
-              "match": [],
-              "exigidos": []
-            },
-            "valor": {
-              "edital": null,
-              "minimo_perfil": 30000,
-              "acima_minimo": false
-            }
-          }
-        },
-        "pesquisador_computacao": {
-          "score": 0.1,
-          "detalhes": {
-            "areas": {
-              "match": false,
-              "encontradas": []
-            },
-            "ferramentas": {
-              "match": [],
-              "faltando": [],
-              "exigidas": []
-            },
-            "graduacao": {
-              "match": [],
-              "exigidas": []
-            },
-            "idiomas": {
-              "match": [],
-              "exigidos": []
-            },
-            "valor": {
-              "edital": null,
-              "minimo_perfil": 40000,
-              "acima_minimo": false
-            }
-          }
-        },
-        "engenheiro_dados": {
-          "score": 0.1,
-          "detalhes": {
-            "areas": {
-              "match": false,
-              "encontradas": []
-            },
-            "ferramentas": {
-              "match": [],
-              "faltando": [],
-              "exigidas": []
-            },
-            "graduacao": {
-              "match": [],
-              "exigidas": []
-            },
-            "idiomas": {
-              "match": [],
-              "exigidos": []
-            },
-            "valor": {
-              "edital": null,
-              "minimo_perfil": 50000,
-              "acima_minimo": false
-            }
-          }
-        }
-      },
-      "fonte": "unesco",
-      "url_externo": "https://roster.brasilia.unesco.org/",
-      "url_pdf": "https://apiroster.brasilia.unesco.org/api/public/download/43baa121-75ff-41ff-7bbd-08df5c6c2b0b"
     },
     {
       "id": "unesco:07c1474c-1652-4ca0-4167-08df546b3109",
@@ -1884,153 +1737,6 @@
       },
       "fonte": "oei",
       "url_externo": "https://oei.int/oficinas/brasil/contrataciones/contratacao-de-consultor-na-modalidade-produto-projeto-acordo-exec-secult-sa-tr-13326-2/",
-      "url_pdf": ""
-    },
-    {
-      "id": 1621,
-      "torid": 146528,
-      "titulo": "Edital n° 04/2026 - Realização de estudo técnico aplicado sobre a Rede Pró-Vida e as condições intitucionais para a estruturação e implementação de políticas de qualidade de vida no trabalho nas instituições de Segurança Pública",
-      "descricao": "Contratação de 2 (dois) consultores especializados, em caráter individual, com escopos, responsabilidades e produtos próprios, complementares e não hierarquizados, para a realização de Estudo Técnico Aplicado estruturado em dois eixos temáticos: (i) análise da estruturação, do funcionamento, da governança e da capacidade de articulação da Rede Pró-Vida; e (ii) análise das capacidades institucionais das Instituições de Segurança Pública (ISP) para a estruturação e implementação de políticas, programas e ações de Qualidade de Vida no Trabalho (QVT), incluindo a identificação de níveis de estruturação e maturidade, lacunas e fatores críticos.",
-      "tipo": "Consultoria Pessoa Física (PF)",
-      "areas_tematicas": [
-        "Segurança Pública",
-        "Qualidade de Vida"
-      ],
-      "data_inicio": "2026-12-10",
-      "data_fim": "2026-12-31",
-      "local": "Home-based",
-      "orgao_parceiro": "MJ",
-      "email_submissao": "prodocbra016@mj.gov.br",
-      "valor_estimado": "R$ 120.000,00",
-      "valor_estimado_num": 120000.0,
-      "status": "Aprovada",
-      "data_criacao": "2026-12-04",
-      "perfil_classificado": "pesquisador_computacao",
-      "requisitos": {
-        "graduacao": [],
-        "ferramentas": [],
-        "idiomas": [],
-        "anos_experiencia": null,
-        "mestrado": false,
-        "doutorado": false,
-        "pos_graduacao": [],
-        "certificacoes": [],
-        "valor_tor": 120000.0,
-        "obrigatorios": [],
-        "desejaveis": []
-      },
-      "matches": {
-        "analista_powerbi": {
-          "score": 0.15,
-          "detalhes": {
-            "areas": {
-              "match": false,
-              "encontradas": []
-            },
-            "ferramentas": {
-              "match": [],
-              "faltando": [],
-              "exigidas": []
-            },
-            "graduacao": {
-              "match": [],
-              "exigidas": []
-            },
-            "idiomas": {
-              "match": [],
-              "exigidos": []
-            },
-            "valor": {
-              "edital": 120000.0,
-              "minimo_perfil": 35000,
-              "acima_minimo": true
-            }
-          }
-        },
-        "economista": {
-          "score": 0.15,
-          "detalhes": {
-            "areas": {
-              "match": false,
-              "encontradas": []
-            },
-            "ferramentas": {
-              "match": [],
-              "faltando": [],
-              "exigidas": []
-            },
-            "graduacao": {
-              "match": [],
-              "exigidas": []
-            },
-            "idiomas": {
-              "match": [],
-              "exigidos": []
-            },
-            "valor": {
-              "edital": 120000.0,
-              "minimo_perfil": 30000,
-              "acima_minimo": true
-            }
-          }
-        },
-        "pesquisador_computacao": {
-          "score": 0.15,
-          "detalhes": {
-            "areas": {
-              "match": false,
-              "encontradas": []
-            },
-            "ferramentas": {
-              "match": [],
-              "faltando": [],
-              "exigidas": []
-            },
-            "graduacao": {
-              "match": [],
-              "exigidas": []
-            },
-            "idiomas": {
-              "match": [],
-              "exigidos": []
-            },
-            "valor": {
-              "edital": 120000.0,
-              "minimo_perfil": 40000,
-              "acima_minimo": true
-            }
-          }
-        },
-        "engenheiro_dados": {
-          "score": 0.1,
-          "detalhes": {
-            "areas": {
-              "match": false,
-              "encontradas": []
-            },
-            "ferramentas": {
-              "match": [],
-              "faltando": [],
-              "exigidas": []
-            },
-            "graduacao": {
-              "match": [],
-              "exigidas": []
-            },
-            "idiomas": {
-              "match": [],
-              "exigidos": []
-            },
-            "valor": {
-              "edital": 120000.0,
-              "minimo_perfil": 50000,
-              "acima_minimo": true
-            }
-          }
-        }
-      },
-      "fonte": "pnud",
-      "url_externo": "https://parceiros.undp.org.br/opportunities",
       "url_pdf": ""
     },
     {
@@ -7262,7 +6968,7 @@
       "status": "Ongoing",
       "data_criacao": "2026-12-22",
       "url_externo": "https://roster.brasilia.unesco.org/",
-      "url_pdf": "https://apiroster.brasilia.unesco.org/api/public/download/43baa121-75ff-41ff-7bbd-08df5c6c2b0b",
+      "url_pdf": "",
       "requisitos": {
         "graduacao": [
           "administração",
@@ -7507,7 +7213,7 @@
           }
         }
       },
-      "ativo": true,
+      "ativo": false,
       "perfil_classificado": "economista"
     },
     {
@@ -16187,7 +15893,7 @@
           }
         }
       },
-      "ativo": true,
+      "ativo": false,
       "perfil_classificado": "economista"
     },
     {
